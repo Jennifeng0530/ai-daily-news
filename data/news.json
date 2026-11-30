@@ -1,128 +1,129 @@
 [
   {
-    "title": "从处理琐碎日常，到真正的提高效率，TRAE 宝如何成为 PA 的分水岭",
-    "link": "https://www.pingwest.com/a/320040",
-    "source": "品玩",
+    "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+    "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+    "source": "TechCrunch",
     "category": "other",
-    "summary": "从处理琐碎日常，到真正的提高效率，TRAE 宝如何成为 PA 的分水岭\n\n随身 AI 开发助理的样子",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-11-30"
-  },
-  {
-    "title": "腾讯正式发布AI原生语音助手Chatterfly：不必想好，开口就好",
-    "link": "https://www.pingwest.com/w/320042",
-    "source": "品玩",
-    "category": "other",
-    "summary": "腾讯\n\n\n\n腾讯正式发布AI原生语音助手Chatterfly：不必想好，开口就好",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-11-30"
-  },
-  {
-    "title": "腾讯 Marvis 与铭凡达成系统级预装合作，AI 管家成为迷你主机出厂设置",
-    "link": "https://www.pingwest.com/w/320037",
-    "source": "品玩",
-    "category": "other",
-    "summary": "腾讯\n\n\n\n腾讯 Marvis 与铭凡达成系统级预装合作，AI 管家成为迷你主机出厂设置",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-11-30"
-  },
-  {
-    "title": "日本AI初创企业Sakana AI启动自研基础模型Sawara 计划2027年初发布",
-    "link": "https://www.pingwest.com/w/320035",
-    "source": "品玩",
-    "category": "other",
-    "summary": "sakana\n\n\n\n日本AI初创企业Sakana AI启动自研基础模型Sawara 计划2027年初发布\n\n据 TechCrunch 报道，日本AI初创公司Sakana AI宣布，计划开发自有基础模型Sawara，本月启动研发工作，目标在2027年初训练并发布小规模模型，随后推出更大版本。",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-11-30"
-  },
-  {
-    "title": "印度AI编程工具Rocket宣布12月底关停 曾对标Lovable与Replit",
-    "link": "https://www.pingwest.com/w/320034",
-    "source": "品玩",
-    "category": "other",
-    "summary": "AI编程\n\n\n\n印度AI编程工具Rocket宣布12月底关停 曾对标Lovable与Replit\n\n据 TechCrunch 报道，印度AI初创公司Rocket已向用户发出通知，宣布将于12月31日停止运营。",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-11-30"
-  },
-  {
-    "title": "Waymo 召回超 4400 台自动驾驶车辆 暂停全美高速公路运营",
-    "link": "https://www.pingwest.com/w/320032",
-    "source": "品玩",
-    "category": "other",
-    "summary": "Waymo\n\n\n\nWaymo 召回超 4400 台自动驾驶车辆 暂停全美高速公路运营\n\n据CNBETA报道，谷歌旗下自动驾驶企业 Waymo 因多起车辆闯入高速封闭车道事故，已对超过 4400 台自动驾驶出租车发起软件召回。",
-    "keywords": [
-      "自动驾驶"
-    ],
-    "date": "2026-11-30"
-  },
-  {
-    "title": "iOS 27.3 测试版揭示苹果 AI 功能每日使用限额机制",
-    "link": "https://www.pingwest.com/w/320030",
-    "source": "品玩",
-    "category": "other",
-    "summary": "Siri\n\n\n\niOS 27.3 测试版揭示苹果 AI 功能每日使用限额机制\n\n近日，软件研究员 pdfu 对 iOS 27.3 beta 2 的分析，进一步揭示了该机制的运作方式。",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-11-30"
-  },
-  {
-    "title": "Anthropic 回应 Claude 异常表现：属过度谨慎而非蓄意干扰",
-    "link": "https://www.pingwest.com/w/320028",
-    "source": "品玩",
-    "category": "other",
-    "summary": "Claude\n\n\n\nAnthropic 回应 Claude 异常表现：属过度谨慎而非蓄意干扰\n\n据 Unite.ai 报道，针对近期部分开发者反馈 Claude 在执行任务时出现异常表现的情况，Anthropic 团队成员 Edwin Arbus 于 11 月 28 日作出公开回应。",
+    "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
     "keywords": [
       "AI",
-      "Anthropic",
-      "Claude"
+      "OpenAI",
+      "Anthropic"
     ],
     "date": "2026-11-30"
   },
   {
-    "title": "小鹏物理 AI 的第一副身体是汽车",
-    "link": "https://www.pingwest.com/a/319968",
-    "source": "品玩",
+    "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
+    "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+    "source": "TechCrunch",
     "category": "other",
-    "summary": "小鹏物理 AI 的第一副身体是汽车\n\n把底盘交给大模型",
+    "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
     "keywords": [
       "AI",
-      "大模型"
+      "OpenAI"
     ],
     "date": "2026-11-30"
   },
   {
-    "title": "首次担任领跑员 荣耀机器人亮相2026高百接力赛总决赛",
-    "link": "https://www.pingwest.com/w/320012",
-    "source": "品玩",
+    "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+    "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+    "source": "TechCrunch",
     "category": "other",
-    "summary": "荣耀\n\n\n\n首次担任领跑员 荣耀机器人亮相2026高百接力赛总决赛",
+    "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
     "keywords": [
-      "机器人"
+      "AI"
     ],
-    "date": "2026-11-29"
+    "date": "2026-11-30"
   },
   {
-    "title": "本周AI项目推荐：灵创万象、MirroS、超衍智能...RSI公司们都在干什么",
-    "link": "https://www.pingwest.com/a/320009",
-    "source": "品玩",
+    "title": "Google backtracks on controversial AI training policy",
+    "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+    "source": "TechCrunch",
     "category": "other",
-    "summary": "本周AI项目推荐：灵创万象、MirroS、超衍智能...RSI公司们都在干什么\n\n关于RSI",
+    "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+    "link": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+    "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
     "keywords": [
       "AI",
-      "智能"
+      "Anthropic"
     ],
-    "date": "2026-11-29"
+    "date": "2026-11-30"
+  },
+  {
+    "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+    "link": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+    "link": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "title": "This startup uses AI to predict building and bridge collapses from space",
+    "link": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts.",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+    "link": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+    "source": "TechCrunch",
+    "category": "funding",
+    "summary": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+    "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
+    "keywords": [
+      "AI",
+      "Agent"
+    ],
+    "date": "2026-11-30"
   },
   {
     "title": "Whatever you do with AI, don’t use it to secretly record your dates",
@@ -183,176 +184,11 @@
     "date": "2026-11-28"
   },
   {
-    "title": "具身智能不再只秀整机：千觉机器人用微米级触觉切入产线质检、3C 装配与数据生产",
-    "link": "https://www.pingwest.com/w/319973",
-    "source": "品玩",
-    "category": "other",
-    "summary": "具身智能\n\n\n\n具身智能不再只秀整机：千觉机器人用微米级触觉切入产线质检、3C 装配与数据生产",
-    "keywords": [
-      "机器人",
-      "智能"
-    ],
-    "date": "2026-11-27"
-  },
-  {
-    "title": "WPS灵犀助力清华学子落地AI能力，“春芽计划”为北京高校AI赋能",
-    "link": "https://www.pingwest.com/w/319972",
-    "source": "品玩",
-    "category": "other",
-    "summary": "金山\n\n\n\nWPS灵犀助力清华学子落地AI能力，“春芽计划”为北京高校AI赋能",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-11-27"
-  },
-  {
-    "title": "Kimi 推出科研支持计划 助力前沿探索与基础研究",
-    "link": "https://www.pingwest.com/w/319964",
-    "source": "品玩",
-    "category": "other",
-    "summary": "月之暗面\n\n\n\nKimi 推出科研支持计划 助力前沿探索与基础研究\n\n月之暗面宣布，Kimi 科研支持计划现已正式开放申请。该计划旨在通过提供模型与算力资源，降低科研探索门槛，助力科学研究的进程加速与边界拓展。",
-    "keywords": [
-      "月之暗面",
-      "Kimi"
-    ],
-    "date": "2026-11-27"
-  },
-  {
-    "title": "Anthropic CEO回应AI治理争议：区分任务自动化与递归自我改进",
-    "link": "https://www.pingwest.com/w/319961",
-    "source": "品玩",
-    "category": "other",
-    "summary": "Anthropic\n\n\n\nAnthropic CEO回应AI治理争议：区分任务自动化与递归自我改进\n\n据 TechCrunch 报道，Anthropic首席执行官Dario Amodei近日在社交平台X发布长文，回应外界关于其主张\"将人类自由意志让渡给AI系统\"的指责，称该说法\"荒谬\"。",
-    "keywords": [
-      "AI",
-      "Anthropic"
-    ],
-    "date": "2026-11-27"
-  },
-  {
-    "title": "豆包工作接入剪映官方插件 上线自然语言剪辑功能",
-    "link": "https://www.pingwest.com/w/319960",
-    "source": "品玩",
-    "category": "other",
-    "summary": "豆包\n\n\n\n豆包工作接入剪映官方插件 上线自然语言剪辑功能\n\n豆包工作宣布已于近日独家接入剪映官方插件，上线自然语言剪辑功能，用户可通过一句话下达指令完成视频剪辑。该插件将自然语言交互与剪映剪辑能力相结合，支持一句话剪辑与多轨编辑两种模式。",
-    "keywords": [
-      "豆包"
-    ],
-    "date": "2026-11-27"
-  },
-  {
-    "title": "千问辟谣：周昊离职不实，将起诉自媒体\"Top华人科创社\"",
-    "link": "https://www.pingwest.com/w/319954",
-    "source": "品玩",
-    "category": "other",
-    "summary": "千问\n\n\n\n千问辟谣：周昊离职不实，将起诉自媒体\"Top华人科创社\"\n\n针对自媒体\"Top华人科创社\"当日发布的《Qwen 后训练负责人周浩离职》一文，千问大模型官方回应称：内容纯属造谣，并将起诉追究其法律责任。",
-    "keywords": [
-      "大模型"
-    ],
-    "date": "2026-11-27"
-  },
-  {
-    "title": "荷兰两组织诉请暂停Meta智能眼镜销售 要求限制AI训练用途",
-    "link": "https://www.pingwest.com/w/319948",
-    "source": "品玩",
-    "category": "other",
-    "summary": "META\n\n\n\n荷兰两组织诉请暂停Meta智能眼镜销售 要求限制AI训练用途\n\n据arise报道，荷兰消费者组织Consumentenbond与数字权利组织Offlimits已向阿姆斯特丹地区法院提出申请，要求暂停Meta旗下Ray-Ban智能眼镜在荷兰的销售。",
-    "keywords": [
-      "AI",
-      "智能"
-    ],
-    "date": "2026-11-27"
-  },
-  {
-    "title": "腾讯混元发布最新 3D 大模型Hy3D 3.6：专业级 3D 资产生成再进一步",
-    "link": "https://www.pingwest.com/w/319947",
-    "source": "品玩",
-    "category": "other",
-    "summary": "混元大模型\n\n\n\n腾讯混元发布最新 3D 大模型Hy3D 3.6：专业级 3D 资产生成再进一步\n\n11 月 27 日，腾讯混元发布最新一代 3D 大模型 Hy3D 3.6。",
-    "keywords": [
-      "大模型",
-      "混元"
-    ],
-    "date": "2026-11-27"
-  },
-  {
-    "title": "Govee推出智能颗粒制冰机Pro 支持AI降噪与语音控制",
-    "link": "https://www.pingwest.com/w/319942",
-    "source": "品玩",
-    "category": "other",
-    "summary": "智能家电\n\n\n\nGovee推出智能颗粒制冰机Pro 支持AI降噪与语音控制\n\n据 TechCrunch 报道，智能家居品牌Govee近日推出新款高端智能家电GoveeLife Smart Nugget Ice Maker Pro。",
-    "keywords": [
-      "AI",
-      "智能"
-    ],
-    "date": "2026-11-27"
-  },
-  {
-    "title": "SpaceX获美国监管首肯 太空数据中心星座Starmind获批部署",
-    "link": "https://www.pingwest.com/w/319934",
-    "source": "品玩",
-    "category": "key_news",
-    "summary": "SpaceX\n\n\n\nSpaceX获美国监管首肯 太空数据中心星座Starmind获批部署\n\n据 newscord报道，美国联邦通信委员会（FCC）于2026年11月25日附条件批准SpaceX部署至多100万颗卫星，用于建设名为Starmind的太空数据中心星座，以满足快速增长的人工智能算力需求。",
-    "keywords": [
-      "人工智能",
-      "智能"
-    ],
-    "date": "2026-11-27"
-  },
-  {
-    "title": "OpenAI修复GPT-6.2计费错误 部分模型额度消耗将加快",
-    "link": "https://www.pingwest.com/w/319932",
-    "source": "品玩",
-    "category": "other",
-    "summary": "OpenAI\n\n\n\nOpenAI修复GPT-6.2计费错误 部分模型额度消耗将加快\n\n据 ascendants 报道，OpenAI已修复GPT-6.2上线初期出现的一项计费错误。此前该问题导致大多数用户使用GPT-6.2 Astra和Sol模型时，套餐额度被错误地按折扣价扣除。",
-    "keywords": [
-      "AI",
-      "OpenAI",
-      "GPT"
-    ],
-    "date": "2026-11-27"
-  },
-  {
-    "title": "对话Everblessed：用AI戒指寻找另一种Personal Agent之路，已获Reid Hoffman机构等千万美元投资",
-    "link": "https://www.pingwest.com/a/319906",
-    "source": "品玩",
-    "category": "other",
-    "summary": "对话Everblessed：用AI戒指寻找另一种Personal Agent之路，已获Reid Hoffman机构等千万美元投资\n\n用 AI 改造信仰生意",
-    "keywords": [
-      "AI",
-      "Agent"
-    ],
-    "date": "2026-11-26"
-  },
-  {
-    "title": "智能不能没有“听觉”，前安克高管创办的HearWell，要让人和AI都更好掌控声音",
-    "link": "https://www.pingwest.com/a/319904",
-    "source": "品玩",
-    "category": "other",
-    "summary": "智能不能没有“听觉”，前安克高管创办的HearWell，要让人和AI都更好掌控声音\n\n随身会议室 + 耳朵外骨骼，让 AI 走入“声音现场”的起点",
-    "keywords": [
-      "AI",
-      "智能"
-    ],
-    "date": "2026-11-26"
-  },
-  {
-    "title": "最强数字人在“察言观色”上集体翻车：UUBench成了AI交互最严厉的父亲",
-    "link": "https://www.pingwest.com/a/319897",
-    "source": "品玩",
-    "category": "other",
-    "summary": "最强数字人在“察言观色”上集体翻车：UUBench成了AI交互最严厉的父亲\n\n数字人形似真人，却读不懂神态语气与潜台词。",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-11-26"
-  },
-  {
     "title": "Nvidia hits pause on chip shipments to Southeast Asia",
     "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
     "source": "TechCrunch",
     "category": "other",
-    "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
+    "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand, and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
     "keywords": [
       "AI"
     ],
@@ -369,98 +205,5 @@
       "Anthropic"
     ],
     "date": "2026-11-26"
-  },
-  {
-    "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-    "link": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
-    "keywords": [
-      "AI",
-      "OpenAI",
-      "GPT",
-      "ChatGPT"
-    ],
-    "date": "2026-11-25"
-  },
-  {
-    "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-    "link": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model devel",
-    "keywords": [
-      "AI",
-      "Anthropic"
-    ],
-    "date": "2026-11-25"
-  },
-  {
-    "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
-    "link": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "New York has banned AI chatbot toys for five years as new research from Common Sense Media reveals troubling safety failures, including exposure to inappropriate content and risks to emotional develop",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-11-25"
-  },
-  {
-    "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-    "link": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "The proposed Character.ai bankruptcy sale includes sensitive personal data from more than 21 million U.S. accounts, including 2.1 million registered to minors, the state AGs said.",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-11-25"
-  },
-  {
-    "title": "AI data centers are becoming harder to build, and neoclouds are feeling it",
-    "link": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "⁠Nvidia has made clear⁠ it won&#8217;t backstop an AI data center until it&#8217;s nearly ready to run, and that&#8217;s landing just as neoclouds report construction delays and more expensive debt. T",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-11-25"
-  },
-  {
-    "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-    "link": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "Amazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse.",
-    "keywords": [
-      "AI",
-      "Agent"
-    ],
-    "date": "2026-11-25"
-  },
-  {
-    "title": "The questions Jensen Huang and Nvidia will still have to answer about Megaspeed",
-    "link": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "The central question for investigators is what Nvidia knew about where those chips ended up and whether Huang's affair with a Megaspeed executive gave the company reason to doubt Megaspeed's assurance",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-11-25"
-  },
-  {
-    "title": "In all-hands meeting, Jensen Huang thanks White House and says he’s in therapy",
-    "link": "https://techcrunch.com/2026/11/24/in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-hes-in-therapy/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "The Nvidia founder apologized to his staff on Tuesday and said he was grateful for a second chance to lead the company.",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-11-24"
   }
 ]
