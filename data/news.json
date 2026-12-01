@@ -1,5 +1,293 @@
 [
   {
+    "title": "OpenAI 高管发文呼应超级智能管控主张 提出动态能力上限原则",
+    "link": "https://www.pingwest.com/w/320096",
+    "source": "品玩",
+    "category": "other",
+    "summary": "OpenAI\n\n\n\nOpenAI 高管发文呼应超级智能管控主张 提出动态能力上限原则\n\n据 TechCrunch 报道，在 Anthropic 首席执行官发表前沿 AI 监管提案文章数小时后，OpenAI 首席执行官萨姆·奥特曼与总裁格雷格·布罗克曼发布联合博文，表达相似立场，但内容更为简略，未提及外部监管介入。",
+    "keywords": [
+      "AI",
+      "OpenAI",
+      "Anthropic",
+      "智能"
+    ],
+    "date": "2026-12-01"
+  },
+  {
+    "title": "苹果推出 Siri AI 新闻合作计划 付费接入多家权威媒体内容",
+    "link": "https://www.pingwest.com/w/320095",
+    "source": "品玩",
+    "category": "other",
+    "summary": "Siri\n\n\n\n苹果推出 Siri AI 新闻合作计划 付费接入多家权威媒体内容\n\n据 MACWorld 报道，苹果公司近日宣布为旗下语音助手 Siri AI 推出一项全新新闻合作计划，将与数十家新闻机构开展合作，为 AI 助手提供实时报道与历史新闻档案内容，并以付费方式取代行业常见的免费抓取模式。",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-01"
+  },
+  {
+    "title": "AWS 发布 Quick 多项更新 推出 AI 原生办公套件与行业定制目录",
+    "link": "https://www.pingwest.com/w/320094",
+    "source": "品玩",
+    "category": "other",
+    "summary": "AWS\n\n\n\nAWS 发布 Quick 多项更新 推出 AI 原生办公套件与行业定制目录\n\n亚马逊云科技（AWS）近日宣布对 AI 工作台 AWS Quick 进行多项更新，推出 AI 原生生产力工具 Quick Docs、Quick Sheets 和 Quick Slides，并上线行业定制目录、深化与惠普（HP）合作及集成 agentic 工程系统 Kiro。",
+    "keywords": [
+      "AI",
+      "Agent"
+    ],
+    "date": "2026-12-01"
+  },
+  {
+    "title": "WPS成为中国航展“独家AI办公合作伙伴”，助力观展体验升级",
+    "link": "https://www.pingwest.com/w/320089",
+    "source": "品玩",
+    "category": "other",
+    "summary": "WPS AI\n\n\n\nWPS成为中国航展“独家AI办公合作伙伴”，助力观展体验升级",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-01"
+  },
+  {
+    "title": "阶跃星辰发布新一代旗舰模型 Step 5 智能指数与推理效率双提升",
+    "link": "https://www.pingwest.com/w/320084",
+    "source": "品玩",
+    "category": "other",
+    "summary": "阶跃星辰\n\n\n\n阶跃星辰发布新一代旗舰模型 Step 5 智能指数与推理效率双提升\n\n阶跃星辰今日正式发布新一代旗舰基座模型 Step 5。该模型延续 Step 5 Preview 架构，在综合智能水平与推理效率上实现全面提升。",
+    "keywords": [
+      "智能"
+    ],
+    "date": "2026-12-01"
+  },
+  {
+    "title": "AI 编程工具 Cursor 正式更名为 Grok Build",
+    "link": "https://www.pingwest.com/w/320082",
+    "source": "品玩",
+    "category": "other",
+    "summary": "grok\n\n\n\nAI 编程工具 Cursor 正式更名为 Grok Build\n\n据 mezha 报道，SpaceX 在完成对 AI 初创公司 Cursor 的收购后，正将其旗下 AI 编程工具统一至同一品牌之下。",
+    "keywords": [
+      "AI",
+      "Grok"
+    ],
+    "date": "2026-12-01"
+  },
+  {
+    "title": "当黑客松不再采数据训模型：具身模型“开箱即用”，产业应用是更大“赛场”",
+    "link": "https://www.pingwest.com/a/320075",
+    "source": "品玩",
+    "category": "other",
+    "summary": "当黑客松不再采数据训模型：具身模型“开箱即用”，产业应用是更大“赛场”\n\n48小时150个任务，机器人开发进入「API时代」。",
+    "keywords": [
+      "机器人"
+    ],
+    "date": "2026-12-01"
+  },
+  {
+    "title": "OpenAI 提出超级智能发展两项原则 主张建立行业共享安全标准",
+    "link": "https://www.pingwest.com/w/320077",
+    "source": "品玩",
+    "category": "other",
+    "summary": "OpenAI\n\n\n\nOpenAI 提出超级智能发展两项原则 主张建立行业共享安全标准\n\nOpenAI 近日发布文章，阐述该公司对超级智能发展的核心主张，提出两项塑造行业标准的基本原则，并呼吁各前沿实验室共同建立超级智能的通用安全规范。",
+    "keywords": [
+      "AI",
+      "OpenAI",
+      "智能"
+    ],
+    "date": "2026-12-01"
+  },
+  {
+    "title": "Anthropic 提出前沿 AI 监管框架并披露多项自愿安全措施",
+    "link": "https://www.pingwest.com/w/320076",
+    "source": "品玩",
+    "category": "other",
+    "summary": "Anthropic\n\n\n\nAnthropic 提出前沿 AI 监管框架并披露多项自愿安全措施\n\nAnthropic 首席执行官 Dario Amodei 近日发表署名文章，提出前沿 AI 监管政策框架，并披露公司已采取的一系列自愿性安全措施。",
+    "keywords": [
+      "AI",
+      "Anthropic"
+    ],
+    "date": "2026-12-01"
+  },
+  {
+    "title": "Huang defends China chip strategy, denies national security violations",
+    "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset ami",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-01"
+  },
+  {
+    "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+    "link": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+    "source": "TechCrunch",
+    "category": "funding",
+    "summary": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-01"
+  },
+  {
+    "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+    "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-01"
+  },
+  {
+    "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+    "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+    "source": "TechCrunch",
+    "category": "funding",
+    "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-01"
+  },
+  {
+    "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+    "link": "https://www.pingwest.com/w/320074",
+    "source": "品玩",
+    "category": "other",
+    "summary": "大模型\n\n\n\n无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+    "keywords": [
+      "AI",
+      "大模型",
+      "Agent"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "title": "被上一代 AI 游戏开发者踩过的坑，正在成为下一代路灯",
+    "link": "https://www.pingwest.com/a/320044",
+    "source": "品玩",
+    "category": "other",
+    "summary": "被上一代 AI 游戏开发者踩过的坑，正在成为下一代路灯\n\n一边给算力，一边出难题，腾讯游戏创作大赛在找什么？",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "title": "通义千问发布全双工实时语音模型 Qwen-Audio-3.1-Live 支持边听边说边办事",
+    "link": "https://www.pingwest.com/w/320052",
+    "source": "品玩",
+    "category": "other",
+    "summary": "通义千问\n\n\n\n通义千问发布全双工实时语音模型 Qwen-Audio-3.1-Live 支持边听边说边办事\n\n通义千问今天正式发布面向实时通话与任务协作的全双工实时语音模型 Qwen-Audio-3.1-Live。",
+    "keywords": [
+      "通义千问"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "title": "从处理琐碎日常，到真正的提高效率，TRAE 宝如何成为 PA 的分水岭",
+    "link": "https://www.pingwest.com/a/320040",
+    "source": "品玩",
+    "category": "other",
+    "summary": "从处理琐碎日常，到真正的提高效率，TRAE 宝如何成为 PA 的分水岭\n\n随身 AI 开发助理的样子",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "title": "腾讯正式发布AI原生语音助手Chatterfly：不必想好，开口就好",
+    "link": "https://www.pingwest.com/w/320042",
+    "source": "品玩",
+    "category": "other",
+    "summary": "腾讯\n\n\n\n腾讯正式发布AI原生语音助手Chatterfly：不必想好，开口就好",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "title": "腾讯 Marvis 与铭凡达成系统级预装合作，AI 管家成为迷你主机出厂设置",
+    "link": "https://www.pingwest.com/w/320037",
+    "source": "品玩",
+    "category": "other",
+    "summary": "腾讯\n\n\n\n腾讯 Marvis 与铭凡达成系统级预装合作，AI 管家成为迷你主机出厂设置",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "title": "日本AI初创企业Sakana AI启动自研基础模型Sawara 计划2027年初发布",
+    "link": "https://www.pingwest.com/w/320035",
+    "source": "品玩",
+    "category": "other",
+    "summary": "sakana\n\n\n\n日本AI初创企业Sakana AI启动自研基础模型Sawara 计划2027年初发布\n\n据 TechCrunch 报道，日本AI初创公司Sakana AI宣布，计划开发自有基础模型Sawara，本月启动研发工作，目标在2027年初训练并发布小规模模型，随后推出更大版本。",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "title": "印度AI编程工具Rocket宣布12月底关停 曾对标Lovable与Replit",
+    "link": "https://www.pingwest.com/w/320034",
+    "source": "品玩",
+    "category": "other",
+    "summary": "AI编程\n\n\n\n印度AI编程工具Rocket宣布12月底关停 曾对标Lovable与Replit\n\n据 TechCrunch 报道，印度AI初创公司Rocket已向用户发出通知，宣布将于12月31日停止运营。",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "title": "Waymo 召回超 4400 台自动驾驶车辆 暂停全美高速公路运营",
+    "link": "https://www.pingwest.com/w/320032",
+    "source": "品玩",
+    "category": "other",
+    "summary": "Waymo\n\n\n\nWaymo 召回超 4400 台自动驾驶车辆 暂停全美高速公路运营\n\n据CNBETA报道，谷歌旗下自动驾驶企业 Waymo 因多起车辆闯入高速封闭车道事故，已对超过 4400 台自动驾驶出租车发起软件召回。",
+    "keywords": [
+      "自动驾驶"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "title": "iOS 27.3 测试版揭示苹果 AI 功能每日使用限额机制",
+    "link": "https://www.pingwest.com/w/320030",
+    "source": "品玩",
+    "category": "other",
+    "summary": "Siri\n\n\n\niOS 27.3 测试版揭示苹果 AI 功能每日使用限额机制\n\n近日，软件研究员 pdfu 对 iOS 27.3 beta 2 的分析，进一步揭示了该机制的运作方式。",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "title": "Anthropic 回应 Claude 异常表现：属过度谨慎而非蓄意干扰",
+    "link": "https://www.pingwest.com/w/320028",
+    "source": "品玩",
+    "category": "other",
+    "summary": "Claude\n\n\n\nAnthropic 回应 Claude 异常表现：属过度谨慎而非蓄意干扰\n\n据 Unite.ai 报道，针对近期部分开发者反馈 Claude 在执行任务时出现异常表现的情况，Anthropic 团队成员 Edwin Arbus 于 11 月 28 日作出公开回应。",
+    "keywords": [
+      "AI",
+      "Anthropic",
+      "Claude"
+    ],
+    "date": "2026-11-30"
+  },
+  {
+    "title": "小鹏物理 AI 的第一副身体是汽车",
+    "link": "https://www.pingwest.com/a/319968",
+    "source": "品玩",
+    "category": "other",
+    "summary": "小鹏物理 AI 的第一副身体是汽车\n\n把底盘交给大模型",
+    "keywords": [
+      "AI",
+      "大模型"
+    ],
+    "date": "2026-11-30"
+  },
+  {
     "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
     "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
     "source": "TechCrunch",
@@ -126,6 +414,29 @@
     "date": "2026-11-30"
   },
   {
+    "title": "首次担任领跑员 荣耀机器人亮相2026高百接力赛总决赛",
+    "link": "https://www.pingwest.com/w/320012",
+    "source": "品玩",
+    "category": "other",
+    "summary": "荣耀\n\n\n\n首次担任领跑员 荣耀机器人亮相2026高百接力赛总决赛",
+    "keywords": [
+      "机器人"
+    ],
+    "date": "2026-11-29"
+  },
+  {
+    "title": "本周AI项目推荐：灵创万象、MirroS、超衍智能...RSI公司们都在干什么",
+    "link": "https://www.pingwest.com/a/320009",
+    "source": "品玩",
+    "category": "other",
+    "summary": "本周AI项目推荐：灵创万象、MirroS、超衍智能...RSI公司们都在干什么\n\n关于RSI",
+    "keywords": [
+      "AI",
+      "智能"
+    ],
+    "date": "2026-11-29"
+  },
+  {
     "title": "Whatever you do with AI, don’t use it to secretly record your dates",
     "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
     "source": "TechCrunch",
@@ -173,37 +484,26 @@
     "date": "2026-11-28"
   },
   {
-    "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-    "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-    "source": "TechCrunch",
+    "title": "具身智能不再只秀整机：千觉机器人用微米级触觉切入产线质检、3C 装配与数据生产",
+    "link": "https://www.pingwest.com/w/319973",
+    "source": "品玩",
     "category": "other",
-    "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+    "summary": "具身智能\n\n\n\n具身智能不再只秀整机：千觉机器人用微米级触觉切入产线质检、3C 装配与数据生产",
+    "keywords": [
+      "机器人",
+      "智能"
+    ],
+    "date": "2026-11-27"
+  },
+  {
+    "title": "WPS灵犀助力清华学子落地AI能力，“春芽计划”为北京高校AI赋能",
+    "link": "https://www.pingwest.com/w/319972",
+    "source": "品玩",
+    "category": "other",
+    "summary": "金山\n\n\n\nWPS灵犀助力清华学子落地AI能力，“春芽计划”为北京高校AI赋能",
     "keywords": [
       "AI"
     ],
-    "date": "2026-11-28"
-  },
-  {
-    "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-    "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand, and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-11-26"
-  },
-  {
-    "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-    "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-    "keywords": [
-      "AI",
-      "Anthropic"
-    ],
-    "date": "2026-11-26"
+    "date": "2026-11-27"
   }
 ]
