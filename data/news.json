@@ -1,5 +1,159 @@
 [
   {
+    "title": "Mistral 发布首个物理基础模型 Crashtral 面向整车碰撞仿真",
+    "link": "https://www.pingwest.com/w/320253",
+    "source": "品玩",
+    "category": "other",
+    "summary": "mistralAI\n\n\n\nMistral 发布首个物理基础模型 Crashtral 面向整车碰撞仿真\n\nMistral AI 推出首个物理基础模型 Mistral Crash Dynamics（简称 Crashtral），系其 Forged 模型家族的新成员，面向深度技术领域企业的工程研发场景。",
+    "keywords": [
+      "AI",
+      "Mistral"
+    ],
+    "date": "2026-12-04"
+  },
+  {
+    "title": "MiniMax M4 最全实测：1000+ 沙箱并发跑完 3,100+ 任务，3D 表现不输 Opus 5.5、Gemini 4",
+    "link": "https://www.pingwest.com/a/320239",
+    "source": "品玩",
+    "category": "other",
+    "summary": "MiniMax M4 最全实测：1000+ 沙箱并发跑完 3,100+ 任务，3D 表现不输 Opus 5.5、Gemini 4\n\n性能比肩头部模型，成本仅需零头，是 3D 与交互创作的高性价比之选。",
+    "keywords": [
+      "Gemini",
+      "MiniMax"
+    ],
+    "date": "2026-12-04"
+  },
+  {
+    "title": "MiniMax M4：国产算力+大规模RL，现在，我们可以继续Scale了",
+    "link": "https://www.pingwest.com/a/320243",
+    "source": "品玩",
+    "category": "other",
+    "summary": "MiniMax M4：国产算力+大规模RL，现在，我们可以继续Scale了\n\n这就是给“国模停滞”的第一个正面答案",
+    "keywords": [
+      "MiniMax"
+    ],
+    "date": "2026-12-04"
+  },
+  {
+    "title": "谷歌推出 AI 游戏创作实验平台 Pillowfort",
+    "link": "https://www.pingwest.com/w/320244",
+    "source": "品玩",
+    "category": "other",
+    "summary": "谷歌\n\n\n\n谷歌推出 AI 游戏创作实验平台 Pillowfort\n\n据谷歌官方消息，谷歌实验室推出全新实验性游戏创作平台 Pillowfort，面向二维与三维游戏的制作、调整、混剪与分享。该平台基于 Gemini 4 模型家族构建，用户可从创意、上传草图或改编他人作品起步，由平台承担重复性的设置、代码与素材生成工作，使创作者专注于玩法、节奏与美术表现。",
+    "keywords": [
+      "AI",
+      "Gemini"
+    ],
+    "date": "2026-12-04"
+  },
+  {
+    "title": "谷歌开源 MedGemma 2 面向健康 AI 开发者提供两种尺寸规格",
+    "link": "https://www.pingwest.com/w/320242",
+    "source": "品玩",
+    "category": "other",
+    "summary": "谷歌\n\n\n\n谷歌开源 MedGemma 2 面向健康 AI 开发者提供两种尺寸规格\n\n谷歌近日宣布其医疗大模型 MedGemma 2 正式开放使用。该模型基于 Gemma 4 架构打造，在原有问答能力基础上新增原生医疗工具调用与循证引用能力，并提供适配服务器与终端设备的两种规格。",
+    "keywords": [
+      "AI",
+      "大模型"
+    ],
+    "date": "2026-12-04"
+  },
+  {
+    "title": "阿里开源Qwen4系列首个中小尺寸模型 Qwen4-35B-A3B",
+    "link": "https://www.pingwest.com/w/320241",
+    "source": "品玩",
+    "category": "other",
+    "summary": "阿里\n\n\n\n阿里开源Qwen4系列首个中小尺寸模型 Qwen4-35B-A3B\n\n据阿里云官方消息，阿里千问大模型正式开源Qwen4系列首款中小尺寸模型Qwen4-35B-A3B。",
+    "keywords": [
+      "大模型"
+    ],
+    "date": "2026-12-04"
+  },
+  {
+    "title": "MiniMax 发布原生多模态模型 M4 参数规模达 2.74 万亿",
+    "link": "https://www.pingwest.com/w/320240",
+    "source": "品玩",
+    "category": "other",
+    "summary": "MiniMax\n\n\n\nMiniMax 发布原生多模态模型 M4 参数规模达 2.74 万亿\n\n据 MiniMax 官方消息，MiniMax 推出原生多模态大模型 MiniMax M4，总参数 2.74 万亿，单 Token 激活参数 660 亿，支持百万 Token 上下文。在编程、专业知识、芯片设计、金融商业、设计（3D 建模、游戏、视频制作）及 Computer Use 等任务上，M4 位居开",
+    "keywords": [
+      "大模型",
+      "MiniMax"
+    ],
+    "date": "2026-12-04"
+  },
+  {
+    "title": "让“AI时代”成为“人的时代”：2026 S大会寻找“解法”",
+    "link": "https://www.pingwest.com/w/320238",
+    "source": "品玩",
+    "category": "other",
+    "summary": "中关村\n\n\n\n让“AI时代”成为“人的时代”：2026 S大会寻找“解法”",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-04"
+  },
+  {
+    "title": "前苹果软件设计负责人艾伦·戴伊谈加盟 Meta：AI 将重塑计算未来",
+    "link": "https://www.pingwest.com/w/320237",
+    "source": "品玩",
+    "category": "other",
+    "summary": "META\n\n\n\n前苹果软件设计负责人艾伦·戴伊谈加盟 Meta：AI 将重塑计算未来\n\n据 MacRumors 报道，记者马克·古尔曼在其 Power On 播客节目中采访了去年卸任苹果软件设计负责人、现任 Meta 设计主管的艾伦·戴伊（Alan Dye），戴伊在节目中首次详述其职业变动的原因。",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-04"
+  },
+  {
+    "title": "OpenAI 披露 AI 模型对齐度评估方法 明确三类度量的能力边界",
+    "link": "https://www.pingwest.com/w/320236",
+    "source": "品玩",
+    "category": "other",
+    "summary": "OpenAI\n\n\n\nOpenAI 披露 AI 模型对齐度评估方法 明确三类度量的能力边界\n\nOpenAI 官网发布题为《我们如何衡量对齐度》的技术文章，系统介绍其在模型对齐评估上投入的三类方法，并说明各自能揭示的问题与固有局限。",
+    "keywords": [
+      "AI",
+      "OpenAI"
+    ],
+    "date": "2026-12-04"
+  },
+  {
+    "title": "八家科技企业联署声明 呼吁加快向后量子密码学迁移",
+    "link": "https://www.pingwest.com/w/320232",
+    "source": "品玩",
+    "category": "other",
+    "summary": "密码\n\n\n\n八家科技企业联署声明 呼吁加快向后量子密码学迁移\n\n亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI与甲骨文八家云基础设施与人工智能领域企业发表联合声明，敦促全球各类机构尽快过渡到后量子密码学（PQC）。",
+    "keywords": [
+      "AI",
+      "人工智能",
+      "OpenAI",
+      "Anthropic",
+      "智能"
+    ],
+    "date": "2026-12-04"
+  },
+  {
+    "title": "The biggest obstacle to runaway AI is paying for compute",
+    "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+    "keywords": [
+      "AI",
+      "Agent"
+    ],
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+    "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-04"
+  },
+  {
     "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
     "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
     "source": "TechCrunch",
@@ -130,17 +284,6 @@
     "date": "2026-12-03"
   },
   {
-    "title": "DeepSeek 开源 DeepInfer 推理代码 提升昇腾推理性能",
-    "link": "https://www.pingwest.com/w/320179",
-    "source": "品玩",
-    "category": "other",
-    "summary": "DEEPseek\n\n\n\nDeepSeek 开源 DeepInfer 推理代码 提升昇腾推理性能\n\nDeepSeek 宣布正式开源 DeepInfer 在华为昇腾平台上的生产级推理代码。本次开源版本系统性地优化了核心算子、通信与内存管理、推理流程与任务调度等关键环节。",
-    "keywords": [
-      "DeepSeek"
-    ],
-    "date": "2026-12-03"
-  },
-  {
     "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
     "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
     "source": "TechCrunch",
@@ -242,134 +385,6 @@
     "date": "2026-12-03"
   },
   {
-    "title": "Anthropic 推出 Apple Watch 版 Claude 应用 支持全量用户语音交互",
-    "link": "https://www.pingwest.com/w/320162",
-    "source": "品玩",
-    "category": "other",
-    "summary": "Claude\n\n\n\nAnthropic 推出 Apple Watch 版 Claude 应用 支持全量用户语音交互\n\n据 TechCrunch 报道，Anthropic 正式推出适用于 Apple Watch 的 Claude 应用，用户可直接通过智能手表与 AI 助手进行语音对话。该应用面向包括免费方案在内的所有订阅用户开放。",
-    "keywords": [
-      "AI",
-      "Anthropic",
-      "Claude",
-      "智能"
-    ],
-    "date": "2026-12-02"
-  },
-  {
-    "title": "AI 聊天应用 Character.AI 破产清算 拟拍卖 2100 万账户数据",
-    "link": "https://www.pingwest.com/w/320150",
-    "source": "品玩",
-    "category": "other",
-    "summary": "Character.AI\n\n\n\nAI 聊天应用 Character.AI 破产清算 拟拍卖 2100 万账户数据\n\n据 TechCrunch 报道，陷入破产清算的 AI 聊天应用 Character.AI 正将其约 2100 万账户的数据资产挂牌拍卖，内容包括用户对话记录、IP 地址、位置元数据，以及部分账户的内部风险评估标签。",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-02"
-  },
-  {
-    "title": "Qoder 发布 QBot 功能 支持多 Bot 协同与云端自主执行",
-    "link": "https://www.pingwest.com/w/320148",
-    "source": "品玩",
-    "category": "other",
-    "summary": "阿里云\n\n\n\nQoder 发布 QBot 功能 支持多 Bot 协同与云端自主执行\n\n在阿里云“码上2027”大会上，Qoder 正式发布全新 QBot 功能。该功能定位为“0门槛配置、7×24在线、自主完成任务”的 AI 团队，用户输入目标后，QBot 即可动态组织多个 Bot 分工协作，并根据任务进展推进交付。",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-02"
-  },
-  {
-    "title": "倒计时7天！一年一度的AI年终大戏，不要错过！",
-    "link": "https://www.pingwest.com/a/320142",
-    "source": "品玩",
-    "category": "other",
-    "summary": "倒计时7天！一年一度的AI年终大戏，不要错过！",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-02"
-  },
-  {
-    "title": "重磅大佬到场！中国信通院 华为 AMD 快手 MiniMax 商汤 开悟 万国 ……",
-    "link": "https://www.pingwest.com/a/320141",
-    "source": "品玩",
-    "category": "other",
-    "summary": "重磅大佬到场！中国信通院 华为 AMD 快手 MiniMax 商汤 开悟 万国 ……",
-    "keywords": [
-      "MiniMax",
-      "商汤"
-    ],
-    "date": "2026-12-02"
-  },
-  {
-    "title": "最新议程与嘉宾阵容公布!2027中国AIoT产业年会,11月27日深圳见",
-    "link": "https://www.pingwest.com/a/320140",
-    "source": "品玩",
-    "category": "other",
-    "summary": "最新议程与嘉宾阵容公布!2027中国AIoT产业年会,11月27日深圳见",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-02"
-  },
-  {
-    "title": "MEET未来2026完美收官：以思辨破局，奔赴AI新征程",
-    "link": "https://www.pingwest.com/a/320139",
-    "source": "品玩",
-    "category": "other",
-    "summary": "MEET未来2026完美收官：以思辨破局，奔赴AI新征程",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-02"
-  },
-  {
-    "title": "Google Antigravity 调整模型阵容并更新服务条款",
-    "link": "https://www.pingwest.com/w/320130",
-    "source": "品玩",
-    "category": "other",
-    "summary": "谷歌\n\n\n\nGoogle Antigravity 调整模型阵容并更新服务条款\n\n据 cnbeta 报道，Google 旗下 AI 编程平台 Antigravity 迎来新一轮调整，正式下架 Gemini 3.8 Flash 与 Gemini 4 Argon 两款模型，并重置所有用户的 Gemini 模型使用额度，将计算资源集中至 Gemini 4 Neon 等新一代模型。两款模型已于当地时间11月",
-    "keywords": [
-      "AI",
-      "Gemini"
-    ],
-    "date": "2026-12-02"
-  },
-  {
-    "title": "OpenAI 与亚马逊云科技宣布扩大合作 推进企业级 AI 落地",
-    "link": "https://www.pingwest.com/w/320129",
-    "source": "品玩",
-    "category": "other",
-    "summary": "OpenAI\n\n\n\nOpenAI 与亚马逊云科技宣布扩大合作 推进企业级 AI 落地\n\nOpenAI 与亚马逊云科技（AWS）宣布进一步扩大双方合作，帮助企业加强安全防护并将 AI 投入生产环境，合作内容包括在 Amazon Bedrock 上线 AI 模型、为符合条件的客户提供算力额度及联合工程支持。",
-    "keywords": [
-      "AI",
-      "OpenAI"
-    ],
-    "date": "2026-12-02"
-  },
-  {
-    "title": "亚马逊发布开放权重 AI 模型 Ergo 面向智能体与软件开发场景",
-    "link": "https://www.pingwest.com/w/320128",
-    "source": "品玩",
-    "category": "other",
-    "summary": "亚马逊\n\n\n\n亚马逊发布开放权重 AI 模型 Ergo 面向智能体与软件开发场景\n\n据 The decoder报道， 亚马逊近日正式发布自研开放权重 AI 模型 Ergo，该模型专为软件开发与自主智能体场景设计，总参数规模达 1.1 万亿，每个 Token 激活 550 亿参数，上下文窗口为 100 万 Token。",
-    "keywords": [
-      "AI",
-      "智能"
-    ],
-    "date": "2026-12-02"
-  },
-  {
-    "title": "火山引擎发布新一代豆包语音合成模型 Seed TTS 3.0",
-    "link": "https://www.pingwest.com/w/320114",
-    "source": "品玩",
-    "category": "other",
-    "summary": "火山引擎\n\n\n\n火山引擎发布新一代豆包语音合成模型 Seed TTS 3.0\n\n火山引擎正式推出新一代豆包语音合成模型 Seed TTS 3.0。该模型围绕语音生成最核心的表现力、还原度与覆盖度，在情感控制、声音复刻、多语种与方言支持三大能力上全面升级，原生支持80余个情感控制标签，提供1000余个官方音色，覆盖100多种语言及17种中文方言。",
-    "keywords": [
-      "豆包"
-    ],
-    "date": "2026-12-02"
-  },
-  {
     "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
     "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
     "source": "TechCrunch",
@@ -440,28 +455,6 @@
       "AI",
       "Anthropic",
       "Claude"
-    ],
-    "date": "2026-12-02"
-  },
-  {
-    "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
-    "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-02"
-  },
-  {
-    "title": "Motional goes driverless in Las Vegas",
-    "link": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
-    "keywords": [
-      "AI"
     ],
     "date": "2026-12-02"
   }
