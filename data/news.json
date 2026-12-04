@@ -1,5 +1,247 @@
 [
   {
+    "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+    "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Qoder 发布 QBot，让一个人也能带一支 AI 团队干活",
+    "link": "https://www.pingwest.com/a/320209",
+    "source": "品玩",
+    "category": "other",
+    "summary": "Qoder 发布 QBot，让一个人也能带一支 AI 团队干活\n\n一个 Bot 干一个岗位，人只做判断和决策。",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-03"
+  },
+  {
+    "title": "Anthropic 要借 AWS偷DeepSeek们的家了",
+    "link": "https://www.pingwest.com/a/320197",
+    "source": "品玩",
+    "category": "other",
+    "summary": "Anthropic 要借 AWS偷DeepSeek们的家了\n\n趁你停滞，要你商业模式的命",
+    "keywords": [
+      "Anthropic",
+      "DeepSeek"
+    ],
+    "date": "2026-12-03"
+  },
+  {
+    "title": "给 AI 发一张正式工牌：千余家企业试水后，豆包工作 AI 同事来了",
+    "link": "https://www.pingwest.com/a/320198",
+    "source": "品玩",
+    "category": "other",
+    "summary": "给 AI 发一张正式工牌：千余家企业试水后，豆包工作 AI 同事来了\n\n公司飞书里来了个 AI 同事。",
+    "keywords": [
+      "AI",
+      "豆包"
+    ],
+    "date": "2026-12-03"
+  },
+  {
+    "title": "一台机器人要出门，电池得先学会“走路”",
+    "link": "https://www.pingwest.com/w/320199",
+    "source": "品玩",
+    "category": "other",
+    "summary": "欣旺达\n\n\n\n一台机器人要出门，电池得先学会“走路”",
+    "keywords": [
+      "机器人"
+    ],
+    "date": "2026-12-03"
+  },
+  {
+    "title": "微信研究团队开源端侧统一模型 WePM 以一套骨干支撑三类 AI 能力",
+    "link": "https://www.pingwest.com/w/320192",
+    "source": "品玩",
+    "category": "other",
+    "summary": "微信\n\n\n\n微信研究团队开源端侧统一模型 WePM 以一套骨干支撑三类 AI 能力\n\n据微信AI官方消息，针对端侧 AI 应用中多模型独立部署带来的参数存储、内存占用与计算开销等冗余问题，微信研究团队提出并开源统一模型系列 WePocketModel（WePM），让表征、生成与决策三类任务共享同一个视觉—语言骨干，以一套核心参数支撑多类能力。",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-03"
+  },
+  {
+    "title": "Groq 任命前 Google Cloud 高管萨钦·古普塔为新任首席执行官",
+    "link": "https://www.pingwest.com/w/320191",
+    "source": "品玩",
+    "category": "other",
+    "summary": "Groq\n\n\n\nGroq 任命前 Google Cloud 高管萨钦·古普塔为新任首席执行官\n\n据 unite.ai 报道，AI 云服务公司 Groq 宣布任命萨钦·古普塔为新任首席执行官。古普塔此前担任 Google Cloud 基础设施与解决方案事业部副总裁兼总经理，负责全球扩张，并管理网络、存储、分布式云及可靠性等领域的产品与工程团队。",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-03"
+  },
+  {
+    "title": "谷歌发布 Gemini 4 Live 系列模型 实时语音初始延迟降至 0.39 秒",
+    "link": "https://www.pingwest.com/w/320189",
+    "source": "品玩",
+    "category": "other",
+    "summary": "谷歌\n\n\n\n谷歌发布 Gemini 4 Live 系列模型 实时语音初始延迟降至 0.39 秒\n\n据谷歌官方消息，谷歌宣布推出 Gemini 4 Live 与 Gemini 4 Live Translate 两款实时语音模型，并同步上线逾 2000 种预置音色。",
+    "keywords": [
+      "Gemini"
+    ],
+    "date": "2026-12-03"
+  },
+  {
+    "title": "OpenAI 将 Dots 智能体扩展至全球 Plus 用户 新增支付与多渠道访问能力",
+    "link": "https://www.pingwest.com/w/320188",
+    "source": "品玩",
+    "category": "other",
+    "summary": "OpenAI\n\n\n\nOpenAI 将 Dots 智能体扩展至全球 Plus 用户 新增支付与多渠道访问能力\n\n据 unite.ai 报道，OpenAI 宣布，其 Dots 智能体现已面向全球 ChatGPT Plus 订阅用户开放，Pro、Business Standard 和 Business Premium 套餐用户同步获得使用权限，服务范围进一步扩展至欧洲经济区、英国和瑞士。C",
+    "keywords": [
+      "AI",
+      "OpenAI",
+      "GPT",
+      "ChatGPT",
+      "智能"
+    ],
+    "date": "2026-12-03"
+  },
+  {
+    "title": "特斯拉取消 AI4.5 车载芯片项目 转向评估 AI5 与 AI6 适配方案",
+    "link": "https://www.pingwest.com/w/320187",
+    "source": "品玩",
+    "category": "other",
+    "summary": "特斯拉\n\n\n\n特斯拉取消 AI4.5 车载芯片项目 转向评估 AI5 与 AI6 适配方案\n\n据 The Information 报道，特斯拉已取消原计划用于支持全自动驾驶功能的 AI4.5 芯片项目。首席执行官埃隆·马斯克在该项目开发过程中遭遇内存带宽问题后决定放弃该芯片。",
+    "keywords": [
+      "AI",
+      "自动驾驶"
+    ],
+    "date": "2026-12-03"
+  },
+  {
+    "title": "OpenAI 与 SpaceX 达成新协议 Astra 等模型继续供应 Grok Build",
+    "link": "https://www.pingwest.com/w/320186",
+    "source": "品玩",
+    "category": "other",
+    "summary": "OpenAI\n\n\n\nOpenAI 与 SpaceX 达成新协议 Astra 等模型继续供应 Grok Build\n\n据explain.ai 报道，，OpenAI 与 SpaceX 宣布达成新协议，将包括 Astra 在内的 OpenAI 模型继续提供给 Grok Build（原 Cursor）使用，此前计划的模型断供安排随之取消。",
+    "keywords": [
+      "AI",
+      "OpenAI",
+      "Grok"
+    ],
+    "date": "2026-12-03"
+  },
+  {
+    "title": "DeepSeek 开源 DeepInfer 推理代码 提升昇腾推理性能",
+    "link": "https://www.pingwest.com/w/320179",
+    "source": "品玩",
+    "category": "other",
+    "summary": "DEEPseek\n\n\n\nDeepSeek 开源 DeepInfer 推理代码 提升昇腾推理性能\n\nDeepSeek 宣布正式开源 DeepInfer 在华为昇腾平台上的生产级推理代码。本次开源版本系统性地优化了核心算子、通信与内存管理、推理流程与任务调度等关键环节。",
+    "keywords": [
+      "DeepSeek"
+    ],
+    "date": "2026-12-03"
+  },
+  {
+    "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+    "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-03"
+  },
+  {
+    "title": "The most important indicator in AI hasn’t turned red yet",
+    "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-03"
+  },
+  {
+    "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+    "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-03"
+  },
+  {
+    "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+    "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-03"
+  },
+  {
+    "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+    "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nv",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-03"
+  },
+  {
+    "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+    "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+    "source": "TechCrunch",
+    "category": "funding",
+    "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-03"
+  },
+  {
+    "title": "Dew’s new web browser is an Arc alternative with AI agents",
+    "link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
+    "keywords": [
+      "AI",
+      "Agent"
+    ],
+    "date": "2026-12-03"
+  },
+  {
+    "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+    "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-03"
+  },
+  {
+    "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+    "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+    "keywords": [
+      "AI",
+      "OpenAI"
+    ],
+    "date": "2026-12-03"
+  },
+  {
     "title": "Anthropic 推出 Apple Watch 版 Claude 应用 支持全量用户语音交互",
     "link": "https://www.pingwest.com/w/320162",
     "source": "品玩",
@@ -132,7 +374,7 @@
     "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
     "source": "TechCrunch",
     "category": "other",
-    "summary": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+    "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
     "keywords": [
       "AI"
     ],
@@ -143,7 +385,7 @@
     "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
     "source": "TechCrunch",
     "category": "other",
-    "summary": "The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool.",
+    "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
     "keywords": [
       "AI",
       "Perplexity"
@@ -202,7 +444,7 @@
     "date": "2026-12-02"
   },
   {
-    "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+    "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
     "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
     "source": "TechCrunch",
     "category": "other",
@@ -222,252 +464,5 @@
       "AI"
     ],
     "date": "2026-12-02"
-  },
-  {
-    "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-    "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
-    "keywords": [
-      "AI",
-      "Agent",
-      "OpenAI",
-      "Anthropic"
-    ],
-    "date": "2026-12-02"
-  },
-  {
-    "title": "OpenAI 高管发文呼应超级智能管控主张 提出动态能力上限原则",
-    "link": "https://www.pingwest.com/w/320096",
-    "source": "品玩",
-    "category": "other",
-    "summary": "OpenAI\n\n\n\nOpenAI 高管发文呼应超级智能管控主张 提出动态能力上限原则\n\n据 TechCrunch 报道，在 Anthropic 首席执行官发表前沿 AI 监管提案文章数小时后，OpenAI 首席执行官萨姆·奥特曼与总裁格雷格·布罗克曼发布联合博文，表达相似立场，但内容更为简略，未提及外部监管介入。",
-    "keywords": [
-      "AI",
-      "OpenAI",
-      "Anthropic",
-      "智能"
-    ],
-    "date": "2026-12-01"
-  },
-  {
-    "title": "苹果推出 Siri AI 新闻合作计划 付费接入多家权威媒体内容",
-    "link": "https://www.pingwest.com/w/320095",
-    "source": "品玩",
-    "category": "other",
-    "summary": "Siri\n\n\n\n苹果推出 Siri AI 新闻合作计划 付费接入多家权威媒体内容\n\n据 MACWorld 报道，苹果公司近日宣布为旗下语音助手 Siri AI 推出一项全新新闻合作计划，将与数十家新闻机构开展合作，为 AI 助手提供实时报道与历史新闻档案内容，并以付费方式取代行业常见的免费抓取模式。",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-01"
-  },
-  {
-    "title": "AWS 发布 Quick 多项更新 推出 AI 原生办公套件与行业定制目录",
-    "link": "https://www.pingwest.com/w/320094",
-    "source": "品玩",
-    "category": "other",
-    "summary": "AWS\n\n\n\nAWS 发布 Quick 多项更新 推出 AI 原生办公套件与行业定制目录\n\n亚马逊云科技（AWS）近日宣布对 AI 工作台 AWS Quick 进行多项更新，推出 AI 原生生产力工具 Quick Docs、Quick Sheets 和 Quick Slides，并上线行业定制目录、深化与惠普（HP）合作及集成 agentic 工程系统 Kiro。",
-    "keywords": [
-      "AI",
-      "Agent"
-    ],
-    "date": "2026-12-01"
-  },
-  {
-    "title": "WPS成为中国航展“独家AI办公合作伙伴”，助力观展体验升级",
-    "link": "https://www.pingwest.com/w/320089",
-    "source": "品玩",
-    "category": "other",
-    "summary": "WPS AI\n\n\n\nWPS成为中国航展“独家AI办公合作伙伴”，助力观展体验升级",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-01"
-  },
-  {
-    "title": "阶跃星辰发布新一代旗舰模型 Step 5 智能指数与推理效率双提升",
-    "link": "https://www.pingwest.com/w/320084",
-    "source": "品玩",
-    "category": "other",
-    "summary": "阶跃星辰\n\n\n\n阶跃星辰发布新一代旗舰模型 Step 5 智能指数与推理效率双提升\n\n阶跃星辰今日正式发布新一代旗舰基座模型 Step 5。该模型延续 Step 5 Preview 架构，在综合智能水平与推理效率上实现全面提升。",
-    "keywords": [
-      "智能"
-    ],
-    "date": "2026-12-01"
-  },
-  {
-    "title": "AI 编程工具 Cursor 正式更名为 Grok Build",
-    "link": "https://www.pingwest.com/w/320082",
-    "source": "品玩",
-    "category": "other",
-    "summary": "grok\n\n\n\nAI 编程工具 Cursor 正式更名为 Grok Build\n\n据 mezha 报道，SpaceX 在完成对 AI 初创公司 Cursor 的收购后，正将其旗下 AI 编程工具统一至同一品牌之下。",
-    "keywords": [
-      "AI",
-      "Grok"
-    ],
-    "date": "2026-12-01"
-  },
-  {
-    "title": "当黑客松不再采数据训模型：具身模型“开箱即用”，产业应用是更大“赛场”",
-    "link": "https://www.pingwest.com/a/320075",
-    "source": "品玩",
-    "category": "other",
-    "summary": "当黑客松不再采数据训模型：具身模型“开箱即用”，产业应用是更大“赛场”\n\n48小时150个任务，机器人开发进入「API时代」。",
-    "keywords": [
-      "机器人"
-    ],
-    "date": "2026-12-01"
-  },
-  {
-    "title": "OpenAI 提出超级智能发展两项原则 主张建立行业共享安全标准",
-    "link": "https://www.pingwest.com/w/320077",
-    "source": "品玩",
-    "category": "other",
-    "summary": "OpenAI\n\n\n\nOpenAI 提出超级智能发展两项原则 主张建立行业共享安全标准\n\nOpenAI 近日发布文章，阐述该公司对超级智能发展的核心主张，提出两项塑造行业标准的基本原则，并呼吁各前沿实验室共同建立超级智能的通用安全规范。",
-    "keywords": [
-      "AI",
-      "OpenAI",
-      "智能"
-    ],
-    "date": "2026-12-01"
-  },
-  {
-    "title": "Anthropic 提出前沿 AI 监管框架并披露多项自愿安全措施",
-    "link": "https://www.pingwest.com/w/320076",
-    "source": "品玩",
-    "category": "other",
-    "summary": "Anthropic\n\n\n\nAnthropic 提出前沿 AI 监管框架并披露多项自愿安全措施\n\nAnthropic 首席执行官 Dario Amodei 近日发表署名文章，提出前沿 AI 监管政策框架，并披露公司已采取的一系列自愿性安全措施。",
-    "keywords": [
-      "AI",
-      "Anthropic"
-    ],
-    "date": "2026-12-01"
-  },
-  {
-    "title": "You can now use Claude by talking to your Apple Watch",
-    "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
-    "keywords": [
-      "Claude"
-    ],
-    "date": "2026-12-01"
-  },
-  {
-    "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-    "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-01"
-  },
-  {
-    "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-    "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-01"
-  },
-  {
-    "title": "Meta’s Muse Charm is officially on sale",
-    "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-01"
-  },
-  {
-    "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-    "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomo",
-    "keywords": [
-      "AI",
-      "Agent",
-      "OpenAI",
-      "Anthropic"
-    ],
-    "date": "2026-12-01"
-  },
-  {
-    "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-    "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-01"
-  },
-  {
-    "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
-    "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-01"
-  },
-  {
-    "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
-    "link": "https://www.pingwest.com/w/320074",
-    "source": "品玩",
-    "category": "other",
-    "summary": "大模型\n\n\n\n无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
-    "keywords": [
-      "AI",
-      "大模型",
-      "Agent"
-    ],
-    "date": "2026-11-30"
-  },
-  {
-    "title": "被上一代 AI 游戏开发者踩过的坑，正在成为下一代路灯",
-    "link": "https://www.pingwest.com/a/320044",
-    "source": "品玩",
-    "category": "other",
-    "summary": "被上一代 AI 游戏开发者踩过的坑，正在成为下一代路灯\n\n一边给算力，一边出难题，腾讯游戏创作大赛在找什么？",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-11-30"
-  },
-  {
-    "title": "通义千问发布全双工实时语音模型 Qwen-Audio-3.1-Live 支持边听边说边办事",
-    "link": "https://www.pingwest.com/w/320052",
-    "source": "品玩",
-    "category": "other",
-    "summary": "通义千问\n\n\n\n通义千问发布全双工实时语音模型 Qwen-Audio-3.1-Live 支持边听边说边办事\n\n通义千问今天正式发布面向实时通话与任务协作的全双工实时语音模型 Qwen-Audio-3.1-Live。",
-    "keywords": [
-      "通义千问"
-    ],
-    "date": "2026-11-30"
-  },
-  {
-    "title": "从处理琐碎日常，到真正的提高效率，TRAE 宝如何成为 PA 的分水岭",
-    "link": "https://www.pingwest.com/a/320040",
-    "source": "品玩",
-    "category": "other",
-    "summary": "从处理琐碎日常，到真正的提高效率，TRAE 宝如何成为 PA 的分水岭\n\n随身 AI 开发助理的样子",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-11-30"
   }
 ]
