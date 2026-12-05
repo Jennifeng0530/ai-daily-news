@@ -11,6 +11,17 @@
     "date": "2026-12-05"
   },
   {
+    "title": "Jensen Huang does not recall",
+    "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-05"
+  },
+  {
     "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
     "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
     "source": "TechCrunch",
@@ -438,18 +449,6 @@
     "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
     "keywords": [
       "AI"
-    ],
-    "date": "2026-12-02"
-  },
-  {
-    "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-    "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
-    "keywords": [
-      "AI",
-      "Perplexity"
     ],
     "date": "2026-12-02"
   }
