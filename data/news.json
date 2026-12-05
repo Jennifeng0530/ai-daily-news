@@ -1,5 +1,39 @@
 [
   {
+    "title": "荣耀人形机器人亮相清迈UTMB 助力全球精英越野跑者再创佳绩",
+    "link": "https://www.pingwest.com/w/320269",
+    "source": "品玩",
+    "category": "other",
+    "summary": "荣耀\n\n\n\n荣耀人形机器人亮相清迈UTMB 助力全球精英越野跑者再创佳绩",
+    "keywords": [
+      "机器人"
+    ],
+    "date": "2026-12-05"
+  },
+  {
+    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+    "source": "TechCrunch",
+    "category": "key_news",
+    "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-05"
+  },
+  {
+    "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+    "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+    "keywords": [
+      "AI",
+      "OpenAI"
+    ],
+    "date": "2026-12-05"
+  },
+  {
     "title": "Mistral 发布首个物理基础模型 Crashtral 面向整车碰撞仿真",
     "link": "https://www.pingwest.com/w/320253",
     "source": "品玩",
@@ -127,6 +161,18 @@
       "OpenAI",
       "Anthropic",
       "智能"
+    ],
+    "date": "2026-12-04"
+  },
+  {
+    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+    "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+    "keywords": [
+      "AI",
+      "OpenAI"
     ],
     "date": "2026-12-04"
   },
@@ -404,57 +450,6 @@
     "keywords": [
       "AI",
       "Perplexity"
-    ],
-    "date": "2026-12-02"
-  },
-  {
-    "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-    "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
-    "keywords": [
-      "AI",
-      "Agent"
-    ],
-    "date": "2026-12-02"
-  },
-  {
-    "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-    "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-02"
-  },
-  {
-    "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-    "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
-    "keywords": [
-      "AI",
-      "Agent",
-      "OpenAI",
-      "GPT",
-      "ChatGPT"
-    ],
-    "date": "2026-12-02"
-  },
-  {
-    "title": "AWS is making Anthropic Claude available on-premises for the first time",
-    "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
-    "keywords": [
-      "AI",
-      "Anthropic",
-      "Claude"
     ],
     "date": "2026-12-02"
   }
