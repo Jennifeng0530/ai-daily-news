@@ -1,5 +1,63 @@
 [
   {
+    "title": "芯片出货1000万+、链接25万+开发者！地瓜机器人Agentic Making让创造直达物理世界",
+    "link": "https://www.pingwest.com/w/320324",
+    "source": "品玩",
+    "category": "other",
+    "summary": "芯片\n\n\n\n芯片出货1000万+、链接25万+开发者！地瓜机器人Agentic Making让创造直达物理世界",
+    "keywords": [
+      "Agent",
+      "机器人"
+    ],
+    "date": "2026-12-07"
+  },
+  {
+    "title": "AI办公无新事",
+    "link": "https://www.pingwest.com/a/320306",
+    "source": "品玩",
+    "category": "other",
+    "summary": "AI办公无新事\n\nAI很远，办公软件很近",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-07"
+  },
+  {
+    "title": "本周AI项目推荐｜Persom、Vivix、AirBuild...应用层正在复苏？",
+    "link": "https://www.pingwest.com/a/320276",
+    "source": "品玩",
+    "category": "other",
+    "summary": "本周AI项目推荐｜Persom、Vivix、AirBuild...应用层正在复苏？\n\nAI 应用层回暖，本周精选四个个人 Agent 与互动视频项目。",
+    "keywords": [
+      "AI",
+      "Agent"
+    ],
+    "date": "2026-12-07"
+  },
+  {
+    "title": "xAI华人联创创业：要让AI预测未来，先造个“时光机”出来",
+    "link": "https://www.pingwest.com/a/320268",
+    "source": "品玩",
+    "category": "other",
+    "summary": "xAI华人联创创业：要让AI预测未来，先造个“时光机”出来\n\n通过预测未来，让AI更强大",
+    "keywords": [
+      "AI",
+      "xAI"
+    ],
+    "date": "2026-12-07"
+  },
+  {
+    "title": "蚂蚁灵波等企业与中国电信战略签约，共同推动具身智能产业深度协同",
+    "link": "https://www.pingwest.com/w/320313",
+    "source": "品玩",
+    "category": "other",
+    "summary": "电信\n\n\n\n蚂蚁灵波等企业与中国电信战略签约，共同推动具身智能产业深度协同",
+    "keywords": [
+      "智能"
+    ],
+    "date": "2026-12-07"
+  },
+  {
     "title": "OpenAI 与 Anthropic 联合声明 AI 模型发现部分加密技术数学弱点",
     "link": "https://www.pingwest.com/w/320311",
     "source": "品玩",
@@ -97,6 +155,78 @@
     "date": "2026-12-07"
   },
   {
+    "title": "Instinct and DoorDash team up for agent-led deliveries",
+    "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+    "keywords": [
+      "AI",
+      "Agent"
+    ],
+    "date": "2026-12-07"
+  },
+  {
+    "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+    "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+    "keywords": [
+      "AI",
+      "LLM",
+      "DeepSeek"
+    ],
+    "date": "2026-12-07"
+  },
+  {
+    "title": "Suno wants to redefine what counts as AI-generated music with new label",
+    "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-07"
+  },
+  {
+    "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+    "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+    "keywords": [
+      "AI",
+      "OpenAI",
+      "GPT",
+      "ChatGPT"
+    ],
+    "date": "2026-12-07"
+  },
+  {
+    "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+    "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+    "source": "TechCrunch",
+    "category": "funding",
+    "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-07"
+  },
+  {
+    "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+    "link": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+    "source": "TechCrunch",
+    "category": "funding",
+    "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-07"
+  },
+  {
     "title": "可灵AI携手专业动画团队探索高品质长片制作，《疍家风云》在京首映",
     "link": "https://www.pingwest.com/w/320277",
     "source": "品玩",
@@ -123,7 +253,7 @@
     "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
     "source": "TechCrunch",
     "category": "other",
-    "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+    "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI-detection tool as “infallible.”",
     "keywords": [
       "AI"
     ],
@@ -315,21 +445,6 @@
     "date": "2026-12-04"
   },
   {
-    "title": "八家科技企业联署声明 呼吁加快向后量子密码学迁移",
-    "link": "https://www.pingwest.com/w/320232",
-    "source": "品玩",
-    "category": "other",
-    "summary": "密码\n\n\n\n八家科技企业联署声明 呼吁加快向后量子密码学迁移\n\n亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI与甲骨文八家云基础设施与人工智能领域企业发表联合声明，敦促全球各类机构尽快过渡到后量子密码学（PQC）。",
-    "keywords": [
-      "AI",
-      "人工智能",
-      "OpenAI",
-      "Anthropic",
-      "智能"
-    ],
-    "date": "2026-12-04"
-  },
-  {
     "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
     "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
     "source": "TechCrunch",
@@ -352,93 +467,5 @@
       "Agent"
     ],
     "date": "2026-12-04"
-  },
-  {
-    "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-    "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-04"
-  },
-  {
-    "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-    "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-04"
-  },
-  {
-    "title": "Qoder 发布 QBot，让一个人也能带一支 AI 团队干活",
-    "link": "https://www.pingwest.com/a/320209",
-    "source": "品玩",
-    "category": "other",
-    "summary": "Qoder 发布 QBot，让一个人也能带一支 AI 团队干活\n\n一个 Bot 干一个岗位，人只做判断和决策。",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-03"
-  },
-  {
-    "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-    "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-03"
-  },
-  {
-    "title": "The most important indicator in AI hasn’t turned red yet",
-    "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-03"
-  },
-  {
-    "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-    "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-03"
-  },
-  {
-    "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-    "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-03"
-  },
-  {
-    "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-    "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nv",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-03"
   }
 ]
