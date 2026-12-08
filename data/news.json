@@ -1,5 +1,118 @@
 [
   {
+    "title": "腾讯启动碳寻计划3.0：开放真实数据与场景，面向全球征集AI创新团队",
+    "link": "https://www.pingwest.com/w/320396",
+    "source": "品玩",
+    "category": "other",
+    "summary": "腾讯\n\n\n\n腾讯启动碳寻计划3.0：开放真实数据与场景，面向全球征集AI创新团队",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-08"
+  },
+  {
+    "title": "OpenAI 明年推首款 AI 硬件 围绕 ChatGPT Dots 研发",
+    "link": "https://www.pingwest.com/w/320379",
+    "source": "品玩",
+    "category": "other",
+    "summary": "OpenAI\n\n\n\nOpenAI 明年推首款 AI 硬件 围绕 ChatGPT Dots 研发\n\n据 mlq.ai 报道，记者 Mark Gurman 报道，OpenAI 计划于明年推出其首款面向消费者的硬件设备。该设备将围绕 ChatGPT 的 Dots 智能体打造，设计理念与 Meta 为 Muse 智能体推出的 Charm 设备类似。",
+    "keywords": [
+      "AI",
+      "OpenAI",
+      "GPT",
+      "ChatGPT",
+      "智能"
+    ],
+    "date": "2026-12-08"
+  },
+  {
+    "title": "DoorDash 与 Instinct 合作 推出 AI 智能体代下单服务",
+    "link": "https://www.pingwest.com/w/320355",
+    "source": "品玩",
+    "category": "other",
+    "summary": "agent\n\n\n\nDoorDash 与 Instinct 合作 推出 AI 智能体代下单服务\n\n据 TechCrunch 报道，外卖平台 DoorDash 与 AI 智能体初创公司 Instinct 达成合作，为配送服务引入新的自动化层级。",
+    "keywords": [
+      "AI",
+      "Agent",
+      "智能"
+    ],
+    "date": "2026-12-08"
+  },
+  {
+    "title": "虎鲸文娱鲸锐AI平台联合首发阿里新一代视频生成模型HappyWan",
+    "link": "https://www.pingwest.com/w/320349",
+    "source": "品玩",
+    "category": "other",
+    "summary": "虎鲸\n\n\n\n虎鲸文娱鲸锐AI平台联合首发阿里新一代视频生成模型HappyWan",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-08"
+  },
+  {
+    "title": "MiniMax 开源 MFlashKV 加速组件 AI 长上下文推理成本可降逾九成",
+    "link": "https://www.pingwest.com/w/320338",
+    "source": "品玩",
+    "category": "other",
+    "summary": "MiniMax\n\n\n\nMiniMax 开源 MFlashKV 加速组件 AI 长上下文推理成本可降逾九成\n\n据 minimax 官方消息，MiniMax 正式开源 M4 模型依赖的高性能加速基础组件 MFlashKV，可实现加速器直接发起的远端 NVMe SSD 中 KVBlock 异步读写。",
+    "keywords": [
+      "AI",
+      "MiniMax"
+    ],
+    "date": "2026-12-08"
+  },
+  {
+    "title": "英伟达、微软、OpenAI 与 Notion 组建 Interoperable Context 工作组 推动 AI 智能体上下文互通",
+    "link": "https://www.pingwest.com/w/320337",
+    "source": "品玩",
+    "category": "other",
+    "summary": "AI大模型\n\n\n\n英伟达、微软、OpenAI 与 Notion 组建 Interoperable Context 工作组 推动 AI 智能体上下文互通\n\n据 siliconangle 报道，英伟达、微软、OpenAI 与 Notion 宣布组建名为 Interoperable Context（上下文互操作）的工作组，并发布公开信，旨在解决 AI 智能体之间数据与上下文难以共享的问题，降低跨平台协作",
+    "keywords": [
+      "AI",
+      "大模型",
+      "OpenAI",
+      "智能"
+    ],
+    "date": "2026-12-08"
+  },
+  {
+    "title": "阿里视频大模型HappyWan发布：45秒直出，一次成片",
+    "link": "https://www.pingwest.com/w/320334",
+    "source": "品玩",
+    "category": "other",
+    "summary": "阿里巴巴\n\n\n\n阿里视频大模型HappyWan发布：45秒直出，一次成片",
+    "keywords": [
+      "大模型"
+    ],
+    "date": "2026-12-08"
+  },
+  {
+    "title": "LG 电子将于 CES 2027 前发布搭载自研 AI 技术的新款电视",
+    "link": "https://www.pingwest.com/w/320331",
+    "source": "品玩",
+    "category": "other",
+    "summary": "LG\n\n\n\nLG 电子将于 CES 2027 前发布搭载自研 AI 技术的新款电视\n\n据 tradingview 报道，将于明年1月4日在拉斯维加斯举办新品发布活动，展示一款搭载自研人工智能技术的新款电视，该活动较为期四天的 CES 2027 正式开幕提前两天。",
+    "keywords": [
+      "AI",
+      "人工智能",
+      "智能"
+    ],
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Claude Code 自动起草反馈功能引争议 默认消耗用户 Token",
+    "link": "https://www.pingwest.com/w/320329",
+    "source": "品玩",
+    "category": "other",
+    "summary": "Claude\n\n\n\nClaude Code 自动起草反馈功能引争议 默认消耗用户 Token\n\n据 notebookcheck报道，Anthropic 旗下 AI 编程工具 Claude Code 因一项默认开启的“Claude 代拟反馈”（Claude-drafted feedback）功能引发开发者讨论。",
+    "keywords": [
+      "AI",
+      "Anthropic",
+      "Claude"
+    ],
+    "date": "2026-12-08"
+  },
+  {
     "title": "芯片出货1000万+、链接25万+开发者！地瓜机器人Agentic Making让创造直达物理世界",
     "link": "https://www.pingwest.com/w/320324",
     "source": "品玩",
@@ -327,122 +440,6 @@
       "OpenAI"
     ],
     "date": "2026-12-05"
-  },
-  {
-    "title": "Mistral 发布首个物理基础模型 Crashtral 面向整车碰撞仿真",
-    "link": "https://www.pingwest.com/w/320253",
-    "source": "品玩",
-    "category": "other",
-    "summary": "mistralAI\n\n\n\nMistral 发布首个物理基础模型 Crashtral 面向整车碰撞仿真\n\nMistral AI 推出首个物理基础模型 Mistral Crash Dynamics（简称 Crashtral），系其 Forged 模型家族的新成员，面向深度技术领域企业的工程研发场景。",
-    "keywords": [
-      "AI",
-      "Mistral"
-    ],
-    "date": "2026-12-04"
-  },
-  {
-    "title": "MiniMax M4 最全实测：1000+ 沙箱并发跑完 3,100+ 任务，3D 表现不输 Opus 5.5、Gemini 4",
-    "link": "https://www.pingwest.com/a/320239",
-    "source": "品玩",
-    "category": "other",
-    "summary": "MiniMax M4 最全实测：1000+ 沙箱并发跑完 3,100+ 任务，3D 表现不输 Opus 5.5、Gemini 4\n\n性能比肩头部模型，成本仅需零头，是 3D 与交互创作的高性价比之选。",
-    "keywords": [
-      "Gemini",
-      "MiniMax"
-    ],
-    "date": "2026-12-04"
-  },
-  {
-    "title": "MiniMax M4：国产算力+大规模RL，现在，我们可以继续Scale了",
-    "link": "https://www.pingwest.com/a/320243",
-    "source": "品玩",
-    "category": "other",
-    "summary": "MiniMax M4：国产算力+大规模RL，现在，我们可以继续Scale了\n\n这就是给“国模停滞”的第一个正面答案",
-    "keywords": [
-      "MiniMax"
-    ],
-    "date": "2026-12-04"
-  },
-  {
-    "title": "谷歌推出 AI 游戏创作实验平台 Pillowfort",
-    "link": "https://www.pingwest.com/w/320244",
-    "source": "品玩",
-    "category": "other",
-    "summary": "谷歌\n\n\n\n谷歌推出 AI 游戏创作实验平台 Pillowfort\n\n据谷歌官方消息，谷歌实验室推出全新实验性游戏创作平台 Pillowfort，面向二维与三维游戏的制作、调整、混剪与分享。该平台基于 Gemini 4 模型家族构建，用户可从创意、上传草图或改编他人作品起步，由平台承担重复性的设置、代码与素材生成工作，使创作者专注于玩法、节奏与美术表现。",
-    "keywords": [
-      "AI",
-      "Gemini"
-    ],
-    "date": "2026-12-04"
-  },
-  {
-    "title": "谷歌开源 MedGemma 2 面向健康 AI 开发者提供两种尺寸规格",
-    "link": "https://www.pingwest.com/w/320242",
-    "source": "品玩",
-    "category": "other",
-    "summary": "谷歌\n\n\n\n谷歌开源 MedGemma 2 面向健康 AI 开发者提供两种尺寸规格\n\n谷歌近日宣布其医疗大模型 MedGemma 2 正式开放使用。该模型基于 Gemma 4 架构打造，在原有问答能力基础上新增原生医疗工具调用与循证引用能力，并提供适配服务器与终端设备的两种规格。",
-    "keywords": [
-      "AI",
-      "大模型"
-    ],
-    "date": "2026-12-04"
-  },
-  {
-    "title": "阿里开源Qwen4系列首个中小尺寸模型 Qwen4-35B-A3B",
-    "link": "https://www.pingwest.com/w/320241",
-    "source": "品玩",
-    "category": "other",
-    "summary": "阿里\n\n\n\n阿里开源Qwen4系列首个中小尺寸模型 Qwen4-35B-A3B\n\n据阿里云官方消息，阿里千问大模型正式开源Qwen4系列首款中小尺寸模型Qwen4-35B-A3B。",
-    "keywords": [
-      "大模型"
-    ],
-    "date": "2026-12-04"
-  },
-  {
-    "title": "MiniMax 发布原生多模态模型 M4 参数规模达 2.74 万亿",
-    "link": "https://www.pingwest.com/w/320240",
-    "source": "品玩",
-    "category": "other",
-    "summary": "MiniMax\n\n\n\nMiniMax 发布原生多模态模型 M4 参数规模达 2.74 万亿\n\n据 MiniMax 官方消息，MiniMax 推出原生多模态大模型 MiniMax M4，总参数 2.74 万亿，单 Token 激活参数 660 亿，支持百万 Token 上下文。在编程、专业知识、芯片设计、金融商业、设计（3D 建模、游戏、视频制作）及 Computer Use 等任务上，M4 位居开",
-    "keywords": [
-      "大模型",
-      "MiniMax"
-    ],
-    "date": "2026-12-04"
-  },
-  {
-    "title": "让“AI时代”成为“人的时代”：2026 S大会寻找“解法”",
-    "link": "https://www.pingwest.com/w/320238",
-    "source": "品玩",
-    "category": "other",
-    "summary": "中关村\n\n\n\n让“AI时代”成为“人的时代”：2026 S大会寻找“解法”",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-04"
-  },
-  {
-    "title": "前苹果软件设计负责人艾伦·戴伊谈加盟 Meta：AI 将重塑计算未来",
-    "link": "https://www.pingwest.com/w/320237",
-    "source": "品玩",
-    "category": "other",
-    "summary": "META\n\n\n\n前苹果软件设计负责人艾伦·戴伊谈加盟 Meta：AI 将重塑计算未来\n\n据 MacRumors 报道，记者马克·古尔曼在其 Power On 播客节目中采访了去年卸任苹果软件设计负责人、现任 Meta 设计主管的艾伦·戴伊（Alan Dye），戴伊在节目中首次详述其职业变动的原因。",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-04"
-  },
-  {
-    "title": "OpenAI 披露 AI 模型对齐度评估方法 明确三类度量的能力边界",
-    "link": "https://www.pingwest.com/w/320236",
-    "source": "品玩",
-    "category": "other",
-    "summary": "OpenAI\n\n\n\nOpenAI 披露 AI 模型对齐度评估方法 明确三类度量的能力边界\n\nOpenAI 官网发布题为《我们如何衡量对齐度》的技术文章，系统介绍其在模型对齐评估上投入的三类方法，并说明各自能揭示的问题与固有局限。",
-    "keywords": [
-      "AI",
-      "OpenAI"
-    ],
-    "date": "2026-12-04"
   },
   {
     "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
