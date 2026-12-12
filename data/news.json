@@ -1,5 +1,29 @@
 [
   {
+    "title": "纳米大片流水线桌面版上线：AI 接手电脑，创意直达成片",
+    "link": "https://www.pingwest.com/w/320557",
+    "source": "品玩",
+    "category": "other",
+    "summary": "纳米AI\n\n\n\n纳米大片流水线桌面版上线：AI 接手电脑，创意直达成片",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-12"
+  },
+  {
+    "title": "OpenAI推出新一代AI旗舰模型GPT-6.3 Astra",
+    "link": "https://www.pingwest.com/w/320556",
+    "source": "品玩",
+    "category": "other",
+    "summary": "OpenAI\n\n\n\nOpenAI推出新一代AI旗舰模型GPT-6.3 Astra\n\nOpenAI近日正式发布全新旗舰模型GPT-6.3 Astra，主打编程、视觉设计与专业工作能力，在终端编程基准Terminal-Bench 4.1中得分领先同类产品，单项任务成本显著更低。",
+    "keywords": [
+      "AI",
+      "OpenAI",
+      "GPT"
+    ],
+    "date": "2026-12-12"
+  },
+  {
     "title": "谷歌为Chrome桌面版Gemini推出三项AI技能更新",
     "link": "https://www.pingwest.com/w/320549",
     "source": "品玩",
@@ -107,6 +131,39 @@
     "date": "2026-12-11"
   },
   {
+    "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+    "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-11"
+  },
+  {
+    "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+    "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+    "source": "TechCrunch",
+    "category": "funding",
+    "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-11"
+  },
+  {
+    "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+    "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sough",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-11"
+  },
+  {
     "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
     "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
     "source": "TechCrunch",
@@ -123,7 +180,7 @@
     "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
     "source": "TechCrunch",
     "category": "other",
-    "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+    "summary": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
     "keywords": [
       "AI"
     ],
@@ -263,31 +320,6 @@
     "date": "2026-12-10"
   },
   {
-    "title": "腾讯混元3D发布智能拓扑模型Hy3D PolyGen 3.0",
-    "link": "https://www.pingwest.com/w/320448",
-    "source": "品玩",
-    "category": "other",
-    "summary": "腾讯\n\n\n\n腾讯混元3D发布智能拓扑模型Hy3D PolyGen 3.0\n\n据腾讯官方消息，腾讯混元3D正式发布智能拓扑模型Hy3D PolyGen 3.0，旗舰版与快速版（Hy3D PolyGen 3.0 flash）同步上线，最快15秒即可生成高质量的原生四边面中低模。",
-    "keywords": [
-      "混元",
-      "智能"
-    ],
-    "date": "2026-12-10"
-  },
-  {
-    "title": "OpenAI计划推出二进制扫描服务",
-    "link": "https://www.pingwest.com/w/320446",
-    "source": "品玩",
-    "category": "other",
-    "summary": "OpenAI\n\n\n\nOpenAI计划推出二进制扫描服务\n\n据 Cnbeta 报道，OpenAI联合创始人兼总裁格雷格·布罗克曼周二在Brainstorm AI大会上宣布，公司计划推出一款新的网络安全产品。他表示，最新的网络安全专用模型GPT-6.2 Cyber在二进制分析方面达到了新的能力水平，不仅能够发现源代码中的问题，还能识别设备固件中的相关问题。",
-    "keywords": [
-      "AI",
-      "OpenAI",
-      "GPT"
-    ],
-    "date": "2026-12-10"
-  },
-  {
     "title": "Google engineer resigns over ‘reckless pace of AI development’",
     "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
     "source": "TechCrunch",
@@ -396,53 +428,6 @@
     "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
     "keywords": [
       "AI"
-    ],
-    "date": "2026-12-09"
-  },
-  {
-    "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-    "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-    "source": "TechCrunch",
-    "category": "funding",
-    "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
-    "keywords": [
-      "AI",
-      "neural network"
-    ],
-    "date": "2026-12-09"
-  },
-  {
-    "title": "AI’s Jevons paradox may be losing steam",
-    "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-09"
-  },
-  {
-    "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-    "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "Anthropic is also releasing a curated page of public artifacts.",
-    "keywords": [
-      "Anthropic",
-      "Claude"
-    ],
-    "date": "2026-12-09"
-  },
-  {
-    "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-    "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI",
-    "keywords": [
-      "AI",
-      "Agent"
     ],
     "date": "2026-12-09"
   }
