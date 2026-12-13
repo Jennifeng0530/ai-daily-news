@@ -24,6 +24,31 @@
     "date": "2026-12-12"
   },
   {
+    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+    "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure A",
+    "keywords": [
+      "AI",
+      "OpenAI",
+      "Anthropic"
+    ],
+    "date": "2026-12-12"
+  },
+  {
+    "title": "OpenAI reportedly sees major revenue slowdown",
+    "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+    "keywords": [
+      "AI",
+      "OpenAI"
+    ],
+    "date": "2026-12-12"
+  },
+  {
     "title": "谷歌为Chrome桌面版Gemini推出三项AI技能更新",
     "link": "https://www.pingwest.com/w/320549",
     "source": "品玩",
@@ -305,21 +330,6 @@
     "date": "2026-12-10"
   },
   {
-    "title": "谷歌Gemini企业智能体面向全球推出 支持调用多家AI模型",
-    "link": "https://www.pingwest.com/w/320449",
-    "source": "品玩",
-    "category": "other",
-    "summary": "GEMINI\n\n\n\n谷歌Gemini企业智能体面向全球推出 支持调用多家AI模型\n\n谷歌宣布，其Gemini企业智能体将于周三面向全球推出。企业用户除可调用谷歌自研的Gemini模型外，还可接入OpenAI与Anthropic等厂商的模型，其中OpenAI模型将于下周起以预览形式开放。该智能体可根据任务自动选择所用模型。",
-    "keywords": [
-      "AI",
-      "OpenAI",
-      "Anthropic",
-      "Gemini",
-      "智能"
-    ],
-    "date": "2026-12-10"
-  },
-  {
     "title": "Google engineer resigns over ‘reckless pace of AI development’",
     "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
     "source": "TechCrunch",
@@ -408,27 +418,5 @@
       "AI"
     ],
     "date": "2026-12-10"
-  },
-  {
-    "title": "Former product chief at X launches trust infrastructure startup called Foil",
-    "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
-    "keywords": [
-      "Agent"
-    ],
-    "date": "2026-12-09"
-  },
-  {
-    "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-    "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-    "source": "TechCrunch",
-    "category": "funding",
-    "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-09"
   }
 ]
