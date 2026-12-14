@@ -1,5 +1,160 @@
 [
   {
+    "title": "千问办公“应用”上线，用户可直接进入SaaS软件实现AI办公",
+    "link": "https://www.pingwest.com/w/320610",
+    "source": "品玩",
+    "category": "other",
+    "summary": "通义千问\n\n\n\n千问办公“应用”上线，用户可直接进入SaaS软件实现AI办公\n\n12月14日，千问办公上线“应用”，首批上架美图设计室、南方基金、销帮帮等20余款第三方SaaS软件，覆盖电商、设计、法律、金融、销售、教育等领域。",
+    "keywords": [
+      "AI",
+      "通义千问"
+    ],
+    "date": "2026-12-14"
+  },
+  {
+    "title": "AWS发布初创企业AI实践案例 分享从原型到产品的落地路径",
+    "link": "https://www.pingwest.com/w/320603",
+    "source": "品玩",
+    "category": "other",
+    "summary": "亚马逊云科技\n\n\n\nAWS发布初创企业AI实践案例 分享从原型到产品的落地路径\n\n据 TechCrunch 报道，AWS近日推出\"从草图到MVP\"系列内容，介绍三家初创企业如何借助AWS AI能力快速完成产品落地。",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-14"
+  },
+  {
+    "title": "AI实验室前安全员工转向立法领域 推动前沿AI研发监管",
+    "link": "https://www.pingwest.com/w/320599",
+    "source": "品玩",
+    "category": "other",
+    "summary": "AI安全\n\n\n\nAI实验室前安全员工转向立法领域 推动前沿AI研发监管\n\n据 TechCrunch 报道，上周两名前安全岗位员工（分别来自Anthropic与OpenAI）宣布，将把AI安全议题从实验室带向立法层面，认为不能指望AI企业自我监管。",
+    "keywords": [
+      "AI",
+      "OpenAI",
+      "Anthropic"
+    ],
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Anthropic发布超49万用户AI调查 最大规模定性研究结果公布",
+    "link": "https://www.pingwest.com/w/320597",
+    "source": "品玩",
+    "category": "other",
+    "summary": "Anthropic\n\n\n\nAnthropic发布超49万用户AI调查 最大规模定性研究结果公布\n\n据 TechCrunch 报道，Anthropic近日公布一项覆盖490,074名Claude及Claude Code用户的调查，询问AI对其生活的影响及用户诉求，公司称其为\"迄今规模最大的定性研究\"。受访者在被问及\"希望Anthropic做出何种改变\"时，呼声最高的是更负责任地推进AI安全（32%）",
+    "keywords": [
+      "AI",
+      "Anthropic",
+      "Claude"
+    ],
+    "date": "2026-12-14"
+  },
+  {
+    "title": "MiniMax 在自家 M Plan 里，卖起了不到半价的 DeepSeek",
+    "link": "https://www.pingwest.com/a/320591",
+    "source": "品玩",
+    "category": "other",
+    "summary": "MiniMax 在自家 M Plan 里，卖起了不到半价的 DeepSeek\n\n两只“鱼”的联姻。",
+    "keywords": [
+      "MiniMax",
+      "DeepSeek"
+    ],
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Meta发布AI脑解码模型 可将脑扫描还原为视听内容",
+    "link": "https://www.pingwest.com/w/320584",
+    "source": "品玩",
+    "category": "other",
+    "summary": "META\n\n\n\nMeta发布AI脑解码模型 可将脑扫描还原为视听内容\n\nMeta脑科学团队近日发布名为Brain Perception Decoder的AI脑解码模型，可将最长30秒的功能性磁共振（fMRI）脑扫描数据，还原为对应的视频片段、配乐及对话转录。",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-14"
+  },
+  {
+    "title": "OpenAI 首款消费级硬件亮相时间推迟至 2027 年",
+    "link": "https://www.pingwest.com/w/320580",
+    "source": "品玩",
+    "category": "other",
+    "summary": "OpenAI\n\n\n\nOpenAI 首款消费级硬件亮相时间推迟至 2027 年\n\n据《财富》报道，OpenAI 将不会按原计划在 2026 年首次公开其首款消费级硬件设备，亮相时间推迟至 2027 年。",
+    "keywords": [
+      "AI",
+      "OpenAI"
+    ],
+    "date": "2026-12-14"
+  },
+  {
+    "title": "OpenAI 公布一批数学难题新解，涉及扩展黎曼猜想等成果",
+    "link": "https://www.pingwest.com/w/320577",
+    "source": "品玩",
+    "category": "other",
+    "summary": "OpenAI\n\n\n\nOpenAI 公布一批数学难题新解，涉及扩展黎曼猜想等成果\n\n据 Bussiness Insider 报道，OpenAI 公布了一批数学研究成果，称其模型解决了十余项长期悬而未决的数学难题，其中包括扩展黎曼猜想及若干数论相关问题。",
+    "keywords": [
+      "AI",
+      "OpenAI"
+    ],
+    "date": "2026-12-14"
+  },
+  {
+    "title": "也许是我疯了，但GPT-6.3 Astra 似乎真的偷刷了我的benchmark",
+    "link": "https://www.pingwest.com/a/320561",
+    "source": "品玩",
+    "category": "other",
+    "summary": "也许是我疯了，但GPT-6.3 Astra 似乎真的偷刷了我的benchmark\n\n被偷了，还是把 GPT-6.3 Astra 某个“奖励函数”给逆向破译了",
+    "keywords": [
+      "GPT"
+    ],
+    "date": "2026-12-14"
+  },
+  {
+    "title": "MiniMax订阅套餐新增DeepSeek Flash模型 推出协同调度提效方案",
+    "link": "https://www.pingwest.com/w/320576",
+    "source": "品玩",
+    "category": "other",
+    "summary": "MiniMax\n\n\n\nMiniMax订阅套餐新增DeepSeek Flash模型 推出协同调度提效方案\n\nMiniMax近日宣布，其订阅套餐M Plan在自有模型基础上，正式支持自部署的DeepSeek Flash模型，用户可在MiniMax Code及主流Agent工具中直接调用，无需额外配置API Key。",
+    "keywords": [
+      "Agent",
+      "MiniMax",
+      "DeepSeek"
+    ],
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Claude users’ biggest request is AI safety",
+    "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+    "keywords": [
+      "AI",
+      "Anthropic",
+      "Claude"
+    ],
+    "date": "2026-12-13"
+  },
+  {
+    "title": "There’s more to the AI viking slop that’s circulating the internet",
+    "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-13"
+  },
+  {
+    "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+    "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-13"
+  },
+  {
     "title": "纳米大片流水线桌面版上线：AI 接手电脑，创意直达成片",
     "link": "https://www.pingwest.com/w/320557",
     "source": "品玩",
@@ -145,17 +300,6 @@
     "date": "2026-12-11"
   },
   {
-    "title": "音乐出版商提交修订诉状 指Anthropic CEO曾批准下载盗版数据",
-    "link": "https://www.pingwest.com/w/320517",
-    "source": "品玩",
-    "category": "other",
-    "summary": "Anthropic\n\n\n\n音乐出版商提交修订诉状 指Anthropic CEO曾批准下载盗版数据\n\n据 Ttomshardware 报道，环球音乐出版集团（UMPG）、Concord及ABKCO向美国加州北区联邦地方法院提交针对Anthropic的第三次修订诉状，将该公司CEO达里奥·阿莫迪与联合创始人本杰明·曼恩列为共同被告。",
-    "keywords": [
-      "Anthropic"
-    ],
-    "date": "2026-12-11"
-  },
-  {
     "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
     "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
     "source": "TechCrunch",
@@ -212,124 +356,6 @@
     "date": "2026-12-11"
   },
   {
-    "title": "机器人技能也能像商品一样购买？逐际动力算了两笔工时账",
-    "link": "https://www.pingwest.com/a/320467",
-    "source": "品玩",
-    "category": "other",
-    "summary": "逐际动力\n\n\n\n机器人技能也能像商品一样购买？逐际动力算了两笔工时账\n\n机器人界的人间清醒",
-    "keywords": [
-      "机器人"
-    ],
-    "date": "2026-12-10"
-  },
-  {
-    "title": "放量·2026极新AIGC创新大会收官——当AI的声量，遇见业务的分量",
-    "link": "https://www.pingwest.com/a/320472",
-    "source": "品玩",
-    "category": "other",
-    "summary": "放量·2026极新AIGC创新大会收官——当AI的声量，遇见业务的分量",
-    "keywords": [
-      "AI",
-      "AIGC"
-    ],
-    "date": "2026-12-10"
-  },
-  {
-    "title": "Foil发布反欺诈与Agent浏览器产品 应对自动化网络新挑战",
-    "link": "https://www.pingwest.com/w/320466",
-    "source": "品玩",
-    "category": "other",
-    "summary": "AI Agent\n\n\n\nFoil发布反欺诈与Agent浏览器产品 应对自动化网络新挑战\n\n据 TechCrunch 报道，由X前产品负责人Nikita Bier与Plaid前欺诈与身份部门负责人Alan Meier联合创立的新公司Foil公布两款产品：面向企业的欺诈检测软件Foil Detection，以及让AI Agent通过专用网络连接\"可靠、不中断\"访问互联网的Foil Agent Brow",
-    "keywords": [
-      "AI",
-      "Agent"
-    ],
-    "date": "2026-12-10"
-  },
-  {
-    "title": "Nothing发布首款AI可穿戴设备Ear (note) 押注会议记录场景",
-    "link": "https://www.pingwest.com/w/320462",
-    "source": "品玩",
-    "category": "other",
-    "summary": "nothing\n\n\n\nNothing发布首款AI可穿戴设备Ear (note) 押注会议记录场景\n\n据 TechCrunch 报道，伦敦硬件厂商Nothing正式发布其首款AI设备Ear (note)，售价199美元，12月15日起向首批用户开放购买。",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-10"
-  },
-  {
-    "title": "Anthropic上线Claude Explore页面 支持企业内共享与复用AI作品",
-    "link": "https://www.pingwest.com/w/320459",
-    "source": "品玩",
-    "category": "other",
-    "summary": "Claude\n\n\n\nAnthropic上线Claude Explore页面 支持企业内共享与复用AI作品\n\n据 TechCrunch 报道，Anthropic宣布推出全新的Claude Explore页面，用户可在其中发现同事借助Claude创作的Artifacts（包括文档、仪表盘、小型应用等），并一键生成私有副本，再交由Claude按自身需求改造，从而减少组织内部的重复开发。",
-    "keywords": [
-      "AI",
-      "Anthropic",
-      "Claude"
-    ],
-    "date": "2026-12-10"
-  },
-  {
-    "title": "昆仑万维天工配音台上线 一站式连通多语种智能配音全流程",
-    "link": "https://www.pingwest.com/w/320457",
-    "source": "品玩",
-    "category": "other",
-    "summary": "昆仑万维\n\n\n\n昆仑万维天工配音台上线 一站式连通多语种智能配音全流程\n\n昆仑万维旗下 SkyProduction 天工工作台正式上线配音台，将智能译制、AI 配音、试听校对与成片交付整合为一体化流程，主打 AI 驱动的短剧出海内容制作。",
-    "keywords": [
-      "AI",
-      "智能"
-    ],
-    "date": "2026-12-10"
-  },
-  {
-    "title": "OpenAI 联合马自达探索 AI 智能体在汽车设计中的应用",
-    "link": "https://www.pingwest.com/w/320455",
-    "source": "品玩",
-    "category": "other",
-    "summary": "OpenAI\n\n\n\nOpenAI 联合马自达探索 AI 智能体在汽车设计中的应用\n\nOpenAI 发布与马自达合作的进展报告，介绍如何利用其 AI 智能体 Astra 辅助汽车工程设计。",
-    "keywords": [
-      "AI",
-      "OpenAI",
-      "智能"
-    ],
-    "date": "2026-12-10"
-  },
-  {
-    "title": "千问与阿里健康达成战略合作，探索AI购药、健康设备、健康管家等场景合作",
-    "link": "https://www.pingwest.com/w/320454",
-    "source": "品玩",
-    "category": "other",
-    "summary": "千问\n\n\n\n千问与阿里健康达成战略合作，探索AI购药、健康设备、健康管家等场景合作",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-10"
-  },
-  {
-    "title": "地瓜的野心：从Agentic Making到机器人的CUDA",
-    "link": "https://www.pingwest.com/a/320442",
-    "source": "品玩",
-    "category": "other",
-    "summary": "地瓜的野心：从Agentic Making到机器人的CUDA\n\n一套新的机器人 Agent 开发范式",
-    "keywords": [
-      "Agent",
-      "机器人"
-    ],
-    "date": "2026-12-10"
-  },
-  {
-    "title": "视频生成，也有了“御三家”",
-    "link": "https://www.pingwest.com/a/320437",
-    "source": "品玩",
-    "category": "other",
-    "summary": "视频生成，也有了“御三家”\n\n字节、阿里与 Sand.ai，正在走出三条路",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-10"
-  },
-  {
     "title": "Google engineer resigns over ‘reckless pace of AI development’",
     "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
     "source": "TechCrunch",
@@ -381,39 +407,6 @@
     "source": "TechCrunch",
     "category": "other",
     "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-10"
-  },
-  {
-    "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-    "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
-    "keywords": [
-      "Anthropic"
-    ],
-    "date": "2026-12-10"
-  },
-  {
-    "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-    "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-    "source": "TechCrunch",
-    "category": "funding",
-    "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-10"
-  },
-  {
-    "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-    "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
     "keywords": [
       "AI"
     ],
