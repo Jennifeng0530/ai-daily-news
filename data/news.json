@@ -1,5 +1,203 @@
 [
   {
+    "title": "荣耀机器人闪电亮相墨西哥城漫威主题路跑",
+    "link": "https://www.pingwest.com/w/320755",
+    "source": "品玩",
+    "category": "other",
+    "summary": "荣耀\n\n\n\n荣耀机器人闪电亮相墨西哥城漫威主题路跑",
+    "keywords": [
+      "机器人"
+    ],
+    "date": "2026-12-15"
+  },
+  {
+    "title": "360推出企业级主权AI操作系统",
+    "link": "https://www.pingwest.com/w/320754",
+    "source": "品玩",
+    "category": "other",
+    "summary": "360\n\n\n\n360推出企业级主权AI操作系统",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-15"
+  },
+  {
+    "title": "QM发布年度趋势报告：WPS灵犀稳居AI办公第一梯队",
+    "link": "https://www.pingwest.com/w/320753",
+    "source": "品玩",
+    "category": "other",
+    "summary": "WPS AI\n\n\n\nQM发布年度趋势报告：WPS灵犀稳居AI办公第一梯队",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Kodiak AI 启动商业无人驾驶高速货运服务",
+    "link": "https://www.pingwest.com/w/320726",
+    "source": "品玩",
+    "category": "other",
+    "summary": "无人驾驶\n\n\n\nKodiak AI 启动商业无人驾驶高速货运服务\n\n据 TechCrunch 报道，自动驾驶卡车公司 Kodiak AI 于 12 月 15 日宣布，其一辆无人驾驶重型卡车已在得州 45 号州际公路达拉斯至休斯敦段，为家居零售客户宜家执行日常货运任务，且驾驶室内无人类安全员值守。该线路全长约 219 英里，是连接宜家配送中心与门店的 292 英里运输路线的一部分。",
+    "keywords": [
+      "AI",
+      "自动驾驶"
+    ],
+    "date": "2026-12-15"
+  },
+  {
+    "title": "AWS 发布初创企业案例 展示 AI 从概念到产品落地路径",
+    "link": "https://www.pingwest.com/w/320699",
+    "source": "品玩",
+    "category": "other",
+    "summary": "亚马逊\n\n\n\nAWS 发布初创企业案例 展示 AI 从概念到产品落地路径\n\nTechCrunch 报道，AWS Startups 近期发布\"Napkin to MVP\"系列案例，分享三家初创企业基于 AWS AI 服务快速构建产品的实践经验。",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Oracle 公布 2027 财年二季度业绩 确认 AI 投入资金保障",
+    "link": "https://www.pingwest.com/w/320688",
+    "source": "品玩",
+    "category": "other",
+    "summary": "甲骨文\n\n\n\nOracle 公布 2027 财年二季度业绩 确认 AI 投入资金保障\n\n据 TechCrunch 报道，Oracle 最新发布的 2027 财年第二季度财报显示，当季营收同比增长 38% 至 221 亿美元，超出市场预期的 213 亿美元；净利润略低于 50 亿美元，同比下降 19%，主要因上年同期包含出售 Ampere 股权带来的一次性收益。",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-15"
+  },
+  {
+    "title": "AI 浏览器「页问 Tabbit」发布 2.0 版本 强化本地智能体能力",
+    "link": "https://www.pingwest.com/w/320661",
+    "source": "品玩",
+    "category": "other",
+    "summary": "AI浏览器\n\n\n\nAI 浏览器「页问 Tabbit」发布 2.0 版本 强化本地智能体能力\n\nAI 浏览器 Tabbit 正式官宣中文名为\"页问\"，并同步发布 2.0 大版本更新。",
+    "keywords": [
+      "AI",
+      "智能"
+    ],
+    "date": "2026-12-15"
+  },
+  {
+    "title": "商汤发布 SenseNova 6.9 Flash：以统一架构推进 AI 三维空间与动态视觉创作",
+    "link": "https://www.pingwest.com/w/320652",
+    "source": "品玩",
+    "category": "other",
+    "summary": "商汤科技\n\n\n\n商汤发布 SenseNova 6.9 Flash：以统一架构推进 AI 三维空间与动态视觉创作\n\n商汤科技近日正式发布日日新 SenseNova 6.9 Flash 大模型，采用理解与生成统一架构，推动 AI 视觉创作从单一画面生成升级为三维空间构建与动态视觉叙事。",
+    "keywords": [
+      "AI",
+      "大模型",
+      "商汤"
+    ],
+    "date": "2026-12-15"
+  },
+  {
+    "title": "谷歌升级 Gemini Live，语音助手进阶为可执行任务的个人智能体",
+    "link": "https://www.pingwest.com/w/320644",
+    "source": "品玩",
+    "category": "other",
+    "summary": "谷歌\n\n\n\n谷歌升级 Gemini Live，语音助手进阶为可执行任务的个人智能体\n\n谷歌宣布对 Gemini Live 进行重大升级，将其从回答问题的语音助手转变为能够主动执行任务的个人智能体。新能力即日起在 Android 和 iOS 平台推出，免费支持 70 多种语言和方言。",
+    "keywords": [
+      "Gemini",
+      "智能"
+    ],
+    "date": "2026-12-15"
+  },
+  {
+    "title": "DeepSeek 发布 V4.1-Flash-1214：强化 AI 自主操作电脑能力",
+    "link": "https://www.pingwest.com/w/320637",
+    "source": "品玩",
+    "category": "other",
+    "summary": "DEEPseek\n\n\n\nDeepSeek 发布 V4.1-Flash-1214：强化 AI 自主操作电脑能力\n\n据 DeepSeek 官方消息，DeepSeek 宣布 DeepSeek V4.1 Flash 迭代至最新版本 V4.1-Flash-1214，官方网页端、APP 与 API 已同步更新，API 调用方式与价格保持不变。",
+    "keywords": [
+      "AI",
+      "DeepSeek"
+    ],
+    "date": "2026-12-15"
+  },
+  {
+    "title": "OpenAI 推出 Skydive：AI 实时操控桌面，响应速度提升超 10 倍",
+    "link": "https://www.pingwest.com/w/320635",
+    "source": "品玩",
+    "category": "other",
+    "summary": "OpenAI\n\n\n\nOpenAI 推出 Skydive：AI 实时操控桌面，响应速度提升超 10 倍\n\nOpenAI 在 ChatGPT 的 macOS 桌面应用中推出全新交互界面 Skydive。用户通过语音或文字描述需求，AI 即可实时观察屏幕并执行点击、输入、切换应用等操作，并支持在屏幕上叠加标注与绘图进行协作。",
+    "keywords": [
+      "AI",
+      "OpenAI",
+      "GPT",
+      "ChatGPT"
+    ],
+    "date": "2026-12-15"
+  },
+  {
+    "title": "苹果正式推出首批 Apple 智能功能 AI 能力深度整合多端设备",
+    "link": "https://www.pingwest.com/w/320625",
+    "source": "品玩",
+    "category": "other",
+    "summary": "苹果\n\n\n\n苹果正式推出首批 Apple 智能功能 AI 能力深度整合多端设备\n\n据苹果官方消息，随着 iOS 27.3、iPadOS 27.3 和 macOS Golden Gate 27.3 软件更新，苹果现已正式推出首批 Apple 智能核心功能。",
+    "keywords": [
+      "AI",
+      "智能"
+    ],
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Nvidia reportedly pauses AI chip shipments to China",
+    "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+    "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+    "source": "TechCrunch",
+    "category": "funding",
+    "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-15"
+  },
+  {
+    "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+    "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
+    "keywords": [
+      "AI",
+      "Agent"
+    ],
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Claude now lets you create widgets on iOS and Android",
+    "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
+    "keywords": [
+      "Claude"
+    ],
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+    "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-15"
+  },
+  {
     "title": "千问办公“应用”上线，用户可直接进入SaaS软件实现AI办公",
     "link": "https://www.pingwest.com/w/320610",
     "source": "品玩",
@@ -120,6 +318,65 @@
     "date": "2026-12-14"
   },
   {
+    "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+    "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+    "source": "TechCrunch",
+    "category": "funding",
+    "summary": "Perplexity's pivot to enterprise AI is working.",
+    "keywords": [
+      "AI",
+      "Perplexity"
+    ],
+    "date": "2026-12-14"
+  },
+  {
+    "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+    "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+    "keywords": [
+      "AI",
+      "OpenAI"
+    ],
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+    "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+    "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+    "source": "TechCrunch",
+    "category": "funding",
+    "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Google’s new Gemini agent takes on Muse and Instinct",
+    "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+    "keywords": [
+      "AI",
+      "Agent",
+      "Gemini"
+    ],
+    "date": "2026-12-14"
+  },
+  {
     "title": "Claude users’ biggest request is AI safety",
     "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
     "source": "TechCrunch",
@@ -133,8 +390,8 @@
     "date": "2026-12-13"
   },
   {
-    "title": "There’s more to the AI viking slop that’s circulating the internet",
-    "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+    "title": "There’s more to the AI Viking slop that’s circulating on the internet",
+    "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
     "source": "TechCrunch",
     "category": "other",
     "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
@@ -153,30 +410,6 @@
       "AI"
     ],
     "date": "2026-12-13"
-  },
-  {
-    "title": "纳米大片流水线桌面版上线：AI 接手电脑，创意直达成片",
-    "link": "https://www.pingwest.com/w/320557",
-    "source": "品玩",
-    "category": "other",
-    "summary": "纳米AI\n\n\n\n纳米大片流水线桌面版上线：AI 接手电脑，创意直达成片",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-12"
-  },
-  {
-    "title": "OpenAI推出新一代AI旗舰模型GPT-6.3 Astra",
-    "link": "https://www.pingwest.com/w/320556",
-    "source": "品玩",
-    "category": "other",
-    "summary": "OpenAI\n\n\n\nOpenAI推出新一代AI旗舰模型GPT-6.3 Astra\n\nOpenAI近日正式发布全新旗舰模型GPT-6.3 Astra，主打编程、视觉设计与专业工作能力，在终端编程基准Terminal-Bench 4.1中得分领先同类产品，单项任务成本显著更低。",
-    "keywords": [
-      "AI",
-      "OpenAI",
-      "GPT"
-    ],
-    "date": "2026-12-12"
   },
   {
     "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
@@ -204,102 +437,6 @@
     "date": "2026-12-12"
   },
   {
-    "title": "谷歌为Chrome桌面版Gemini推出三项AI技能更新",
-    "link": "https://www.pingwest.com/w/320549",
-    "source": "品玩",
-    "category": "other",
-    "summary": "GEMINI\n\n\n\n谷歌为Chrome桌面版Gemini推出三项AI技能更新\n\n据 TechCrunch 报道，谷歌近日发布博文，宣布为桌面版Chrome浏览器中的Gemini推出三项AI skill技能更新，即日起逐步向支持Gemini in Chrome的地区与语言用户推送。",
-    "keywords": [
-      "AI",
-      "Gemini"
-    ],
-    "date": "2026-12-11"
-  },
-  {
-    "title": "AI金融科技企业Rogo完成4亿美元E轮融资 估值达37.5亿美元",
-    "link": "https://www.pingwest.com/w/320548",
-    "source": "品玩",
-    "category": "funding",
-    "summary": "金融\n\n\n\nAI金融科技企业Rogo完成4亿美元E轮融资 估值达37.5亿美元\n\n据 TechCrunch 报道，AI金融科技企业Rogo宣布完成4亿美元E轮融资，投后估值达37.5亿美元，",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-11"
-  },
-  {
-    "title": "Google发布两款全新语音转文字模型 覆盖实时与长音频场景",
-    "link": "https://www.pingwest.com/w/320544",
-    "source": "品玩",
-    "category": "other",
-    "summary": "谷歌\n\n\n\nGoogle发布两款全新语音转文字模型 覆盖实时与长音频场景\n\n据 CNBETA 报道，Google近日推出两款语音转文字模型Gemini Transcribe 1与Gemini Transcribe Live 1，分别面向长音频转录与实时语音交互场景，这也是其全新命名体系下的首批Gemini Audio模型。",
-    "keywords": [
-      "Gemini"
-    ],
-    "date": "2026-12-11"
-  },
-  {
-    "title": "Meta FAIR推出统一处理五类神经信号的AI基础模型",
-    "link": "https://www.pingwest.com/w/320540",
-    "source": "品玩",
-    "category": "other",
-    "summary": "META\n\n\n\nMeta FAIR推出统一处理五类神经信号的AI基础模型\n\n据 briefia 报道，Meta FAIR团队近日发布Universal Brain Model，这是首个以统一架构处理EEG、MEG、iEEG、fMRI及fNIRS五类神经活动记录的基础模型。",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-11"
-  },
-  {
-    "title": "AI工作智能体Claude Duet正式开放 取消排队限制",
-    "link": "https://www.pingwest.com/w/320539",
-    "source": "品玩",
-    "category": "other",
-    "summary": "Claude\n\n\n\nAI工作智能体Claude Duet正式开放 取消排队限制\n\nAnthropic宣布旗下主动式工作智能体Claude Duet结束研究预览，正式面向公众开放，取消等待名单。该应用现已覆盖150余个地区，Pro、Max、Ultra及Team套餐用户均可在iOS、安卓、Mac及网页端使用，默认搭载Claude Opus 5.5模型。",
-    "keywords": [
-      "AI",
-      "Anthropic",
-      "Claude",
-      "智能"
-    ],
-    "date": "2026-12-11"
-  },
-  {
-    "title": "谷歌启动试点 允许AI Ultra订阅用户在第三方编程工具调用Gemini 4",
-    "link": "https://www.pingwest.com/w/320527",
-    "source": "品玩",
-    "category": "other",
-    "summary": "谷歌\n\n\n\n谷歌启动试点 允许AI Ultra订阅用户在第三方编程工具调用Gemini 4\n\n谷歌宣布启动一项为期30天的试点计划，允许Google AI Ultra个人订阅用户直接在符合条件的第三方编程工具与智能体中调用Gemini 4系列模型，试点将持续至2027年1月9日。",
-    "keywords": [
-      "AI",
-      "Gemini",
-      "智能"
-    ],
-    "date": "2026-12-11"
-  },
-  {
-    "title": "谷歌Gemini智能眼镜正式开售 兼容iPhone与多款安卓机型",
-    "link": "https://www.pingwest.com/w/320526",
-    "source": "品玩",
-    "category": "other",
-    "summary": "谷歌\n\n\n\n谷歌Gemini智能眼镜正式开售 兼容iPhone与多款安卓机型\n\n据 nacionale 报道，谷歌联合三星、Warby Parker及Gentle Monster打造的AI智能眼镜Intelligent Eyewear正式在美国和韩国开售，Warby Parker款起售价395美元，Gentle Monster款449美元起。",
-    "keywords": [
-      "AI",
-      "Gemini",
-      "智能"
-    ],
-    "date": "2026-12-11"
-  },
-  {
-    "title": "AI初创公司Magic调整战略方向 转向对齐研究并裁减约三分之一人员",
-    "link": "https://www.pingwest.com/w/320525",
-    "source": "品玩",
-    "category": "other",
-    "summary": "magic\n\n\n\nAI初创公司Magic调整战略方向 转向对齐研究并裁减约三分之一人员\n\n据 SiliconAngel 报道，AI初创公司Magic宣布调整发展方向，停止追逐前沿模型能力，将重心转向AI对齐研究，并启动名为Longrun的研究计划。公司同时裁减约三分之一员工，为受影响人员提供六个月遣散补偿及医疗保障，部分员工亦选择自愿离职。",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-11"
-  },
-  {
     "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
     "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
     "source": "TechCrunch",
@@ -309,107 +446,5 @@
       "AI"
     ],
     "date": "2026-12-11"
-  },
-  {
-    "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-    "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-    "source": "TechCrunch",
-    "category": "funding",
-    "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-11"
-  },
-  {
-    "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-    "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sough",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-11"
-  },
-  {
-    "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-    "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-    "keywords": [
-      "AI",
-      "Agent"
-    ],
-    "date": "2026-12-11"
-  },
-  {
-    "title": "Nvidia’s stock gives back its Huang bump entirely",
-    "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-11"
-  },
-  {
-    "title": "Google engineer resigns over ‘reckless pace of AI development’",
-    "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-10"
-  },
-  {
-    "title": "Gemini in Chrome can now automatically apply saved AI skills",
-    "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
-    "keywords": [
-      "AI",
-      "Gemini"
-    ],
-    "date": "2026-12-10"
-  },
-  {
-    "title": "Instinct brings its AI agent to Google Messages with RCS support",
-    "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
-    "keywords": [
-      "AI",
-      "Agent"
-    ],
-    "date": "2026-12-10"
-  },
-  {
-    "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-    "link": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-10"
-  },
-  {
-    "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-    "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-10"
   }
 ]
