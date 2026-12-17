@@ -1,5 +1,16 @@
 [
   {
+    "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+    "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-17"
+  },
+  {
     "title": "How Higgsfield built a fast-growing business around AI video",
     "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
     "source": "TechCrunch",
@@ -165,29 +176,6 @@
     "source": "TechCrunch",
     "category": "other",
     "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
-    "keywords": [
-      "AI",
-      "Agent"
-    ],
-    "date": "2026-12-15"
-  },
-  {
-    "title": "Will a cuter robot get physical AI into homes faster?",
-    "link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-15"
-  },
-  {
-    "title": "AI agents are running into a busywork problem",
-    "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
     "keywords": [
       "AI",
       "Agent"
