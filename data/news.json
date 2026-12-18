@@ -1,5 +1,408 @@
 [
   {
+    "title": "谷歌推出谷歌财经iOS应用 引入AI金融研究功能",
+    "link": "https://www.pingwest.com/w/320881",
+    "source": "品玩",
+    "category": "other",
+    "summary": "谷歌\n\n\n\n谷歌推出谷歌财经iOS应用 引入AI金融研究功能\n\n据 TechCrunch 报道，谷歌宣布正式推出谷歌财经（Google Finance）iOS应用，将人工智能驱动的金融研究功能引入苹果设备。此前，该应用的安卓版已于今年6月上线。",
+    "keywords": [
+      "AI",
+      "人工智能",
+      "智能"
+    ],
+    "date": "2026-12-18"
+  },
+  {
+    "title": "AI数据服务商Mercor确认安全事件，部分客户暂停合作",
+    "link": "https://www.pingwest.com/w/320879",
+    "source": "品玩",
+    "category": "other",
+    "summary": "AI数据\n\n\n\nAI数据服务商Mercor确认安全事件，部分客户暂停合作\n\n据 TechCrunch 报道，AI数据标注初创公司Mercor公开承认，近期发生的一起安全事件影响了其基础设施的“有限部分”，导致部分客户临时暂停了少量项目。",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-18"
+  },
+  {
+    "title": "AI聊天机器人Grok因内容安全问题遭起诉",
+    "link": "https://www.pingwest.com/w/320876",
+    "source": "品玩",
+    "category": "other",
+    "summary": "grok\n\n\n\nAI聊天机器人Grok因内容安全问题遭起诉\n\n据 TechCrunch 报道，SpaceXAI旗下AI聊天机器人Grok被一名27岁用户的家属提起不当责任诉讼。",
+    "keywords": [
+      "AI",
+      "xAI",
+      "Grok",
+      "机器人"
+    ],
+    "date": "2026-12-18"
+  },
+  {
+    "title": "Thinking Machines Lab推出实时交互模型Inkling Interaction预览版",
+    "link": "https://www.pingwest.com/w/320875",
+    "source": "品玩",
+    "category": "other",
+    "summary": "Thinking Machines\n\n\n\nThinking Machines Lab推出实时交互模型Inkling Interaction预览版\n\n据 TechCrunch 报道，Thinking Machines Lab（TML）正式推出实时AI模型Inkling Interaction的有限公开预览版，美国用户目前可通过免费网页演示进行体验。",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-18"
+  },
+  {
+    "title": "Mistral发布5 Flash模型，与Claude Opus 5.5形成差异化竞争",
+    "link": "https://www.pingwest.com/w/320874",
+    "source": "品玩",
+    "category": "other",
+    "summary": "mistralAI\n\n\n\nMistral发布5 Flash模型，与Claude Opus 5.5形成差异化竞争\n\n据orcarouter 报道，Mistral推出开放权重模型Mistral 5 Flash，以公开预览版形式上线其API，并在Hugging Face以修改版MIT许可证开放权重。该模型总参数422B，激活参数24B，支持100万token上下文窗口，单次响应最高输出256K toke",
+    "keywords": [
+      "AI",
+      "Claude",
+      "Mistral"
+    ],
+    "date": "2026-12-18"
+  },
+  {
+    "title": "Databricks联合NVIDIA提升文档推理能力，Genie测试框架准确率达79%",
+    "link": "https://www.pingwest.com/w/320873",
+    "source": "品玩",
+    "category": "other",
+    "summary": "Databricks\n\n\n\nDatabricks联合NVIDIA提升文档推理能力，Genie测试框架准确率达79%\n\n据unite.ai报道，Databricks公布其实验性Genie研究测试框架在OfficeQA Pro V2基准测试中的最新进展。",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-18"
+  },
+  {
+    "title": "OpenAI发布首份公益影响力报告，披露AI应用与安全进展",
+    "link": "https://www.pingwest.com/w/320871",
+    "source": "品玩",
+    "category": "other",
+    "summary": "OpenAI\n\n\n\nOpenAI发布首份公益影响力报告，披露AI应用与安全进展\n\nOpenAI 近日发布首份《公益影响力报告》，围绕拓展 AI 技术前沿、扩大技术普及、保障安全与人类主导权、实现负责任增长四个方向，系统披露相关进展。",
+    "keywords": [
+      "AI",
+      "OpenAI"
+    ],
+    "date": "2026-12-18"
+  },
+  {
+    "title": "腾讯混元发布Hy Image3.5，新增透明图与视觉指代功能",
+    "link": "https://www.pingwest.com/w/320867",
+    "source": "品玩",
+    "category": "other",
+    "summary": "腾讯\n\n\n\n腾讯混元发布Hy Image3.5，新增透明图与视觉指代功能\n\n腾讯混元正式发布新一代专业级图像生成模型Hy Image3.5。该模型在可控性、一致性和交付质量上实现全面提升，内部盲测显示其综合能力较上一代提升超30%。",
+    "keywords": [
+      "混元"
+    ],
+    "date": "2026-12-18"
+  },
+  {
+    "title": "Meta发布新一代AI图像与视频生成模型Muse 2",
+    "link": "https://www.pingwest.com/w/320866",
+    "source": "品玩",
+    "category": "other",
+    "summary": "META\n\n\n\nMeta发布新一代AI图像与视频生成模型Muse 2\n\n据 digitaltrends 报道，Meta推出迄今性能最强的图像与视频生成模型——Muse Image 2和Muse Video 2，并即日起在Muse应用及Meta API逐步开放。用户可通过文字描述生成内容，并在多轮交互中持续优化结果。",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-18"
+  },
+  {
+    "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+    "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming.",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-18"
+  },
+  {
+    "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+    "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-18"
+  },
+  {
+    "title": "产教融合打造AIPC共创标杆 荣耀・英特尔AI智造创新赛圆满收官",
+    "link": "https://www.pingwest.com/w/320863",
+    "source": "品玩",
+    "category": "other",
+    "summary": "荣耀\n\n\n\n产教融合打造AIPC共创标杆 荣耀・英特尔AI智造创新赛圆满收官",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-17"
+  },
+  {
+    "title": "AI视频初创公司Higgsfield估值达150亿美元，聚焦专业创作者工作流",
+    "link": "https://www.pingwest.com/w/320846",
+    "source": "品玩",
+    "category": "funding",
+    "summary": "融资\n\n\n\nAI视频初创公司Higgsfield估值达150亿美元，聚焦专业创作者工作流\n\n据TechCrunch报道，成立仅三年的AI视频初创公司Higgsfield正筹备新一轮融资，预计估值将达约150亿美元，在四个月内实现估值近三倍增长。该公司致力于开发专业级AI视频创作工具，总部位于旧金山。",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-17"
+  },
+  {
+    "title": "在被低估的AI Coding赛道里，藏着最被低估的阿里",
+    "link": "https://www.pingwest.com/a/320840",
+    "source": "品玩",
+    "category": "other",
+    "summary": "在被低估的AI Coding赛道里，藏着最被低估的阿里\n\nCoding，Coding ，还是，Coding！",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Agent 落地企业，火山引擎给出一揽子开箱即用方案",
+    "link": "https://www.pingwest.com/w/320841",
+    "source": "品玩",
+    "category": "other",
+    "summary": "火山引擎\n\n\n\nAgent 落地企业，火山引擎给出一揽子开箱即用方案",
+    "keywords": [
+      "Agent"
+    ],
+    "date": "2026-12-17"
+  },
+  {
+    "title": "12 月 29 日北京见！2026极新具身智能合流论坛正式官宣，年度三大榜单开放申报",
+    "link": "https://www.pingwest.com/a/320810",
+    "source": "品玩",
+    "category": "other",
+    "summary": "12 月 29 日北京见！2026极新具身智能合流论坛正式官宣，年度三大榜单开放申报",
+    "keywords": [
+      "智能"
+    ],
+    "date": "2026-12-17"
+  },
+  {
+    "title": "苹果联合LG等推出Home Collection智能家居配件",
+    "link": "https://www.pingwest.com/w/320837",
+    "source": "品玩",
+    "category": "other",
+    "summary": "苹果\n\n\n\n苹果联合LG等推出Home Collection智能家居配件\n\n苹果宣布Apple Home Collection智能家居配件在部分地区正式开售。该系列由苹果与LG电子、施耐德电气合作设计，涵盖可视门铃、室内外摄像头、泛光灯摄像头、智能门锁、智能恒温器及温度传感器等多款产品。",
+    "keywords": [
+      "智能"
+    ],
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Adobe推出全新设置，允许用户自主关闭生成式AI功能",
+    "link": "https://www.pingwest.com/w/320836",
+    "source": "品玩",
+    "category": "other",
+    "summary": "Adobe\n\n\n\nAdobe推出全新设置，允许用户自主关闭生成式AI功能\n\nAdobe宣布为Creative Cloud引入一项全新设置，允许创作者自主决定是否在工作流中使用生成式AI功能。",
+    "keywords": [
+      "AI",
+      "生成式"
+    ],
+    "date": "2026-12-17"
+  },
+  {
+    "title": "谷歌发布Gemini Live 1与Duplex 1，推动实时音视频对话模型升级",
+    "link": "https://www.pingwest.com/w/320833",
+    "source": "品玩",
+    "category": "other",
+    "summary": "谷歌\n\n\n\n谷歌发布Gemini Live 1与Duplex 1，推动实时音视频对话模型升级\n\n谷歌宣布推出两款新一代实时音视频对话模型——Gemini Live 1与Gemini Live Duplex 1。两款模型均基于Gemini 4 Live升级底座，采用全新音频模型命名体系，旨在推动自然、实时的音视频交互能力。",
+    "keywords": [
+      "Gemini"
+    ],
+    "date": "2026-12-17"
+  },
+  {
+    "title": "SpaceX 传与博通合作自研 AI 芯片",
+    "link": "https://www.pingwest.com/w/320832",
+    "source": "品玩",
+    "category": "other",
+    "summary": "SpaceX\n\n\n\nSpaceX 传与博通合作自研 AI 芯片\n\n据外媒报道，SpaceX 正与博通（Broadcom）合作开发人工智能芯片，此举或将降低其对英伟达芯片的依赖。",
+    "keywords": [
+      "AI",
+      "人工智能",
+      "智能"
+    ],
+    "date": "2026-12-17"
+  },
+  {
+    "title": "OpenAI 拟最快 2027 年 2 月公开上市申请文件",
+    "link": "https://www.pingwest.com/w/320829",
+    "source": "品玩",
+    "category": "key_news",
+    "summary": "OpenAI\n\n\n\nOpenAI 拟最快 2027 年 2 月公开上市申请文件\n\n据 tradingview 报道，据知情人士透露，OpenAI 高管正探讨最早于 2027 年 2 月底公开首次公开募股（IPO）申请文件，以期在明年春季完成上市。",
+    "keywords": [
+      "AI",
+      "OpenAI"
+    ],
+    "date": "2026-12-17"
+  },
+  {
+    "title": "谷歌发布受限网络安全模型 Gemini Titanium",
+    "link": "https://www.pingwest.com/w/320822",
+    "source": "品玩",
+    "category": "other",
+    "summary": "谷歌\n\n\n\n谷歌发布受限网络安全模型 Gemini Titanium\n\n谷歌推出前沿网络安全专用模型 Gemini Titanium。该模型专为应对高难度网络安全任务打造，在漏洞发现、利用验证、渗透测试、补丁生成、恶意软件逆向工程、企业安全运营及AI红队测试七大核心领域具备前沿性能。",
+    "keywords": [
+      "AI",
+      "Gemini"
+    ],
+    "date": "2026-12-17"
+  },
+  {
+    "title": "马斯克回应Optimus机器人清洁Cybercab设想",
+    "link": "https://www.pingwest.com/w/320818",
+    "source": "品玩",
+    "category": "other",
+    "summary": "Optimus\n\n\n\n马斯克回应Optimus机器人清洁Cybercab设想\n\n据 investors 报道，特斯拉CEO埃隆·马斯克近日在社交平台回复投资者预测时，使用“100”表情符号回应了关于Optimus人形机器人未来可能参与清洁Cybercab无人驾驶出租车的讨论。该投资者预测，到2027年底，Optimus机器人可能会在特斯拉的私人超级充电站为Cybercab提供清洁服务。",
+    "keywords": [
+      "机器人"
+    ],
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Meta 个人 AI 智能体 Muse 登陆印度市场",
+    "link": "https://www.pingwest.com/w/320817",
+    "source": "品玩",
+    "category": "other",
+    "summary": "META\n\n\n\nMeta 个人 AI 智能体 Muse 登陆印度市场\n\n据 unite.ai 报道，Meta 旗下 AI 智能体 Muse 正式在印度市场上线。该服务首发 iOS 平台，并同步开放 WhatsApp 入口，安卓版计划随后推出。",
+    "keywords": [
+      "AI",
+      "智能"
+    ],
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Anthropic 洽谈约 170 亿美元融资以扩充 AI 算力",
+    "link": "https://www.pingwest.com/w/320816",
+    "source": "品玩",
+    "category": "funding",
+    "summary": "Anthropic\n\n\n\nAnthropic 洽谈约 170 亿美元融资以扩充 AI 算力\n\n据 thenextweb 报道， Anthropic 正与高盛、阿波罗全球管理公司及黑石集团洽谈，计划筹集约 170 亿美元资金用于采购英伟达芯片。",
+    "keywords": [
+      "AI",
+      "Anthropic"
+    ],
+    "date": "2026-12-17"
+  },
+  {
+    "title": "65亿ARR背后，企业究竟看中了豆包工作什么？",
+    "link": "https://www.pingwest.com/a/320807",
+    "source": "品玩",
+    "category": "other",
+    "summary": "65亿ARR背后，企业究竟看中了豆包工作什么？\n\nARR 超 65 亿元，企业在为什么付费？",
+    "keywords": [
+      "豆包"
+    ],
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+    "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+    "keywords": [
+      "AI",
+      "Grok"
+    ],
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Mercor acknowledges customers paused projects after security incident",
+    "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+    "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Mistral takes aim at China’s open AI dominance with two new models",
+    "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+    "keywords": [
+      "AI",
+      "Mistral"
+    ],
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Lovable now lets you vibe-code native iOS and Android apps",
+    "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Meta’s Muse wants to be the voice of your app",
+    "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "The same model powering Muse's voice interactions is now available to developers.",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Claude will now let you trigger tasks and write emails by voice",
+    "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "Claude can also now live translate a conversation with another person",
+    "keywords": [
+      "AI",
+      "Claude"
+    ],
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+    "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+    "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+    "keywords": [
+      "Agent"
+    ],
+    "date": "2026-12-17"
+  },
+  {
     "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
     "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
     "source": "TechCrunch",
@@ -47,6 +450,28 @@
     "date": "2026-12-17"
   },
   {
+    "title": "从券商合规到船舶建造，WPS Comate进入企业核心业务",
+    "link": "https://www.pingwest.com/w/320813",
+    "source": "品玩",
+    "category": "other",
+    "summary": "WPS AI\n\n\n\n从券商合规到船舶建造，WPS Comate进入企业核心业务",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-16"
+  },
+  {
+    "title": "国内首个！WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障",
+    "link": "https://www.pingwest.com/w/320803",
+    "source": "品玩",
+    "category": "other",
+    "summary": "workbuddy\n\n\n\n国内首个！WorkBuddy 企业版上线 AICC（机密计算）模型，为高敏数据办公提供安全保障",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-16"
+  },
+  {
     "title": "State AGs say they don’t need new laws to rein in frontier AI",
     "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
     "source": "TechCrunch",
@@ -56,130 +481,5 @@
       "AI"
     ],
     "date": "2026-12-16"
-  },
-  {
-    "title": "Muse arrives on Meta AI glasses in the US",
-    "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-16"
-  },
-  {
-    "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-    "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-    "source": "TechCrunch",
-    "category": "funding",
-    "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
-    "keywords": [
-      "AI",
-      "Agent"
-    ],
-    "date": "2026-12-16"
-  },
-  {
-    "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-    "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-    "source": "TechCrunch",
-    "category": "funding",
-    "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
-    "keywords": [
-      "AI",
-      "Agent"
-    ],
-    "date": "2026-12-16"
-  },
-  {
-    "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-    "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-16"
-  },
-  {
-    "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-    "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-    "source": "TechCrunch",
-    "category": "funding",
-    "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-16"
-  },
-  {
-    "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-    "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-16"
-  },
-  {
-    "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-    "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "The Muse app will be available only on iOS in India at launch.",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-16"
-  },
-  {
-    "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-    "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-15"
-  },
-  {
-    "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-    "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-    "source": "TechCrunch",
-    "category": "funding",
-    "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-    "keywords": [
-      "AI",
-      "OpenAI"
-    ],
-    "date": "2026-12-15"
-  },
-  {
-    "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-    "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-15"
-  },
-  {
-    "title": "A new kind of cyberattack is targeting coding agents",
-    "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
-    "keywords": [
-      "AI",
-      "Agent"
-    ],
-    "date": "2026-12-15"
   }
 ]
