@@ -107,11 +107,45 @@
     "date": "2026-12-18"
   },
   {
+    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+    "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-18"
+  },
+  {
+    "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+    "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-18"
+  },
+  {
+    "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+    "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI mode",
+    "keywords": [
+      "AI",
+      "Anthropic"
+    ],
+    "date": "2026-12-18"
+  },
+  {
     "title": "OpenAI adds live video chat to ChatGPT",
     "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
     "source": "TechCrunch",
     "category": "other",
-    "summary": "The feature is powered by a new model called GPT-Live-1.2",
+    "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
     "keywords": [
       "AI",
       "OpenAI",
@@ -125,7 +159,7 @@
     "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
     "source": "TechCrunch",
     "category": "other",
-    "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming.",
+    "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
     "keywords": [
       "AI"
     ],
@@ -308,7 +342,7 @@
     "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
     "source": "TechCrunch",
     "category": "other",
-    "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+    "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
     "keywords": [
       "AI",
       "Grok"
@@ -331,14 +365,14 @@
     "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
     "source": "TechCrunch",
     "category": "other",
-    "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+    "summary": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
     "keywords": [
       "AI"
     ],
     "date": "2026-12-17"
   },
   {
-    "title": "Mistral takes aim at China’s open AI dominance with two new models",
+    "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
     "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
     "source": "TechCrunch",
     "category": "other",
@@ -376,7 +410,7 @@
     "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
     "source": "TechCrunch",
     "category": "other",
-    "summary": "Claude can also now live translate a conversation with another person",
+    "summary": "Claude can also now live translate a conversation with another person.",
     "keywords": [
       "AI",
       "Claude"
@@ -424,31 +458,6 @@
     "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
     "keywords": [
       "AI"
-    ],
-    "date": "2026-12-17"
-  },
-  {
-    "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-    "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-    "keywords": [
-      "AI",
-      "Agent"
-    ],
-    "date": "2026-12-17"
-  },
-  {
-    "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-    "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability",
-    "keywords": [
-      "AI",
-      "OpenAI",
-      "Anthropic"
     ],
     "date": "2026-12-17"
   }
