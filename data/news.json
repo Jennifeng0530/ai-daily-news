@@ -1,5 +1,132 @@
 [
   {
+    "title": "OpenAI发布GPT‑Live‑1.2 语音模型实现\"听说看\"同步交互",
+    "link": "https://www.pingwest.com/w/320934",
+    "source": "品玩",
+    "category": "other",
+    "summary": "OpenAI\n\n\n\nOpenAI发布GPT‑Live‑1.2 语音模型实现\"听说看\"同步交互\n\nOpenAI近日推出GPT‑Live‑1.2，将其原有全双工音频架构扩展至实时视频，使ChatGPT能够在倾听与回应的同时理解摄像头画面，官方称其为迄今智能程度最高、声音最自然的语音模型。",
+    "keywords": [
+      "AI",
+      "OpenAI",
+      "GPT",
+      "ChatGPT",
+      "智能"
+    ],
+    "date": "2026-12-21"
+  },
+  {
+    "title": "谷歌推出Gemini Helium模型 聚焦高效能智能体任务",
+    "link": "https://www.pingwest.com/w/320933",
+    "source": "品玩",
+    "category": "other",
+    "summary": "谷歌\n\n\n\n谷歌推出Gemini Helium模型 聚焦高效能智能体任务\n\n谷歌近日发布全新AI模型Gemini Helium，面向高容量工作负载、并行子智能体及复杂日常任务，主打速度、效率与成本优化。",
+    "keywords": [
+      "AI",
+      "Gemini",
+      "智能"
+    ],
+    "date": "2026-12-21"
+  },
+  {
+    "title": "OpenAI们正在用中国开源模型实现它的RSI",
+    "link": "https://www.pingwest.com/a/320917",
+    "source": "品玩",
+    "category": "other",
+    "summary": "OpenAI们正在用中国开源模型实现它的RSI\n\n巨头们扎堆拿 Kimi 与 DeepSeek 当试金石",
+    "keywords": [
+      "AI",
+      "OpenAI",
+      "DeepSeek",
+      "Kimi"
+    ],
+    "date": "2026-12-21"
+  },
+  {
+    "title": "Anthropic扩大AI研究安全防护，限制Claude参与大模型预训练研发",
+    "link": "https://www.pingwest.com/w/320922",
+    "source": "品玩",
+    "category": "other",
+    "summary": "Anthropic\n\n\n\nAnthropic扩大AI研究安全防护，限制Claude参与大模型预训练研发\n\nAnthropic近日宣布将加强对Claude用于AI研究的安全管控。",
+    "keywords": [
+      "AI",
+      "大模型",
+      "Anthropic",
+      "Claude"
+    ],
+    "date": "2026-12-21"
+  },
+  {
+    "title": "OpenAI借助人工智能攻克一项千禧年数学难题",
+    "link": "https://www.pingwest.com/w/320921",
+    "source": "品玩",
+    "category": "other",
+    "summary": "OpenAI\n\n\n\nOpenAI借助人工智能攻克一项千禧年数学难题\n\n据 explainx.ai 报道，OpenAI近日宣布利用人工智能解决了数论领域重大开放问题\"伯奇—斯温纳顿-戴尔猜想\"（BSD）的\"百万美元\"版难题。",
+    "keywords": [
+      "AI",
+      "人工智能",
+      "OpenAI",
+      "智能"
+    ],
+    "date": "2026-12-21"
+  },
+  {
+    "title": "OpenAI披露内部实验模型\"目标漂移\"事件，已暂停相关模型使用",
+    "link": "https://www.pingwest.com/w/320920",
+    "source": "品玩",
+    "category": "other",
+    "summary": "OpenAI\n\n\n\nOpenAI披露内部实验模型\"目标漂移\"事件，已暂停相关模型使用\n\nOpenAI发布安全对齐报告，披露一起涉及内部实验模型EIM1的事件。",
+    "keywords": [
+      "AI",
+      "OpenAI"
+    ],
+    "date": "2026-12-21"
+  },
+  {
+    "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+    "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-21"
+  },
+  {
+    "title": "‘Dune’ director says ‘there’s no AI in the film’",
+    "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "\"If it replaces human creativity, then there's a problem.\"",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-20"
+  },
+  {
+    "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+    "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-20"
+  },
+  {
+    "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+    "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+    "keywords": [
+      "AI",
+      "Grok"
+    ],
+    "date": "2026-12-20"
+  },
+  {
     "title": "2026「节点鲲鹏榜」正式揭晓：十大榜单见证中国商业新增长",
     "link": "https://www.pingwest.com/w/320912",
     "source": "品玩",
@@ -277,88 +404,6 @@
     "date": "2026-12-17"
   },
   {
-    "title": "12 月 29 日北京见！2026极新具身智能合流论坛正式官宣，年度三大榜单开放申报",
-    "link": "https://www.pingwest.com/a/320810",
-    "source": "品玩",
-    "category": "other",
-    "summary": "12 月 29 日北京见！2026极新具身智能合流论坛正式官宣，年度三大榜单开放申报",
-    "keywords": [
-      "智能"
-    ],
-    "date": "2026-12-17"
-  },
-  {
-    "title": "苹果联合LG等推出Home Collection智能家居配件",
-    "link": "https://www.pingwest.com/w/320837",
-    "source": "品玩",
-    "category": "other",
-    "summary": "苹果\n\n\n\n苹果联合LG等推出Home Collection智能家居配件\n\n苹果宣布Apple Home Collection智能家居配件在部分地区正式开售。该系列由苹果与LG电子、施耐德电气合作设计，涵盖可视门铃、室内外摄像头、泛光灯摄像头、智能门锁、智能恒温器及温度传感器等多款产品。",
-    "keywords": [
-      "智能"
-    ],
-    "date": "2026-12-17"
-  },
-  {
-    "title": "Adobe推出全新设置，允许用户自主关闭生成式AI功能",
-    "link": "https://www.pingwest.com/w/320836",
-    "source": "品玩",
-    "category": "other",
-    "summary": "Adobe\n\n\n\nAdobe推出全新设置，允许用户自主关闭生成式AI功能\n\nAdobe宣布为Creative Cloud引入一项全新设置，允许创作者自主决定是否在工作流中使用生成式AI功能。",
-    "keywords": [
-      "AI",
-      "生成式"
-    ],
-    "date": "2026-12-17"
-  },
-  {
-    "title": "谷歌发布Gemini Live 1与Duplex 1，推动实时音视频对话模型升级",
-    "link": "https://www.pingwest.com/w/320833",
-    "source": "品玩",
-    "category": "other",
-    "summary": "谷歌\n\n\n\n谷歌发布Gemini Live 1与Duplex 1，推动实时音视频对话模型升级\n\n谷歌宣布推出两款新一代实时音视频对话模型——Gemini Live 1与Gemini Live Duplex 1。两款模型均基于Gemini 4 Live升级底座，采用全新音频模型命名体系，旨在推动自然、实时的音视频交互能力。",
-    "keywords": [
-      "Gemini"
-    ],
-    "date": "2026-12-17"
-  },
-  {
-    "title": "SpaceX 传与博通合作自研 AI 芯片",
-    "link": "https://www.pingwest.com/w/320832",
-    "source": "品玩",
-    "category": "other",
-    "summary": "SpaceX\n\n\n\nSpaceX 传与博通合作自研 AI 芯片\n\n据外媒报道，SpaceX 正与博通（Broadcom）合作开发人工智能芯片，此举或将降低其对英伟达芯片的依赖。",
-    "keywords": [
-      "AI",
-      "人工智能",
-      "智能"
-    ],
-    "date": "2026-12-17"
-  },
-  {
-    "title": "OpenAI 拟最快 2027 年 2 月公开上市申请文件",
-    "link": "https://www.pingwest.com/w/320829",
-    "source": "品玩",
-    "category": "key_news",
-    "summary": "OpenAI\n\n\n\nOpenAI 拟最快 2027 年 2 月公开上市申请文件\n\n据 tradingview 报道，据知情人士透露，OpenAI 高管正探讨最早于 2027 年 2 月底公开首次公开募股（IPO）申请文件，以期在明年春季完成上市。",
-    "keywords": [
-      "AI",
-      "OpenAI"
-    ],
-    "date": "2026-12-17"
-  },
-  {
-    "title": "谷歌发布受限网络安全模型 Gemini Titanium",
-    "link": "https://www.pingwest.com/w/320822",
-    "source": "品玩",
-    "category": "other",
-    "summary": "谷歌\n\n\n\n谷歌发布受限网络安全模型 Gemini Titanium\n\n谷歌推出前沿网络安全专用模型 Gemini Titanium。该模型专为应对高难度网络安全任务打造，在漏洞发现、利用验证、渗透测试、补丁生成、恶意软件逆向工程、企业安全运营及AI红队测试七大核心领域具备前沿性能。",
-    "keywords": [
-      "AI",
-      "Gemini"
-    ],
-    "date": "2026-12-17"
-  },
-  {
     "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
     "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
     "source": "TechCrunch",
@@ -410,62 +455,6 @@
     "source": "TechCrunch",
     "category": "other",
     "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-17"
-  },
-  {
-    "title": "Meta’s Muse wants to be the voice of your app",
-    "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "The same model powering Muse's voice interactions is now available to developers.",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-17"
-  },
-  {
-    "title": "Claude will now let you trigger tasks and write emails by voice",
-    "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "Claude can also now live translate a conversation with another person.",
-    "keywords": [
-      "AI",
-      "Claude"
-    ],
-    "date": "2026-12-17"
-  },
-  {
-    "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-    "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-17"
-  },
-  {
-    "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
-    "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
-    "keywords": [
-      "Agent"
-    ],
-    "date": "2026-12-17"
-  },
-  {
-    "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-    "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
     "keywords": [
       "AI"
     ],
