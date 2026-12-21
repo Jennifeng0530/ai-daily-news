@@ -1,5 +1,90 @@
 [
   {
+    "title": "GPT-6.3 Astra 带火的 Coding Video，现在在 LibTV 上一次直出了六条成片",
+    "link": "https://www.pingwest.com/a/320928",
+    "source": "品玩",
+    "category": "other",
+    "summary": "GPT-6.3 Astra 带火的 Coding Video，现在在 LibTV 上一次直出了六条成片\n\n让 AI 写代码拍片是什么体验？",
+    "keywords": [
+      "AI",
+      "GPT"
+    ],
+    "date": "2026-12-21"
+  },
+  {
+    "title": "360凭AI安全关键技术攻关 入围工信部“揭榜挂帅”优胜单位",
+    "link": "https://www.pingwest.com/w/320956",
+    "source": "品玩",
+    "category": "other",
+    "summary": "360\n\n\n\n360凭AI安全关键技术攻关 入围工信部“揭榜挂帅”优胜单位",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-21"
+  },
+  {
+    "title": "Meta发布Hologram高拟真虚拟分身 实时生成AI视频驱动WhatsApp通话",
+    "link": "https://www.pingwest.com/w/320949",
+    "source": "品玩",
+    "category": "other",
+    "summary": "META\n\n\n\nMeta发布Hologram高拟真虚拟分身 实时生成AI视频驱动WhatsApp通话\n\nMeta近日面向美国地区Ray-Ban Display智能眼镜用户推出Hologram高拟真虚拟分身抢先体验功能，初期仅支持WhatsApp视频通话。",
+    "keywords": [
+      "AI",
+      "智能"
+    ],
+    "date": "2026-12-21"
+  },
+  {
+    "title": "Grok Build云端智能体新增macOS虚拟机与嵌套虚拟化支持",
+    "link": "https://www.pingwest.com/w/320947",
+    "source": "品玩",
+    "category": "other",
+    "summary": "grok\n\n\n\nGrok Build云端智能体新增macOS虚拟机与嵌套虚拟化支持\n\n据 Cnbeta 报道，Grok Build近日为其云端智能体推出两项更新，进一步拓展移动应用开发能力。",
+    "keywords": [
+      "Grok",
+      "智能"
+    ],
+    "date": "2026-12-21"
+  },
+  {
+    "title": "Anthropic将AOT编译引入Claude Code AI编程工具",
+    "link": "https://www.pingwest.com/w/320945",
+    "source": "品玩",
+    "category": "other",
+    "summary": "Anthropic\n\n\n\nAnthropic将AOT编译引入Claude Code AI编程工具\n\n据aiweekly 报道，本月，由Anthropic持有的开源JavaScript运行时Bun发布1.5版本，推出实验性提前编译（AOT）功能，其旗下AI编程智能体工具Claude Code已率先启用。",
+    "keywords": [
+      "AI",
+      "Anthropic",
+      "Claude",
+      "智能"
+    ],
+    "date": "2026-12-21"
+  },
+  {
+    "title": "EFF呼吁谷歌开放AI搜索关闭选项 并发布浏览器扩展",
+    "link": "https://www.pingwest.com/w/320943",
+    "source": "品玩",
+    "category": "other",
+    "summary": "谷歌\n\n\n\nEFF呼吁谷歌开放AI搜索关闭选项 并发布浏览器扩展\n\n据 TechCrunch 报道，谷歌近日与美国联邦贸易委员会达成10亿美元和解协议，承诺允许学校在不影响搜索服务使用的前提下，关闭AI功能。数字权益非营利组织电子前沿基金会（EFF）随即发声，呼吁谷歌将这一选择权向所有普通用户开放，并同步推出名为\"Just the Links\"的浏览器扩展程序。",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-21"
+  },
+  {
+    "title": "a16z合伙人卡萨多推进AI智能体个人实验项目",
+    "link": "https://www.pingwest.com/w/320942",
+    "source": "品玩",
+    "category": "other",
+    "summary": "AI智能体\n\n\n\na16z合伙人卡萨多推进AI智能体个人实验项目\n\n据 TechCrunch 报道，A16Z基金合伙人马丁·卡萨多（Martin Casado）近日透露，其正在开发两项基于人工智能的个人项目，以探索AI智能体在复杂场景中的应用边界。",
+    "keywords": [
+      "AI",
+      "人工智能",
+      "智能"
+    ],
+    "date": "2026-12-21"
+  },
+  {
     "title": "OpenAI发布GPT‑Live‑1.2 语音模型实现\"听说看\"同步交互",
     "link": "https://www.pingwest.com/w/320934",
     "source": "品玩",
@@ -78,6 +163,104 @@
     "keywords": [
       "AI",
       "OpenAI"
+    ],
+    "date": "2026-12-21"
+  },
+  {
+    "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+    "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "Pricing will remain the same for both models.",
+    "keywords": [
+      "AI",
+      "Anthropic"
+    ],
+    "date": "2026-12-21"
+  },
+  {
+    "title": "Another AI employee leaves Google over frontier pacing concerns",
+    "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mecha",
+    "keywords": [
+      "AI",
+      "DeepMind"
+    ],
+    "date": "2026-12-21"
+  },
+  {
+    "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+    "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+    "keywords": [
+      "AI",
+      "OpenAI",
+      "GPT"
+    ],
+    "date": "2026-12-21"
+  },
+  {
+    "title": "Proton takes on Google Translate with a privacy-focused translation service",
+    "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-21"
+  },
+  {
+    "title": "Earendil releases Pi Roam, an open source agentic operating system",
+    "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+    "keywords": [
+      "AI",
+      "Agent"
+    ],
+    "date": "2026-12-21"
+  },
+  {
+    "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+    "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become ",
+    "keywords": [
+      "AI",
+      "Agent",
+      "OpenAI"
+    ],
+    "date": "2026-12-21"
+  },
+  {
+    "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+    "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
+    "keywords": [
+      "AI",
+      "Agent"
+    ],
+    "date": "2026-12-21"
+  },
+  {
+    "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+    "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+    "keywords": [
+      "AI",
+      "OpenAI",
+      "Perplexity"
     ],
     "date": "2026-12-21"
   },
@@ -268,28 +451,6 @@
     "date": "2026-12-18"
   },
   {
-    "title": "腾讯混元发布Hy Image3.5，新增透明图与视觉指代功能",
-    "link": "https://www.pingwest.com/w/320867",
-    "source": "品玩",
-    "category": "other",
-    "summary": "腾讯\n\n\n\n腾讯混元发布Hy Image3.5，新增透明图与视觉指代功能\n\n腾讯混元正式发布新一代专业级图像生成模型Hy Image3.5。该模型在可控性、一致性和交付质量上实现全面提升，内部盲测显示其综合能力较上一代提升超30%。",
-    "keywords": [
-      "混元"
-    ],
-    "date": "2026-12-18"
-  },
-  {
-    "title": "Meta发布新一代AI图像与视频生成模型Muse 2",
-    "link": "https://www.pingwest.com/w/320866",
-    "source": "品玩",
-    "category": "other",
-    "summary": "META\n\n\n\nMeta发布新一代AI图像与视频生成模型Muse 2\n\n据 digitaltrends 报道，Meta推出迄今性能最强的图像与视频生成模型——Muse Image 2和Muse Video 2，并即日起在Muse应用及Meta API逐步开放。用户可通过文字描述生成内容，并在多轮交互中持续优化结果。",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-18"
-  },
-  {
     "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
     "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
     "source": "TechCrunch",
@@ -347,117 +508,5 @@
       "AI"
     ],
     "date": "2026-12-18"
-  },
-  {
-    "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-    "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-18"
-  },
-  {
-    "title": "产教融合打造AIPC共创标杆 荣耀・英特尔AI智造创新赛圆满收官",
-    "link": "https://www.pingwest.com/w/320863",
-    "source": "品玩",
-    "category": "other",
-    "summary": "荣耀\n\n\n\n产教融合打造AIPC共创标杆 荣耀・英特尔AI智造创新赛圆满收官",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-17"
-  },
-  {
-    "title": "AI视频初创公司Higgsfield估值达150亿美元，聚焦专业创作者工作流",
-    "link": "https://www.pingwest.com/w/320846",
-    "source": "品玩",
-    "category": "funding",
-    "summary": "融资\n\n\n\nAI视频初创公司Higgsfield估值达150亿美元，聚焦专业创作者工作流\n\n据TechCrunch报道，成立仅三年的AI视频初创公司Higgsfield正筹备新一轮融资，预计估值将达约150亿美元，在四个月内实现估值近三倍增长。该公司致力于开发专业级AI视频创作工具，总部位于旧金山。",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-17"
-  },
-  {
-    "title": "在被低估的AI Coding赛道里，藏着最被低估的阿里",
-    "link": "https://www.pingwest.com/a/320840",
-    "source": "品玩",
-    "category": "other",
-    "summary": "在被低估的AI Coding赛道里，藏着最被低估的阿里\n\nCoding，Coding ，还是，Coding！",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-17"
-  },
-  {
-    "title": "Agent 落地企业，火山引擎给出一揽子开箱即用方案",
-    "link": "https://www.pingwest.com/w/320841",
-    "source": "品玩",
-    "category": "other",
-    "summary": "火山引擎\n\n\n\nAgent 落地企业，火山引擎给出一揽子开箱即用方案",
-    "keywords": [
-      "Agent"
-    ],
-    "date": "2026-12-17"
-  },
-  {
-    "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-    "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-    "keywords": [
-      "AI",
-      "Grok"
-    ],
-    "date": "2026-12-17"
-  },
-  {
-    "title": "Mercor acknowledges customers paused projects after security incident",
-    "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-17"
-  },
-  {
-    "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-    "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-17"
-  },
-  {
-    "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
-    "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-    "keywords": [
-      "AI",
-      "Mistral"
-    ],
-    "date": "2026-12-17"
-  },
-  {
-    "title": "Lovable now lets you vibe-code native iOS and Android apps",
-    "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-17"
   }
 ]
