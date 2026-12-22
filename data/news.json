@@ -1,5 +1,54 @@
 [
   {
+    "title": "全6项长上下文评测综合第一！APUS AI开源Reflex 4，1000万原生上下文行业断层领先",
+    "link": "https://www.pingwest.com/w/321003",
+    "source": "品玩",
+    "category": "other",
+    "summary": "APUS\n\n\n\n全6项长上下文评测综合第一！APUS AI开源Reflex 4，1000万原生上下文行业断层领先",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "title": "亚马逊携手Instinct推出AI对话购物新体验",
+    "link": "https://www.pingwest.com/w/321000",
+    "source": "品玩",
+    "category": "other",
+    "summary": "亚马逊\n\n\n\n亚马逊携手Instinct推出AI对话购物新体验\n\n亚马逊宣布与个人AI助手Instinct达成合作，即日起在美国地区通过iMessage和RCS消息平台推出一项新购物功能。",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "title": "OpenAI推出Voyager计划 首发模型GPT-Ada面向前沿场景开放",
+    "link": "https://www.pingwest.com/w/320996",
+    "source": "品玩",
+    "category": "other",
+    "summary": "OpenAI\n\n\n\nOpenAI推出Voyager计划 首发模型GPT-Ada面向前沿场景开放\n\nOpenAI近日宣布推出全新计划Voyager，面向部分企业与研究机构开放尚未公开发布的前沿AI能力，以协助其解决长期难题。该计划的首个模型为GPT-Ada，命名源自19世纪数学家Ada Lovelace，后续将通过Codex、OpenAI API及合作伙伴平台提供。",
+    "keywords": [
+      "AI",
+      "OpenAI",
+      "GPT"
+    ],
+    "date": "2026-12-22"
+  },
+  {
+    "title": "Anthropic发布Claude Opus 5.6与Sonnet 5.6 升级AI编程与多模态能力",
+    "link": "https://www.pingwest.com/w/320994",
+    "source": "品玩",
+    "category": "other",
+    "summary": "Anthropic\n\n\n\nAnthropic发布Claude Opus 5.6与Sonnet 5.6 升级AI编程与多模态能力\n\nAnthropic近日正式推出新一代大模型Claude Opus 5.6与Claude Sonnet 5.6，面向编程、分析与设计场景，定价与上一代保持一致。",
+    "keywords": [
+      "AI",
+      "大模型",
+      "Anthropic",
+      "Claude"
+    ],
+    "date": "2026-12-22"
+  },
+  {
     "title": "GPT-6.3 Astra 带火的 Coding Video，现在在 LibTV 上一次直出了六条成片",
     "link": "https://www.pingwest.com/a/320928",
     "source": "品玩",
@@ -167,6 +216,40 @@
     "date": "2026-12-21"
   },
   {
+    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+    "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-21"
+  },
+  {
+    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+    "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+    "keywords": [
+      "AI",
+      "OpenAI"
+    ],
+    "date": "2026-12-21"
+  },
+  {
+    "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+    "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-21"
+  },
+  {
     "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
     "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
     "source": "TechCrunch",
@@ -219,7 +302,7 @@
     "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
     "source": "TechCrunch",
     "category": "other",
-    "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+    "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
     "keywords": [
       "AI",
       "Agent"
@@ -244,7 +327,7 @@
     "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
     "source": "TechCrunch",
     "category": "other",
-    "summary": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
+    "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
     "keywords": [
       "AI",
       "Agent"
@@ -252,7 +335,7 @@
     "date": "2026-12-21"
   },
   {
-    "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+    "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
     "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
     "source": "TechCrunch",
     "category": "other",
@@ -390,67 +473,6 @@
     "date": "2026-12-18"
   },
   {
-    "title": "AI聊天机器人Grok因内容安全问题遭起诉",
-    "link": "https://www.pingwest.com/w/320876",
-    "source": "品玩",
-    "category": "other",
-    "summary": "grok\n\n\n\nAI聊天机器人Grok因内容安全问题遭起诉\n\n据 TechCrunch 报道，SpaceXAI旗下AI聊天机器人Grok被一名27岁用户的家属提起不当责任诉讼。",
-    "keywords": [
-      "AI",
-      "xAI",
-      "Grok",
-      "机器人"
-    ],
-    "date": "2026-12-18"
-  },
-  {
-    "title": "Thinking Machines Lab推出实时交互模型Inkling Interaction预览版",
-    "link": "https://www.pingwest.com/w/320875",
-    "source": "品玩",
-    "category": "other",
-    "summary": "Thinking Machines\n\n\n\nThinking Machines Lab推出实时交互模型Inkling Interaction预览版\n\n据 TechCrunch 报道，Thinking Machines Lab（TML）正式推出实时AI模型Inkling Interaction的有限公开预览版，美国用户目前可通过免费网页演示进行体验。",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-18"
-  },
-  {
-    "title": "Mistral发布5 Flash模型，与Claude Opus 5.5形成差异化竞争",
-    "link": "https://www.pingwest.com/w/320874",
-    "source": "品玩",
-    "category": "other",
-    "summary": "mistralAI\n\n\n\nMistral发布5 Flash模型，与Claude Opus 5.5形成差异化竞争\n\n据orcarouter 报道，Mistral推出开放权重模型Mistral 5 Flash，以公开预览版形式上线其API，并在Hugging Face以修改版MIT许可证开放权重。该模型总参数422B，激活参数24B，支持100万token上下文窗口，单次响应最高输出256K toke",
-    "keywords": [
-      "AI",
-      "Claude",
-      "Mistral"
-    ],
-    "date": "2026-12-18"
-  },
-  {
-    "title": "Databricks联合NVIDIA提升文档推理能力，Genie测试框架准确率达79%",
-    "link": "https://www.pingwest.com/w/320873",
-    "source": "品玩",
-    "category": "other",
-    "summary": "Databricks\n\n\n\nDatabricks联合NVIDIA提升文档推理能力，Genie测试框架准确率达79%\n\n据unite.ai报道，Databricks公布其实验性Genie研究测试框架在OfficeQA Pro V2基准测试中的最新进展。",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-18"
-  },
-  {
-    "title": "OpenAI发布首份公益影响力报告，披露AI应用与安全进展",
-    "link": "https://www.pingwest.com/w/320871",
-    "source": "品玩",
-    "category": "other",
-    "summary": "OpenAI\n\n\n\nOpenAI发布首份公益影响力报告，披露AI应用与安全进展\n\nOpenAI 近日发布首份《公益影响力报告》，围绕拓展 AI 技术前沿、扩大技术普及、保障安全与人类主导权、实现负责任增长四个方向，系统披露相关进展。",
-    "keywords": [
-      "AI",
-      "OpenAI"
-    ],
-    "date": "2026-12-18"
-  },
-  {
     "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
     "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
     "source": "TechCrunch",
@@ -467,43 +489,6 @@
     "source": "TechCrunch",
     "category": "other",
     "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-18"
-  },
-  {
-    "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-    "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI mode",
-    "keywords": [
-      "AI",
-      "Anthropic"
-    ],
-    "date": "2026-12-18"
-  },
-  {
-    "title": "OpenAI adds live video chat to ChatGPT",
-    "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-    "keywords": [
-      "AI",
-      "OpenAI",
-      "GPT",
-      "ChatGPT"
-    ],
-    "date": "2026-12-18"
-  },
-  {
-    "title": "Thinking Machines launches its real-time AI model in limited preview",
-    "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
     "keywords": [
       "AI"
     ],
