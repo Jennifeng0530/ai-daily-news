@@ -1,5 +1,111 @@
 [
   {
+    "title": "潞晨联合昇腾发布物理AI训练方案，自测算效1.48倍",
+    "link": "https://www.pingwest.com/w/321146",
+    "source": "品玩",
+    "category": "other",
+    "summary": "华为\n\n\n\n潞晨联合昇腾发布物理AI训练方案，自测算效1.48倍\n\n据华为计算官方消息，潞晨科技联合昇腾发布 Colossal-AI 物理AI训练方案，打通训练到评测全链路，支持 Cosmos3-Edge、CloudRobo-WM 1.2。",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-25"
+  },
+  {
+    "title": "360获评工信部CAPPVD“最高级”AI安全领域技术支撑单位",
+    "link": "https://www.pingwest.com/w/321145",
+    "source": "品玩",
+    "category": "other",
+    "summary": "360\n\n\n\n360获评工信部CAPPVD“最高级”AI安全领域技术支撑单位",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-25"
+  },
+  {
+    "title": "Maven Pet推出AI宠物健康监测方案 探索可穿戴设备新场景",
+    "link": "https://www.pingwest.com/w/321141",
+    "source": "品玩",
+    "category": "other",
+    "summary": "健康追踪\n\n\n\nMaven Pet推出AI宠物健康监测方案 探索可穿戴设备新场景\n\n据 TechCrunch 报道，Maven Pet近日推出面向猫犬的AI健康监测方案，由贴附于宠物项圈下方的矩形传感器与配套应用组成，可持续记录心率、呼吸、饮水、舔舐、抓挠及活动量等生理与行为数据。",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-25"
+  },
+  {
+    "title": "当 AI 争着当数学家，元宝做起了免费家教",
+    "link": "https://www.pingwest.com/a/321130",
+    "source": "品玩",
+    "category": "other",
+    "summary": "当 AI 争着当数学家，元宝做起了免费家教\n\n探索前沿和讲透基础，没有高下之分",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-25"
+  },
+  {
+    "title": "Figure AI发布The Loop 400台人形机器人开展集群强化学习",
+    "link": "https://www.pingwest.com/w/321139",
+    "source": "品玩",
+    "category": "other",
+    "summary": "Figure AI\n\n\n\nFigure AI发布The Loop 400台人形机器人开展集群强化学习\n\n据 Korben 报道，美国人形机器人企业Figure AI正式公布名为\"The Loop\"的真实世界强化学习研究设施，称其为同类研究设施中规模最大的一个。",
+    "keywords": [
+      "AI",
+      "机器人"
+    ],
+    "date": "2026-12-25"
+  },
+  {
+    "title": "OpenAI为ChatGPT与Codex上线声音生成功能",
+    "link": "https://www.pingwest.com/w/321138",
+    "source": "品玩",
+    "category": "other",
+    "summary": "ChatGPT\n\n\n\nOpenAI为ChatGPT与Codex上线声音生成功能\n\nOpenAI近日宣布升级ChatGPT与Codex的声音生成能力，用户可通过文字提示直接生成并分层组合音效、环境声、器乐音乐及语音，输出为高保真立体声，适用于视频、动画、游戏等创意项目。",
+    "keywords": [
+      "AI",
+      "OpenAI",
+      "GPT",
+      "ChatGPT"
+    ],
+    "date": "2026-12-25"
+  },
+  {
+    "title": "英伟达与SpaceXSI加入前沿模型论坛 成员增至八家",
+    "link": "https://www.pingwest.com/w/321137",
+    "source": "品玩",
+    "category": "other",
+    "summary": "Space X\n\n\n\n英伟达与SpaceXSI加入前沿模型论坛 成员增至八家\n\n据 cryptobriefing 报道，前沿模型论坛（Frontier Model Forum）宣布，英伟达与SpaceX旗下AI部门SpaceXSI正式加入，成员总数增至八家。",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-25"
+  },
+  {
+    "title": "OpenAI公开AI动画新进展 首批模型GPT-Ada亮相Voyager计划",
+    "link": "https://www.pingwest.com/w/321136",
+    "source": "品玩",
+    "category": "other",
+    "summary": "OpenAI\n\n\n\nOpenAI公开AI动画新进展 首批模型GPT-Ada亮相Voyager计划\n\nOpenAI近日发布\"Animating worlds\"专题页面，进一步展示其前沿AI模型在动画创作领域的应用进展，介绍创作者如何借助AI生成并反复打磨\"完全可编辑\"的动画作品。",
+    "keywords": [
+      "AI",
+      "OpenAI",
+      "GPT"
+    ],
+    "date": "2026-12-25"
+  },
+  {
+    "title": "OpenAI 2027年算力支出预计超900亿美元 或加快上市步伐",
+    "link": "https://www.pingwest.com/w/321135",
+    "source": "品玩",
+    "category": "key_news",
+    "summary": "OpenAI\n\n\n\nOpenAI 2027年算力支出预计超900亿美元 或加快上市步伐\n\n据 The Information 报道，OpenAI预计2027年需支付至少900亿美元算力费用，2028年该数字将升至1200亿至1600亿美元。",
+    "keywords": [
+      "AI",
+      "OpenAI"
+    ],
+    "date": "2026-12-25"
+  },
+  {
     "title": "纳米大片流水线上线AI剧本创作功能，融合专业编剧经验，推动优质剧本工业化生产",
     "link": "https://www.pingwest.com/w/321127",
     "source": "品玩",
@@ -144,6 +250,19 @@
     "date": "2026-12-24"
   },
   {
+    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+    "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+    "keywords": [
+      "AI",
+      "Agent",
+      "OpenAI"
+    ],
+    "date": "2026-12-24"
+  },
+  {
     "title": "Why tech made us feel insane this year",
     "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
     "source": "TechCrunch",
@@ -267,65 +386,6 @@
     "date": "2026-12-23"
   },
   {
-    "title": "飞猪《2026年旅行AI指数》：Token消耗涨10倍，AI办事为用户省了20万小时",
-    "link": "https://www.pingwest.com/w/321045",
-    "source": "品玩",
-    "category": "other",
-    "summary": "飞猪\n\n\n\n飞猪《2026年旅行AI指数》：Token消耗涨10倍，AI办事为用户省了20万小时",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-23"
-  },
-  {
-    "title": "月之暗面推出Kimi K3.2 Flash，支持100万tokens上下文",
-    "link": "https://www.pingwest.com/w/321044",
-    "source": "品玩",
-    "category": "other",
-    "summary": "月之暗面\n\n\n\n月之暗面推出Kimi K3.2 Flash，支持100万tokens上下文\n\n月之暗面今日发布Kimi K3.2 Flash，为该系列首个Flash定位模型，旨在速度、成本与性能之间取得更优平衡。",
-    "keywords": [
-      "月之暗面",
-      "Kimi"
-    ],
-    "date": "2026-12-23"
-  },
-  {
-    "title": "Grok Bot接入iMessage 实现消息应用内AI对话与群组协作",
-    "link": "https://www.pingwest.com/w/321043",
-    "source": "品玩",
-    "category": "other",
-    "summary": "grok\n\n\n\nGrok Bot接入iMessage 实现消息应用内AI对话与群组协作\n\n据 9to5Mac 报道，xAI旗下Grok Bot正式上线iMessage支持，用户可在苹果\"信息\"应用中直接与其对话，或将其添加至群聊。",
-    "keywords": [
-      "AI",
-      "xAI",
-      "Grok"
-    ],
-    "date": "2026-12-23"
-  },
-  {
-    "title": "吃鱼过敏也要立刻就医？千问每日发出超500万次就医提醒",
-    "link": "https://www.pingwest.com/w/321039",
-    "source": "品玩",
-    "category": "other",
-    "summary": "通义千问\n\n\n\n吃鱼过敏也要立刻就医？千问每日发出超500万次就医提醒",
-    "keywords": [
-      "通义千问"
-    ],
-    "date": "2026-12-23"
-  },
-  {
-    "title": "OpenAI全面推行安全案例机制 强化前沿AI训练全流程管控",
-    "link": "https://www.pingwest.com/w/321032",
-    "source": "品玩",
-    "category": "other",
-    "summary": "OpenAI\n\n\n\nOpenAI全面推行安全案例机制 强化前沿AI训练全流程管控\n\nOpenAI近日宣布，自Hugging Face相关事件后，已在全公司范围内强制推行安全案例（Safety Cases）机制。目前所有涉及模型推理的研究任务在启动前均须通过审批，并由中央系统Control Room自动执行管控。",
-    "keywords": [
-      "AI",
-      "OpenAI"
-    ],
-    "date": "2026-12-23"
-  },
-  {
     "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
     "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
     "source": "TechCrunch",
@@ -370,30 +430,6 @@
       "AI"
     ],
     "date": "2026-12-23"
-  },
-  {
-    "title": "月访问量近2亿！腾讯WorkBuddy持续领跑AI办公智能体赛道",
-    "link": "https://www.pingwest.com/w/321027",
-    "source": "品玩",
-    "category": "other",
-    "summary": "workbuddy\n\n\n\n月访问量近2亿！腾讯WorkBuddy持续领跑AI办公智能体赛道",
-    "keywords": [
-      "AI",
-      "智能"
-    ],
-    "date": "2026-12-22"
-  },
-  {
-    "title": "零一万物发布万策企业AI操作系统：7×24常驻调度，沉淀组织记忆",
-    "link": "https://www.pingwest.com/w/321017",
-    "source": "品玩",
-    "category": "other",
-    "summary": "零一万物\n\n\n\n零一万物发布万策企业AI操作系统：7×24常驻调度，沉淀组织记忆",
-    "keywords": [
-      "AI",
-      "零一万物"
-    ],
-    "date": "2026-12-22"
   },
   {
     "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
@@ -543,18 +579,6 @@
     "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
     "keywords": [
       "AI"
-    ],
-    "date": "2026-12-21"
-  },
-  {
-    "title": "Earendil releases Pi Roam, an open source agentic operating system",
-    "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
-    "keywords": [
-      "AI",
-      "Agent"
     ],
     "date": "2026-12-21"
   }
