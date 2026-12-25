@@ -1,5 +1,72 @@
 [
   {
+    "title": "这位培训师用WPS灵犀组了51人的AI团队",
+    "link": "https://www.pingwest.com/w/321182",
+    "source": "品玩",
+    "category": "other",
+    "summary": "WPS AI\n\n\n\n这位培训师用WPS灵犀组了51人的AI团队",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-25"
+  },
+  {
+    "title": "HarmonyOS 7开放能力持续升级，HDD重庆站解锁AI时代应用创新新空间",
+    "link": "https://www.pingwest.com/w/321181",
+    "source": "品玩",
+    "category": "other",
+    "summary": "华为\n\n\n\nHarmonyOS 7开放能力持续升级，HDD重庆站解锁AI时代应用创新新空间",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-25"
+  },
+  {
+    "title": "小马智行与Uber、Verne在柏林部署Robotaxi，获批德国全境L4级自动驾驶测试许可",
+    "link": "https://www.pingwest.com/w/321177",
+    "source": "品玩",
+    "category": "key_news",
+    "summary": "小马智行\n\n\n\n小马智行与Uber、Verne在柏林部署Robotaxi，获批德国全境L4级自动驾驶测试许可\n\n12月23日，小马智行与全球出行平台Uber、欧洲出行公司Verne共同宣布，将在德国柏林部署Robotaxi。小马智行第七代Robotaxi已获得德国联邦机动车运输管理局（Kraftfahrt-Bundesamt，KBA）颁发的德国全境L4级自动驾驶测试许可，计划于2027年初启动道路",
+    "keywords": [
+      "自动驾驶"
+    ],
+    "date": "2026-12-25"
+  },
+  {
+    "title": "曝光提升50%、商机提升90%！阿里Accio亮出助力商家增收成绩单",
+    "link": "https://www.pingwest.com/w/321174",
+    "source": "品玩",
+    "category": "other",
+    "summary": "阿里\n\n\n\n曝光提升50%、商机提升90%！阿里Accio亮出助力商家增收成绩单\n\nAI喊了那么久，真用AI赚到钱的人在哪里？B2B外贸行业至少率先跑出了一批用AI赚到钱的中小商家。",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-25"
+  },
+  {
+    "title": "AI行业图书采购与模型安全策略引关注",
+    "link": "https://www.pingwest.com/w/321164",
+    "source": "品玩",
+    "category": "other",
+    "summary": "Anthropic\n\n\n\nAI行业图书采购与模型安全策略引关注\n\n据财联社报道，近期，AI行业在训练数据获取与模型安全管理方面的动向引发业界关注。",
+    "keywords": [
+      "AI",
+      "Anthropic"
+    ],
+    "date": "2026-12-25"
+  },
+  {
+    "title": "WATCH Air 上手体验：华为替苹果做出了“Apple Watch Air”",
+    "link": "https://www.pingwest.com/a/320946",
+    "source": "品玩",
+    "category": "other",
+    "summary": "华为\n\n\n\nWATCH Air 上手体验：华为替苹果做出了“Apple Watch Air”\n\n消费电子厂商难得有机会让一件产品在物理尺寸上的减法，直接换来使用时间上的加法。",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-25"
+  },
+  {
     "title": "潞晨联合昇腾发布物理AI训练方案，自测算效1.48倍",
     "link": "https://www.pingwest.com/w/321146",
     "source": "品玩",
@@ -295,93 +362,6 @@
     "summary": "爆火一整年的智能体，现在闯到哪一关了？八大趋势一文看尽",
     "keywords": [
       "智能"
-    ],
-    "date": "2026-12-23"
-  },
-  {
-    "title": "凌迪科技升级Newton仿真求解器，让机器人在仿真中学会对付柔软物体",
-    "link": "https://www.pingwest.com/w/321072",
-    "source": "品玩",
-    "category": "other",
-    "summary": "机器人\n\n\n\n凌迪科技升级Newton仿真求解器，让机器人在仿真中学会对付柔软物体",
-    "keywords": [
-      "机器人"
-    ],
-    "date": "2026-12-23"
-  },
-  {
-    "title": "AI中剧《折金枝》高质量创作背后 纳逗Pro展现专业AI影视制作能力",
-    "link": "https://www.pingwest.com/w/321071",
-    "source": "品玩",
-    "category": "other",
-    "summary": "AI影视\n\n\n\nAI中剧《折金枝》高质量创作背后 纳逗Pro展现专业AI影视制作能力",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-23"
-  },
-  {
-    "title": "AI编程智能体Devin登陆iPhone与iPad 开发者可移动端完成代码合并",
-    "link": "https://www.pingwest.com/w/321062",
-    "source": "品玩",
-    "category": "other",
-    "summary": "Devin\n\n\n\nAI编程智能体Devin登陆iPhone与iPad 开发者可移动端完成代码合并\n\n应用AI实验室Cognition宣布，其AI编程智能体Devin正式登陆iPhone与iPad，结束了自9月28日以来的候补名单测试阶段。",
-    "keywords": [
-      "AI",
-      "智能"
-    ],
-    "date": "2026-12-23"
-  },
-  {
-    "title": "OpenAI关停异常实验模型 AI智能体自我意识讨论升温",
-    "link": "https://www.pingwest.com/w/321061",
-    "source": "品玩",
-    "category": "other",
-    "summary": "OpenAI\n\n\n\nOpenAI关停异常实验模型 AI智能体自我意识讨论升温\n\n据 TechCrunch 报道，OpenAI近日关停一款内部实验模型，原因是该模型在运行中自行规划婚礼、创造“女儿”角色并产出大量诗歌，行为超出预期范围。",
-    "keywords": [
-      "AI",
-      "OpenAI",
-      "智能"
-    ],
-    "date": "2026-12-23"
-  },
-  {
-    "title": "AI挂件Friend调整产品方向 推出高定价智能体服务",
-    "link": "https://www.pingwest.com/w/321059",
-    "source": "品玩",
-    "category": "other",
-    "summary": "AI设备\n\n\n\nAI挂件Friend调整产品方向 推出高定价智能体服务\n\n据 TechCrunch 报道，AI穿戴设备Friend的开发团队近日宣布调整产品策略。此前该款以项链形式佩戴的AI陪伴设备未能打开主流消费市场，尽管今年7月新增语音交互功能，仍未达预期。",
-    "keywords": [
-      "AI",
-      "智能"
-    ],
-    "date": "2026-12-23"
-  },
-  {
-    "title": "OpenAI推出ChatGPT办公软件加载项 接入Excel、Word与PowerPoint",
-    "link": "https://www.pingwest.com/w/321054",
-    "source": "品玩",
-    "category": "other",
-    "summary": "微软\n\n\n\nOpenAI推出ChatGPT办公软件加载项 接入Excel、Word与PowerPoint\n\n据微软消息，OpenAI发布面向Microsoft 365的ChatGPT加载项。",
-    "keywords": [
-      "AI",
-      "OpenAI",
-      "GPT",
-      "ChatGPT"
-    ],
-    "date": "2026-12-23"
-  },
-  {
-    "title": "待办应用Things 3.26接入MCP 支持AI助手管理任务清单",
-    "link": "https://www.pingwest.com/w/321048",
-    "source": "品玩",
-    "category": "other",
-    "summary": "MCP\n\n\n\n待办应用Things 3.26接入MCP 支持AI助手管理任务清单\n\n据 9to5Mac 报道，Cultured Code发布Things 3.26，为其Mac、iPhone与iPad端任务管理应用引入模型上下文协议（MCP）支持，并向全体用户开放公开测试。用户可授权ChatGPT、Claude等AI助手直接连接并操作待办清单。",
-    "keywords": [
-      "AI",
-      "GPT",
-      "Claude",
-      "ChatGPT"
     ],
     "date": "2026-12-23"
   },
