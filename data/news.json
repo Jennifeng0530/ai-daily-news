@@ -1,5 +1,27 @@
 [
   {
+    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto e",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-26"
+  },
+  {
+    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+    "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-26"
+  },
+  {
     "title": "这位培训师用WPS灵犀组了51人的AI团队",
     "link": "https://www.pingwest.com/w/321182",
     "source": "品玩",
@@ -523,31 +545,6 @@
     "keywords": [
       "AI",
       "Anthropic"
-    ],
-    "date": "2026-12-21"
-  },
-  {
-    "title": "Another AI employee leaves Google over frontier pacing concerns",
-    "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mecha",
-    "keywords": [
-      "AI",
-      "DeepMind"
-    ],
-    "date": "2026-12-21"
-  },
-  {
-    "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-    "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-    "keywords": [
-      "AI",
-      "OpenAI",
-      "GPT"
     ],
     "date": "2026-12-21"
   }
