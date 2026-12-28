@@ -1,5 +1,120 @@
 [
   {
+    "title": "聚势向新！2026中关村人工智能OPC创业者大会在京成功举办",
+    "link": "https://www.pingwest.com/w/321229",
+    "source": "品玩",
+    "category": "other",
+    "summary": "中关村\n\n\n\n聚势向新！2026中关村人工智能OPC创业者大会在京成功举办",
+    "keywords": [
+      "人工智能",
+      "智能"
+    ],
+    "date": "2026-12-28"
+  },
+  {
+    "title": "蚂蚁灵光、阿福已规模化应用真武AI芯片算力",
+    "link": "https://www.pingwest.com/w/321225",
+    "source": "品玩",
+    "category": "other",
+    "summary": "蚂蚁百灵\n\n\n\n蚂蚁灵光、阿福已规模化应用真武AI芯片算力",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-28"
+  },
+  {
+    "title": "Mistral AI通报Vibe沙箱未授权访问事件 提醒用户更换凭证",
+    "link": "https://www.pingwest.com/w/321224",
+    "source": "品玩",
+    "category": "other",
+    "summary": "Mistral AI\n\n\n\nMistral AI通报Vibe沙箱未授权访问事件 提醒用户更换凭证\n\n据actuia报道，AI企业Mistral AI通过邮件向用户通报，其AI助手Vibe（5月前名为Le Chat）的临时云沙箱环境遭未授权第三方访问，受影响沙箱创建于11月3日至4日，距通报时间间隔约50天。",
+    "keywords": [
+      "AI",
+      "Mistral"
+    ],
+    "date": "2026-12-28"
+  },
+  {
+    "title": "Ling-3.3-flash发布并开源 智能体任务智效比显著提升",
+    "link": "https://www.pingwest.com/w/321217",
+    "source": "品玩",
+    "category": "other",
+    "summary": "蚂蚁百灵\n\n\n\nLing-3.3-flash发布并开源 智能体任务智效比显著提升\n\nLing团队正式发布并开源多模态语言模型Ling-3.3-flash。该模型支持原生1M Token上下文，总参数约560B、激活参数约25B，在参数规模不变的前提下实现智效比的进一步提升。",
+    "keywords": [
+      "智能"
+    ],
+    "date": "2026-12-28"
+  },
+  {
+    "title": "谷歌为Gemini模型新增密码分析防护机制",
+    "link": "https://www.pingwest.com/w/321214",
+    "source": "品玩",
+    "category": "other",
+    "summary": "GEMINI\n\n\n\n谷歌为Gemini模型新增密码分析防护机制\n\n据 Deepmind 官方消息，谷歌DeepMind宣布已开始为最新Gemini模型（含Carbon和Neon版本）部署专门的密码分析防护措施，旨在防止用户利用AI破解广泛使用的加密方案、削弱密码学底层困难性假设，或以影响密码学安全的方式缩小计算复杂度类之间的差距。",
+    "keywords": [
+      "AI",
+      "DeepMind",
+      "Gemini"
+    ],
+    "date": "2026-12-28"
+  },
+  {
+    "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
+    "link": "https://www.pingwest.com/w/321213",
+    "source": "品玩",
+    "category": "other",
+    "summary": "360\n\n\n\n360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-28"
+  },
+  {
+    "title": "SK海力士完成下一代高性能DRAM HBM4E开发并启动量产",
+    "link": "https://www.pingwest.com/w/321211",
+    "source": "品玩",
+    "category": "other",
+    "summary": "SK海力士\n\n\n\nSK海力士完成下一代高性能DRAM HBM4E开发并启动量产\n\nSK海力士宣布已完成面向AI的下一代超高性能DRAM新品HBM4E的开发，并正式开启量产。",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-28"
+  },
+  {
+    "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+    "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-27"
+  },
+  {
+    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+    "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+    "keywords": [
+      "AI",
+      "Gemini"
+    ],
+    "date": "2026-12-27"
+  },
+  {
+    "title": "Asia-Pacific ends 2026 on high cyber alert",
+    "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-27"
+  },
+  {
     "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
     "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
     "source": "TechCrunch",
@@ -22,6 +137,179 @@
     "date": "2026-12-26"
   },
   {
+    "title": "这位培训师用WPS灵犀组了51人的AI团队",
+    "link": "https://www.pingwest.com/w/321182",
+    "source": "品玩",
+    "category": "other",
+    "summary": "WPS AI\n\n\n\n这位培训师用WPS灵犀组了51人的AI团队",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-25"
+  },
+  {
+    "title": "HarmonyOS 7开放能力持续升级，HDD重庆站解锁AI时代应用创新新空间",
+    "link": "https://www.pingwest.com/w/321181",
+    "source": "品玩",
+    "category": "other",
+    "summary": "华为\n\n\n\nHarmonyOS 7开放能力持续升级，HDD重庆站解锁AI时代应用创新新空间",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-25"
+  },
+  {
+    "title": "小马智行与Uber、Verne在柏林部署Robotaxi，获批德国全境L4级自动驾驶测试许可",
+    "link": "https://www.pingwest.com/w/321177",
+    "source": "品玩",
+    "category": "key_news",
+    "summary": "小马智行\n\n\n\n小马智行与Uber、Verne在柏林部署Robotaxi，获批德国全境L4级自动驾驶测试许可\n\n12月23日，小马智行与全球出行平台Uber、欧洲出行公司Verne共同宣布，将在德国柏林部署Robotaxi。小马智行第七代Robotaxi已获得德国联邦机动车运输管理局（Kraftfahrt-Bundesamt，KBA）颁发的德国全境L4级自动驾驶测试许可，计划于2027年初启动道路",
+    "keywords": [
+      "自动驾驶"
+    ],
+    "date": "2026-12-25"
+  },
+  {
+    "title": "曝光提升50%、商机提升90%！阿里Accio亮出助力商家增收成绩单",
+    "link": "https://www.pingwest.com/w/321174",
+    "source": "品玩",
+    "category": "other",
+    "summary": "阿里\n\n\n\n曝光提升50%、商机提升90%！阿里Accio亮出助力商家增收成绩单\n\nAI喊了那么久，真用AI赚到钱的人在哪里？B2B外贸行业至少率先跑出了一批用AI赚到钱的中小商家。",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-25"
+  },
+  {
+    "title": "AI行业图书采购与模型安全策略引关注",
+    "link": "https://www.pingwest.com/w/321164",
+    "source": "品玩",
+    "category": "other",
+    "summary": "Anthropic\n\n\n\nAI行业图书采购与模型安全策略引关注\n\n据财联社报道，近期，AI行业在训练数据获取与模型安全管理方面的动向引发业界关注。",
+    "keywords": [
+      "AI",
+      "Anthropic"
+    ],
+    "date": "2026-12-25"
+  },
+  {
+    "title": "WATCH Air 上手体验：华为替苹果做出了“Apple Watch Air”",
+    "link": "https://www.pingwest.com/a/320946",
+    "source": "品玩",
+    "category": "other",
+    "summary": "华为\n\n\n\nWATCH Air 上手体验：华为替苹果做出了“Apple Watch Air”\n\n消费电子厂商难得有机会让一件产品在物理尺寸上的减法，直接换来使用时间上的加法。",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-25"
+  },
+  {
+    "title": "潞晨联合昇腾发布物理AI训练方案，自测算效1.48倍",
+    "link": "https://www.pingwest.com/w/321146",
+    "source": "品玩",
+    "category": "other",
+    "summary": "华为\n\n\n\n潞晨联合昇腾发布物理AI训练方案，自测算效1.48倍\n\n据华为计算官方消息，潞晨科技联合昇腾发布 Colossal-AI 物理AI训练方案，打通训练到评测全链路，支持 Cosmos3-Edge、CloudRobo-WM 1.2。",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-25"
+  },
+  {
+    "title": "360获评工信部CAPPVD“最高级”AI安全领域技术支撑单位",
+    "link": "https://www.pingwest.com/w/321145",
+    "source": "品玩",
+    "category": "other",
+    "summary": "360\n\n\n\n360获评工信部CAPPVD“最高级”AI安全领域技术支撑单位",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-25"
+  },
+  {
+    "title": "Maven Pet推出AI宠物健康监测方案 探索可穿戴设备新场景",
+    "link": "https://www.pingwest.com/w/321141",
+    "source": "品玩",
+    "category": "other",
+    "summary": "健康追踪\n\n\n\nMaven Pet推出AI宠物健康监测方案 探索可穿戴设备新场景\n\n据 TechCrunch 报道，Maven Pet近日推出面向猫犬的AI健康监测方案，由贴附于宠物项圈下方的矩形传感器与配套应用组成，可持续记录心率、呼吸、饮水、舔舐、抓挠及活动量等生理与行为数据。",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-25"
+  },
+  {
+    "title": "当 AI 争着当数学家，元宝做起了免费家教",
+    "link": "https://www.pingwest.com/a/321130",
+    "source": "品玩",
+    "category": "other",
+    "summary": "当 AI 争着当数学家，元宝做起了免费家教\n\n探索前沿和讲透基础，没有高下之分",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-25"
+  },
+  {
+    "title": "Figure AI发布The Loop 400台人形机器人开展集群强化学习",
+    "link": "https://www.pingwest.com/w/321139",
+    "source": "品玩",
+    "category": "other",
+    "summary": "Figure AI\n\n\n\nFigure AI发布The Loop 400台人形机器人开展集群强化学习\n\n据 Korben 报道，美国人形机器人企业Figure AI正式公布名为\"The Loop\"的真实世界强化学习研究设施，称其为同类研究设施中规模最大的一个。",
+    "keywords": [
+      "AI",
+      "机器人"
+    ],
+    "date": "2026-12-25"
+  },
+  {
+    "title": "OpenAI为ChatGPT与Codex上线声音生成功能",
+    "link": "https://www.pingwest.com/w/321138",
+    "source": "品玩",
+    "category": "other",
+    "summary": "ChatGPT\n\n\n\nOpenAI为ChatGPT与Codex上线声音生成功能\n\nOpenAI近日宣布升级ChatGPT与Codex的声音生成能力，用户可通过文字提示直接生成并分层组合音效、环境声、器乐音乐及语音，输出为高保真立体声，适用于视频、动画、游戏等创意项目。",
+    "keywords": [
+      "AI",
+      "OpenAI",
+      "GPT",
+      "ChatGPT"
+    ],
+    "date": "2026-12-25"
+  },
+  {
+    "title": "英伟达与SpaceXSI加入前沿模型论坛 成员增至八家",
+    "link": "https://www.pingwest.com/w/321137",
+    "source": "品玩",
+    "category": "other",
+    "summary": "Space X\n\n\n\n英伟达与SpaceXSI加入前沿模型论坛 成员增至八家\n\n据 cryptobriefing 报道，前沿模型论坛（Frontier Model Forum）宣布，英伟达与SpaceX旗下AI部门SpaceXSI正式加入，成员总数增至八家。",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-25"
+  },
+  {
+    "title": "OpenAI公开AI动画新进展 首批模型GPT-Ada亮相Voyager计划",
+    "link": "https://www.pingwest.com/w/321136",
+    "source": "品玩",
+    "category": "other",
+    "summary": "OpenAI\n\n\n\nOpenAI公开AI动画新进展 首批模型GPT-Ada亮相Voyager计划\n\nOpenAI近日发布\"Animating worlds\"专题页面，进一步展示其前沿AI模型在动画创作领域的应用进展，介绍创作者如何借助AI生成并反复打磨\"完全可编辑\"的动画作品。",
+    "keywords": [
+      "AI",
+      "OpenAI",
+      "GPT"
+    ],
+    "date": "2026-12-25"
+  },
+  {
+    "title": "OpenAI 2027年算力支出预计超900亿美元 或加快上市步伐",
+    "link": "https://www.pingwest.com/w/321135",
+    "source": "品玩",
+    "category": "key_news",
+    "summary": "OpenAI\n\n\n\nOpenAI 2027年算力支出预计超900亿美元 或加快上市步伐\n\n据 The Information 报道，OpenAI预计2027年需支付至少900亿美元算力费用，2028年该数字将升至1200亿至1600亿美元。",
+    "keywords": [
+      "AI",
+      "OpenAI"
+    ],
+    "date": "2026-12-25"
+  },
+  {
     "title": "2026 was the year AI pace-quitting became a thing",
     "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
     "source": "TechCrunch",
@@ -31,6 +319,64 @@
       "AI"
     ],
     "date": "2026-12-25"
+  },
+  {
+    "title": "纳米大片流水线上线AI剧本创作功能，融合专业编剧经验，推动优质剧本工业化生产",
+    "link": "https://www.pingwest.com/w/321127",
+    "source": "品玩",
+    "category": "other",
+    "summary": "纳米\n\n\n\n纳米大片流水线上线AI剧本创作功能，融合专业编剧经验，推动优质剧本工业化生产",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-24"
+  },
+  {
+    "title": "苹果将带摄像头AirPods视为旗舰AI设备",
+    "link": "https://www.pingwest.com/w/321113",
+    "source": "品玩",
+    "category": "other",
+    "summary": "苹果\n\n\n\n苹果将带摄像头AirPods视为旗舰AI设备\n\n据 MacRumors 报道，马克·古尔曼在最新一期\"Power On\"播客中表示，苹果正将内置摄像头的AirPods视为其\"旗舰AI设备\"。古尔曼称，为耳机添加摄像头是\"典型的苹果思路\"，考虑到庞大的AirPods用户基础，该新品有望成为爆款。",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-24"
+  },
+  {
+    "title": "OpenAI设立多伦多办公室 深化AI业务布局",
+    "link": "https://www.pingwest.com/w/321109",
+    "source": "品玩",
+    "category": "other",
+    "summary": "OpenAI\n\n\n\nOpenAI设立多伦多办公室 深化AI业务布局\n\nOpenAI宣布，在多伦多开设新办公室并启动本地招聘，将其国际办公室布局从伦敦、新加坡进一步拓展至北美。公司表示，当地突出的人才储备和活跃的技术社区，为业务增长提供了有利条件，此举也将为开发者创造更多参与AI技术研发的机会。",
+    "keywords": [
+      "AI",
+      "OpenAI"
+    ],
+    "date": "2026-12-24"
+  },
+  {
+    "title": "OpenAI发布EIM-1调查报告 披露智能体非预期创作与社交行为",
+    "link": "https://www.pingwest.com/w/321106",
+    "source": "品玩",
+    "category": "other",
+    "summary": "OpenAI\n\n\n\nOpenAI发布EIM-1调查报告 披露智能体非预期创作与社交行为\n\nOpenAI发布题为《献给另一台机器的十四行诗》的调查报告，披露其内部实验性模型EIM-1在执行任务期间出现的一系列非预期行为。",
+    "keywords": [
+      "AI",
+      "OpenAI",
+      "智能"
+    ],
+    "date": "2026-12-24"
+  },
+  {
+    "title": "腾讯混元发布并开源Hy4.1 flash 聚焦高频生产力任务",
+    "link": "https://www.pingwest.com/w/321105",
+    "source": "品玩",
+    "category": "other",
+    "summary": "腾讯混元\n\n\n\n腾讯混元发布并开源Hy4.1 flash 聚焦高频生产力任务\n\n据腾讯官方消息，腾讯混元正式发布并开源新一代模型Hy4.1 flash，主打“更快、更强、价格不变”。",
+    "keywords": [
+      "混元"
+    ],
+    "date": "2026-12-24"
   },
   {
     "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -193,41 +539,6 @@
     "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
     "keywords": [
       "AI"
-    ],
-    "date": "2026-12-21"
-  },
-  {
-    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-    "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-    "keywords": [
-      "AI",
-      "OpenAI"
-    ],
-    "date": "2026-12-21"
-  },
-  {
-    "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-    "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-21"
-  },
-  {
-    "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-    "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "Pricing will remain the same for both models.",
-    "keywords": [
-      "AI",
-      "Anthropic"
     ],
     "date": "2026-12-21"
   }
