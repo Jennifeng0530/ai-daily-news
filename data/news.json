@@ -1,5 +1,106 @@
 [
   {
+    "title": "\"困惑度\"指标被提议用于衡量AI模型能力 实际效用仍存争议",
+    "link": "https://www.pingwest.com/w/321282",
+    "source": "品玩",
+    "category": "other",
+    "summary": "OpenAI\n\n\n\n\"困惑度\"指标被提议用于衡量AI模型能力 实际效用仍存争议\n\n据 TechCrunch 报道，OpenAI首席科学家雅库布·帕霍茨基近期提出以\"困惑度\"指标为AI发展设定共同上限，该指标用于衡量模型预测文本序列的准确程度。",
+    "keywords": [
+      "AI",
+      "OpenAI"
+    ],
+    "date": "2026-12-29"
+  },
+  {
+    "title": "腾讯混元发布Hypa物理智能体框架 探索通用智能向物理世界延伸",
+    "link": "https://www.pingwest.com/w/321281",
+    "source": "品玩",
+    "category": "other",
+    "summary": "腾讯\n\n\n\n腾讯混元发布Hypa物理智能体框架 探索通用智能向物理世界延伸\n\n腾讯混元团队近日发布Hypa（Hunyuan Physical Agent）物理智能体框架，提出物理世界智能是通用数字智能的自然外延，编程智能体已具备推理、规划、工具调用等机器人所需核心能力，可直接建立在数字智能底座之上。",
+    "keywords": [
+      "Agent",
+      "混元",
+      "机器人",
+      "智能"
+    ],
+    "date": "2026-12-29"
+  },
+  {
+    "title": "灵光事务托管量突破 1000 万，个人AI助理从对话走向持续服务",
+    "link": "https://www.pingwest.com/w/321275",
+    "source": "品玩",
+    "category": "other",
+    "summary": "灵光\n\n\n\n灵光事务托管量突破 1000 万，个人AI助理从对话走向持续服务",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-29"
+  },
+  {
+    "title": "OpenAI为Codex Cloud新增移动端实时预览 支持iPhone端直接开发应用",
+    "link": "https://www.pingwest.com/w/321273",
+    "source": "品玩",
+    "category": "other",
+    "summary": "codex\n\n\n\nOpenAI为Codex Cloud新增移动端实时预览 支持iPhone端直接开发应用\n\n据 Cnbeta 报道，OpenAI近日为其AI编程工具Codex Cloud新增iPhone和iPad应用的实时预览功能，用户可直接在移动端ChatGPT中通过自然语言描述需求，实时试用生成结果并提出修改要求，全程无需使用Mac设备或配置Xcode开发环境。",
+    "keywords": [
+      "AI",
+      "OpenAI",
+      "GPT",
+      "ChatGPT"
+    ],
+    "date": "2026-12-29"
+  },
+  {
+    "title": "英伟达重组系统级测试部门 应对AI芯片复杂度提升",
+    "link": "https://www.pingwest.com/w/321269",
+    "source": "品玩",
+    "category": "other",
+    "summary": "英伟达\n\n\n\n英伟达重组系统级测试部门 应对AI芯片复杂度提升\n\n据businessinsider报道，随着AI芯片设计日益复杂，英伟达已于本月早些时候在内部宣布重组其系统级测试部门（System Level Test，简称SLT），以优化部门管理。英伟达发言人对相关消息拒绝置评。",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-29"
+  },
+  {
+    "title": "Anthropic回应Claude桌面端设备检测模块争议 测试已关闭",
+    "link": "https://www.pingwest.com/w/321266",
+    "source": "品玩",
+    "category": "other",
+    "summary": "Anthropic\n\n\n\nAnthropic回应Claude桌面端设备检测模块争议 测试已关闭\n\n据 flipit.money 报道，Anthropic旗下Claude桌面应用被曝内置设备检测模块，引发开发者与用户对数据收集范围及透明度的关注。",
+    "keywords": [
+      "Anthropic",
+      "Claude"
+    ],
+    "date": "2026-12-29"
+  },
+  {
+    "title": "OpenAI2027年广告收入或将覆盖全球免费用户服务成本",
+    "link": "https://www.pingwest.com/w/321265",
+    "source": "品玩",
+    "category": "other",
+    "summary": "OpenAI\n\n\n\nOpenAI2027年广告收入或将覆盖全球免费用户服务成本\n\n据英国《金融时报》报道，OpenAI计划在2027年实现一项财务里程碑——通过广告收入覆盖全球所有免费用户的服务成本，这一目标距其在ChatGPT推出商业广告位尚不足两年。",
+    "keywords": [
+      "AI",
+      "OpenAI",
+      "GPT",
+      "ChatGPT"
+    ],
+    "date": "2026-12-29"
+  },
+  {
+    "title": "Sand.ai 正式开源 MAGI-2，助力前沿人工智能技术普及普惠",
+    "link": "https://www.pingwest.com/w/321263",
+    "source": "品玩",
+    "category": "other",
+    "summary": "sandAI\n\n\n\nSand.ai 正式开源 MAGI-2，助力前沿人工智能技术普及普惠",
+    "keywords": [
+      "AI",
+      "人工智能",
+      "智能"
+    ],
+    "date": "2026-12-29"
+  },
+  {
     "title": "腾讯云发布「AI免费安全体检」计划：先攻击者一步，给系统做一次全面“体检”",
     "link": "https://www.pingwest.com/w/321258",
     "source": "品玩",
@@ -122,6 +223,29 @@
     "summary": "SK海力士\n\n\n\nSK海力士完成下一代高性能DRAM HBM4E开发并启动量产\n\nSK海力士宣布已完成面向AI的下一代超高性能DRAM新品HBM4E的开发，并正式开启量产。",
     "keywords": [
       "AI"
+    ],
+    "date": "2026-12-28"
+  },
+  {
+    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+    "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-28"
+  },
+  {
+    "title": "Can a word-guessing game keep AI under control?",
+    "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+    "keywords": [
+      "AI",
+      "Perplexity"
     ],
     "date": "2026-12-28"
   },
@@ -262,112 +386,6 @@
     "date": "2026-12-25"
   },
   {
-    "title": "潞晨联合昇腾发布物理AI训练方案，自测算效1.48倍",
-    "link": "https://www.pingwest.com/w/321146",
-    "source": "品玩",
-    "category": "other",
-    "summary": "华为\n\n\n\n潞晨联合昇腾发布物理AI训练方案，自测算效1.48倍\n\n据华为计算官方消息，潞晨科技联合昇腾发布 Colossal-AI 物理AI训练方案，打通训练到评测全链路，支持 Cosmos3-Edge、CloudRobo-WM 1.2。",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-25"
-  },
-  {
-    "title": "360获评工信部CAPPVD“最高级”AI安全领域技术支撑单位",
-    "link": "https://www.pingwest.com/w/321145",
-    "source": "品玩",
-    "category": "other",
-    "summary": "360\n\n\n\n360获评工信部CAPPVD“最高级”AI安全领域技术支撑单位",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-25"
-  },
-  {
-    "title": "Maven Pet推出AI宠物健康监测方案 探索可穿戴设备新场景",
-    "link": "https://www.pingwest.com/w/321141",
-    "source": "品玩",
-    "category": "other",
-    "summary": "健康追踪\n\n\n\nMaven Pet推出AI宠物健康监测方案 探索可穿戴设备新场景\n\n据 TechCrunch 报道，Maven Pet近日推出面向猫犬的AI健康监测方案，由贴附于宠物项圈下方的矩形传感器与配套应用组成，可持续记录心率、呼吸、饮水、舔舐、抓挠及活动量等生理与行为数据。",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-25"
-  },
-  {
-    "title": "当 AI 争着当数学家，元宝做起了免费家教",
-    "link": "https://www.pingwest.com/a/321130",
-    "source": "品玩",
-    "category": "other",
-    "summary": "当 AI 争着当数学家，元宝做起了免费家教\n\n探索前沿和讲透基础，没有高下之分",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-25"
-  },
-  {
-    "title": "Figure AI发布The Loop 400台人形机器人开展集群强化学习",
-    "link": "https://www.pingwest.com/w/321139",
-    "source": "品玩",
-    "category": "other",
-    "summary": "Figure AI\n\n\n\nFigure AI发布The Loop 400台人形机器人开展集群强化学习\n\n据 Korben 报道，美国人形机器人企业Figure AI正式公布名为\"The Loop\"的真实世界强化学习研究设施，称其为同类研究设施中规模最大的一个。",
-    "keywords": [
-      "AI",
-      "机器人"
-    ],
-    "date": "2026-12-25"
-  },
-  {
-    "title": "OpenAI为ChatGPT与Codex上线声音生成功能",
-    "link": "https://www.pingwest.com/w/321138",
-    "source": "品玩",
-    "category": "other",
-    "summary": "ChatGPT\n\n\n\nOpenAI为ChatGPT与Codex上线声音生成功能\n\nOpenAI近日宣布升级ChatGPT与Codex的声音生成能力，用户可通过文字提示直接生成并分层组合音效、环境声、器乐音乐及语音，输出为高保真立体声，适用于视频、动画、游戏等创意项目。",
-    "keywords": [
-      "AI",
-      "OpenAI",
-      "GPT",
-      "ChatGPT"
-    ],
-    "date": "2026-12-25"
-  },
-  {
-    "title": "英伟达与SpaceXSI加入前沿模型论坛 成员增至八家",
-    "link": "https://www.pingwest.com/w/321137",
-    "source": "品玩",
-    "category": "other",
-    "summary": "Space X\n\n\n\n英伟达与SpaceXSI加入前沿模型论坛 成员增至八家\n\n据 cryptobriefing 报道，前沿模型论坛（Frontier Model Forum）宣布，英伟达与SpaceX旗下AI部门SpaceXSI正式加入，成员总数增至八家。",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-25"
-  },
-  {
-    "title": "OpenAI公开AI动画新进展 首批模型GPT-Ada亮相Voyager计划",
-    "link": "https://www.pingwest.com/w/321136",
-    "source": "品玩",
-    "category": "other",
-    "summary": "OpenAI\n\n\n\nOpenAI公开AI动画新进展 首批模型GPT-Ada亮相Voyager计划\n\nOpenAI近日发布\"Animating worlds\"专题页面，进一步展示其前沿AI模型在动画创作领域的应用进展，介绍创作者如何借助AI生成并反复打磨\"完全可编辑\"的动画作品。",
-    "keywords": [
-      "AI",
-      "OpenAI",
-      "GPT"
-    ],
-    "date": "2026-12-25"
-  },
-  {
-    "title": "OpenAI 2027年算力支出预计超900亿美元 或加快上市步伐",
-    "link": "https://www.pingwest.com/w/321135",
-    "source": "品玩",
-    "category": "key_news",
-    "summary": "OpenAI\n\n\n\nOpenAI 2027年算力支出预计超900亿美元 或加快上市步伐\n\n据 The Information 报道，OpenAI预计2027年需支付至少900亿美元算力费用，2028年该数字将升至1200亿至1600亿美元。",
-    "keywords": [
-      "AI",
-      "OpenAI"
-    ],
-    "date": "2026-12-25"
-  },
-  {
     "title": "2026 was the year AI pace-quitting became a thing",
     "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
     "source": "TechCrunch",
@@ -377,17 +395,6 @@
       "AI"
     ],
     "date": "2026-12-25"
-  },
-  {
-    "title": "纳米大片流水线上线AI剧本创作功能，融合专业编剧经验，推动优质剧本工业化生产",
-    "link": "https://www.pingwest.com/w/321127",
-    "source": "品玩",
-    "category": "other",
-    "summary": "纳米\n\n\n\n纳米大片流水线上线AI剧本创作功能，融合专业编剧经验，推动优质剧本工业化生产",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-24"
   },
   {
     "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -517,28 +524,6 @@
     "keywords": [
       "AI",
       "Agent"
-    ],
-    "date": "2026-12-22"
-  },
-  {
-    "title": "Are we in the middle of the next crypto war?",
-    "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryp",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-22"
-  },
-  {
-    "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-    "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-    "keywords": [
-      "AI"
     ],
     "date": "2026-12-22"
   }
