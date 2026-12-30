@@ -1,5 +1,62 @@
 [
   {
+    "title": "下一代 AI 3D 什么样？Hyper3D 的这场比赛给出了一个答案",
+    "link": "https://www.pingwest.com/a/321371",
+    "source": "品玩",
+    "category": "other",
+    "summary": "下一代 AI 3D 可以创作什么？",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-30"
+  },
+  {
+    "title": "大模型从未如此危险",
+    "link": "https://www.pingwest.com/a/321347",
+    "source": "品玩",
+    "category": "other",
+    "summary": "准备好迎接一个“大危险”时期",
+    "keywords": [
+      "大模型"
+    ],
+    "date": "2026-12-30"
+  },
+  {
+    "title": "甲骨文拟向博通借款157亿美元采购OpenAI定制AI芯片",
+    "link": "https://www.pingwest.com/w/321357",
+    "source": "品玩",
+    "category": "other",
+    "summary": "据The Information报道，甲骨文已达成一项最高157亿美元的融资安排，资金提供方为博通，专项用于采购OpenAI自主设计的定制AI推理芯片Jalapeño。根据交易结构，甲骨文将全资持有该批芯片并出租给OpenAI使用，这也是OpenAI自研芯片项目的首笔此类融资安排。",
+    "keywords": [
+      "AI",
+      "OpenAI"
+    ],
+    "date": "2026-12-30"
+  },
+  {
+    "title": "360研究成果再获国际顶会认可，为企业AI深入业务场景带来新突破",
+    "link": "https://www.pingwest.com/w/321356",
+    "source": "品玩",
+    "category": "other",
+    "summary": "",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-30"
+  },
+  {
+    "title": "谷歌披露Gemini测试环境遭入侵 代码被复制",
+    "link": "https://www.pingwest.com/w/321354",
+    "source": "品玩",
+    "category": "other",
+    "summary": "据theoptimist 报道，谷歌近日披露一起网络安全事件：12月24日至25日，一名外部攻击者利用涉及员工凭证的漏洞，入侵一个独立的谷歌云测试环境，复制了与Gemini 4 Hydrogen和Gemini 4 Carbon两款已公开发布的AI模型相关的代码。谷歌已通过母公司Alphabet向监管机构提交披露文件，并称正配合有关部门调查。",
+    "keywords": [
+      "AI",
+      "Gemini"
+    ],
+    "date": "2026-12-30"
+  },
+  {
     "title": "AI产业2027年面临经济性拷问：用量激增但支出趋平 开源模型重塑格局",
     "link": "https://www.pingwest.com/w/321334",
     "source": "品玩",
@@ -42,6 +99,18 @@
     "summary": "摩尔线程在2026年度MUSA开发者大会上推出全国产化“庐山”工程，并围绕AI训练、推理、图形计算及物理AI等方向发布超十款新品与解决方案。",
     "keywords": [
       "AI"
+    ],
+    "date": "2026-12-30"
+  },
+  {
+    "title": "How to get the AI pop-ups in your Google Docs to go away",
+    "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+    "keywords": [
+      "AI",
+      "Gemini"
     ],
     "date": "2026-12-30"
   },
@@ -236,63 +305,6 @@
     "date": "2026-12-28"
   },
   {
-    "title": "押注Coding重构物理AI，MirroS获超亿美元投资",
-    "link": "https://www.pingwest.com/w/321234",
-    "source": "品玩",
-    "category": "other",
-    "summary": "",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-28"
-  },
-  {
-    "title": "聚势向新！2026中关村人工智能OPC创业者大会在京成功举办",
-    "link": "https://www.pingwest.com/w/321229",
-    "source": "品玩",
-    "category": "other",
-    "summary": "",
-    "keywords": [
-      "人工智能",
-      "智能"
-    ],
-    "date": "2026-12-28"
-  },
-  {
-    "title": "蚂蚁灵光、阿福已规模化应用真武AI芯片算力",
-    "link": "https://www.pingwest.com/w/321225",
-    "source": "品玩",
-    "category": "other",
-    "summary": "",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-28"
-  },
-  {
-    "title": "Mistral AI通报Vibe沙箱未授权访问事件 提醒用户更换凭证",
-    "link": "https://www.pingwest.com/w/321224",
-    "source": "品玩",
-    "category": "other",
-    "summary": "据actuia报道，AI企业Mistral AI通过邮件向用户通报，其AI助手Vibe（5月前名为Le Chat）的临时云沙箱环境遭未授权第三方访问，受影响沙箱创建于11月3日至4日，距通报时间间隔约50天。",
-    "keywords": [
-      "AI",
-      "Mistral"
-    ],
-    "date": "2026-12-28"
-  },
-  {
-    "title": "Ling-3.3-flash发布并开源 智能体任务智效比显著提升",
-    "link": "https://www.pingwest.com/w/321217",
-    "source": "品玩",
-    "category": "other",
-    "summary": "Ling团队正式发布并开源多模态语言模型Ling-3.3-flash。该模型支持原生1M Token上下文，总参数约560B、激活参数约25B，在参数规模不变的前提下实现智效比的进一步提升。",
-    "keywords": [
-      "智能"
-    ],
-    "date": "2026-12-28"
-  },
-  {
     "title": "AI’s gift to workers in 2027 could be more security holes to patch",
     "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
     "source": "TechCrunch",
@@ -454,17 +466,6 @@
       "AI",
       "Agent",
       "Anthropic"
-    ],
-    "date": "2026-12-23"
-  },
-  {
-    "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-    "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-    "keywords": [
-      "AI"
     ],
     "date": "2026-12-23"
   }
