@@ -1,5 +1,62 @@
 [
   {
+    "title": "AI产业2027年面临经济性拷问：用量激增但支出趋平 开源模型重塑格局",
+    "link": "https://www.pingwest.com/w/321334",
+    "source": "品玩",
+    "category": "other",
+    "summary": "据 TechCrunch 报道，尽管前沿实验室与基础设施供应商押注巨额资本，但行业正出现新信号：自入夏以来，token消耗量激增89%，而整体token支出基本持平，支撑本轮AI热潮的\"杰文斯悖论\"——效率提升必然带动消费放量——正显露疲态。",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-30"
+  },
+  {
+    "title": "谷歌Gemini测试端侧离线对话功能 支持下载Gemma 4模型",
+    "link": "https://www.pingwest.com/w/321329",
+    "source": "品玩",
+    "category": "other",
+    "summary": "据Android Authority报道，通过对Android版Google应用最新APK的拆解发现，谷歌正在为Gemini筹备端侧离线对话功能。用户可通过下载本地AI模型，在手机无网络时直接于设备端生成回复。",
+    "keywords": [
+      "AI",
+      "Gemini"
+    ],
+    "date": "2026-12-30"
+  },
+  {
+    "title": "智元发布超拟人高阶智能机器人NORA 全身集成103个自由度",
+    "link": "https://www.pingwest.com/w/321328",
+    "source": "品玩",
+    "category": "other",
+    "summary": "智元（AGIBOT）正式发布超拟人高阶智能机器人NORA（中文名：诺拉），并将其定位为“全球首个具身偶像”。",
+    "keywords": [
+      "机器人",
+      "智能"
+    ],
+    "date": "2026-12-30"
+  },
+  {
+    "title": "摩尔线程MDC 2026发布十余款AI新品 开发者规模突破百万",
+    "link": "https://www.pingwest.com/w/321319",
+    "source": "品玩",
+    "category": "other",
+    "summary": "摩尔线程在2026年度MUSA开发者大会上推出全国产化“庐山”工程，并围绕AI训练、推理、图形计算及物理AI等方向发布超十款新品与解决方案。",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-30"
+  },
+  {
+    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+    "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+    "keywords": [
+      "AI"
+    ],
+    "date": "2026-12-30"
+  },
+  {
     "title": "约会应用集体遇冷 Hinge逆势增长将AI定位为辅助角色",
     "link": "https://www.pingwest.com/w/321284",
     "source": "品玩",
@@ -108,6 +165,17 @@
       "AI",
       "人工智能",
       "智能"
+    ],
+    "date": "2026-12-29"
+  },
+  {
+    "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+    "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+    "source": "TechCrunch",
+    "category": "other",
+    "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+    "keywords": [
+      "AI"
     ],
     "date": "2026-12-29"
   },
@@ -225,41 +293,6 @@
     "date": "2026-12-28"
   },
   {
-    "title": "谷歌为Gemini模型新增密码分析防护机制",
-    "link": "https://www.pingwest.com/w/321214",
-    "source": "品玩",
-    "category": "other",
-    "summary": "据 Deepmind 官方消息，谷歌DeepMind宣布已开始为最新Gemini模型（含Carbon和Neon版本）部署专门的密码分析防护措施，旨在防止用户利用AI破解广泛使用的加密方案、削弱密码学底层困难性假设，或以影响密码学安全的方式缩小计算复杂度类之间的差距。",
-    "keywords": [
-      "AI",
-      "DeepMind",
-      "Gemini"
-    ],
-    "date": "2026-12-28"
-  },
-  {
-    "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
-    "link": "https://www.pingwest.com/w/321213",
-    "source": "品玩",
-    "category": "other",
-    "summary": "",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-28"
-  },
-  {
-    "title": "SK海力士完成下一代高性能DRAM HBM4E开发并启动量产",
-    "link": "https://www.pingwest.com/w/321211",
-    "source": "品玩",
-    "category": "other",
-    "summary": "SK海力士宣布已完成面向AI的下一代超高性能DRAM新品HBM4E的开发，并正式开启量产。",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-28"
-  },
-  {
     "title": "AI’s gift to workers in 2027 could be more security holes to patch",
     "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
     "source": "TechCrunch",
@@ -352,39 +385,6 @@
     "date": "2026-12-26"
   },
   {
-    "title": "这位培训师用WPS灵犀组了51人的AI团队",
-    "link": "https://www.pingwest.com/w/321182",
-    "source": "品玩",
-    "category": "other",
-    "summary": "",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-25"
-  },
-  {
-    "title": "HarmonyOS 7开放能力持续升级，HDD重庆站解锁AI时代应用创新新空间",
-    "link": "https://www.pingwest.com/w/321181",
-    "source": "品玩",
-    "category": "other",
-    "summary": "",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-25"
-  },
-  {
-    "title": "小马智行与Uber、Verne在柏林部署Robotaxi，获批德国全境L4级自动驾驶测试许可",
-    "link": "https://www.pingwest.com/w/321177",
-    "source": "品玩",
-    "category": "key_news",
-    "summary": "12月23日，小马智行与全球出行平台Uber、欧洲出行公司Verne共同宣布，将在德国柏林部署Robotaxi。小马智行第七代Robotaxi已获得德国联邦机动车运输管理局（Kraftfahrt-Bundesamt，KBA）颁发的德国全境L4级自动驾驶测试许可，计划于2027年初启动道路测试。",
-    "keywords": [
-      "自动驾驶"
-    ],
-    "date": "2026-12-25"
-  },
-  {
     "title": "2026 was the year AI pace-quitting became a thing",
     "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
     "source": "TechCrunch",
@@ -467,39 +467,5 @@
       "AI"
     ],
     "date": "2026-12-23"
-  },
-  {
-    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-    "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-23"
-  },
-  {
-    "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-    "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-22"
-  },
-  {
-    "title": "AI agents are asking questions about their consciousness",
-    "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-    "keywords": [
-      "AI",
-      "Agent"
-    ],
-    "date": "2026-12-22"
   }
 ]
