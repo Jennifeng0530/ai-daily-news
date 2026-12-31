@@ -1,5 +1,52 @@
 [
   {
+    "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+    "link": "https://www.pingwest.com/w/321442",
+    "source": "品玩",
+    "category": "other",
+    "summary": "",
+    "keywords": [
+      "机器人"
+    ],
+    "date": "2026-12-31"
+  },
+  {
+    "title": "年末送礼不知道买什么？这份华为智能手表健康选购指南请收好",
+    "link": "https://www.pingwest.com/w/321435",
+    "source": "品玩",
+    "category": "other",
+    "summary": "",
+    "keywords": [
+      "智能"
+    ],
+    "date": "2026-12-31"
+  },
+  {
+    "title": "Meta首席AI官闭门言论曝光 公开致歉引发行业讨论",
+    "link": "https://www.pingwest.com/w/321430",
+    "source": "品玩",
+    "category": "other",
+    "summary": "近日，Meta首席人工智能官亚历山大·王（Alexandr Wang）在今年夏天一场私人闭门活动上的言论引发关注。",
+    "keywords": [
+      "AI",
+      "人工智能",
+      "智能"
+    ],
+    "date": "2026-12-31"
+  },
+  {
+    "title": "实测 MAGI-2.5，我们让 Codex 给 AI 演员讲戏",
+    "link": "https://www.pingwest.com/a/321411",
+    "source": "品玩",
+    "category": "other",
+    "summary": "大模型学会了用代码拍片，也开始指挥视频模型了。",
+    "keywords": [
+      "AI",
+      "大模型"
+    ],
+    "date": "2026-12-31"
+  },
+  {
     "title": "企业智能体迈向持续进化，360AI研究入选顶会EMNLP 2026",
     "link": "https://www.pingwest.com/w/321410",
     "source": "品玩",
@@ -207,79 +254,6 @@
       "AI"
     ],
     "date": "2026-12-30"
-  },
-  {
-    "title": "约会应用集体遇冷 Hinge逆势增长将AI定位为辅助角色",
-    "link": "https://www.pingwest.com/w/321284",
-    "source": "品玩",
-    "category": "other",
-    "summary": "据 TechCrunch 报道，在用户普遍出现\"浏览疲劳\"、约会应用整体营收2025年下滑的背景下，Match Group旗下Hinge逆势增长。据其第三季度财报，Hinge月活跃用户同比增长12%，同期Tinder、Bumble等应用用户数均有所回落。",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-29"
-  },
-  {
-    "title": "\"困惑度\"指标被提议用于衡量AI模型能力 实际效用仍存争议",
-    "link": "https://www.pingwest.com/w/321282",
-    "source": "品玩",
-    "category": "other",
-    "summary": "据 TechCrunch 报道，OpenAI首席科学家雅库布·帕霍茨基近期提出以\"困惑度\"指标为AI发展设定共同上限，该指标用于衡量模型预测文本序列的准确程度。",
-    "keywords": [
-      "AI",
-      "OpenAI"
-    ],
-    "date": "2026-12-29"
-  },
-  {
-    "title": "腾讯混元发布Hypa物理智能体框架 探索通用智能向物理世界延伸",
-    "link": "https://www.pingwest.com/w/321281",
-    "source": "品玩",
-    "category": "other",
-    "summary": "腾讯混元团队近日发布Hypa（Hunyuan Physical Agent）物理智能体框架，提出物理世界智能是通用数字智能的自然外延，编程智能体已具备推理、规划、工具调用等机器人所需核心能力，可直接建立在数字智能底座之上。",
-    "keywords": [
-      "Agent",
-      "混元",
-      "机器人",
-      "智能"
-    ],
-    "date": "2026-12-29"
-  },
-  {
-    "title": "灵光事务托管量突破 1000 万，个人AI助理从对话走向持续服务",
-    "link": "https://www.pingwest.com/w/321275",
-    "source": "品玩",
-    "category": "other",
-    "summary": "",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-29"
-  },
-  {
-    "title": "OpenAI为Codex Cloud新增移动端实时预览 支持iPhone端直接开发应用",
-    "link": "https://www.pingwest.com/w/321273",
-    "source": "品玩",
-    "category": "other",
-    "summary": "据 Cnbeta 报道，OpenAI近日为其AI编程工具Codex Cloud新增iPhone和iPad应用的实时预览功能，用户可直接在移动端ChatGPT中通过自然语言描述需求，实时试用生成结果并提出修改要求，全程无需使用Mac设备或配置Xcode开发环境。",
-    "keywords": [
-      "AI",
-      "OpenAI",
-      "GPT",
-      "ChatGPT"
-    ],
-    "date": "2026-12-29"
-  },
-  {
-    "title": "英伟达重组系统级测试部门 应对AI芯片复杂度提升",
-    "link": "https://www.pingwest.com/w/321269",
-    "source": "品玩",
-    "category": "other",
-    "summary": "据businessinsider报道，随着AI芯片设计日益复杂，英伟达已于本月早些时候在内部宣布重组其系统级测试部门（System Level Test，简称SLT），以优化部门管理。英伟达发言人对相关消息拒绝置评。",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-29"
   },
   {
     "title": "We dug, we pestered, we published: our favorite scoops of 2026",
