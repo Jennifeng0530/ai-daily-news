@@ -1,5 +1,88 @@
 [
   {
+    "title": "企业智能体迈向持续进化，360AI研究入选顶会EMNLP 2026",
+    "link": "https://www.pingwest.com/w/321410",
+    "source": "品玩",
+    "category": "other",
+    "summary": "",
+    "keywords": [
+      "AI",
+      "智能"
+    ],
+    "date": "2026-12-31"
+  },
+  {
+    "title": "模思智能发布可实时操控电脑的AI助手Mossdive",
+    "link": "https://www.pingwest.com/w/321409",
+    "source": "品玩",
+    "category": "other",
+    "summary": "模思智能发布AI助手Mossdive（中文名\"纸飞机\"），该助手基于MOSS-Live全双工实时交互能力打造，能够直接操控电脑完成任务，现已上线MosMos macOS桌面端。",
+    "keywords": [
+      "AI",
+      "智能"
+    ],
+    "date": "2026-12-31"
+  },
+  {
+    "title": "阿里发布新一代图像模型Qwen-Image-3.5 斩获Arena三大图像榜单国内模型最高分",
+    "link": "https://www.pingwest.com/w/321408",
+    "source": "品玩",
+    "category": "other",
+    "summary": "据阿里云官方消息，阿里发布新一代图像模型Qwen-Image-3.5，在全球大模型盲测平台Arena最新榜单中，该模型以1481分位列单图编辑榜单国内模型第一、全球第二，并在多图编辑、文生图两大榜单同步取得国内模型最高分。",
+    "keywords": [
+      "大模型"
+    ],
+    "date": "2026-12-31"
+  },
+  {
+    "title": "全球开源社区发起“MITNC”授权行动 限制特定AI企业代码使用权",
+    "link": "https://www.pingwest.com/w/321407",
+    "source": "品玩",
+    "category": "other",
+    "summary": "据 techbang 报道，全球开源软件社区正掀起一场针对特定AI企业的授权抵制行动。根据追踪网站MITNC.fyi最新数据，截至12月29日，GitHub平台已有17,908个公开代码仓库正式切换采用“MITNC”授权协议，对AI公司Anthropic祭出使用禁令。",
+    "keywords": [
+      "AI",
+      "Anthropic"
+    ],
+    "date": "2026-12-31"
+  },
+  {
+    "title": "小米发布新一代通用机器人基座模型Xiaomi-Robotics-2",
+    "link": "https://www.pingwest.com/w/321403",
+    "source": "品玩",
+    "category": "other",
+    "summary": "据小米技术官方消息，小米正式发布新一代通用机器人基座模型Xiaomi-Robotics-2，在开放场景开箱即用、复杂任务低成本适配及真实场景长时间自主作业三方面实现突破。",
+    "keywords": [
+      "机器人"
+    ],
+    "date": "2026-12-31"
+  },
+  {
+    "title": "英伟达正研发2万亿参数旗舰大模型 预计2027年推出",
+    "link": "https://www.pingwest.com/w/321397",
+    "source": "品玩",
+    "category": "other",
+    "summary": "据 Cnbeta 报道，英伟达预训练研究员George Grigorev透露，公司正在研发一款旗舰级大语言模型Nemotron，总参数量约2万亿，激活参数量约1000亿，计划于2027年晚些时候推出。该规格与英伟达12月1日公布的Nemotron 4 Ultra一致。",
+    "keywords": [
+      "大模型"
+    ],
+    "date": "2026-12-31"
+  },
+  {
+    "title": "SpaceX被曝秘密调用Claude训练Grok 特斯拉工程师访问权限一度中断",
+    "link": "https://www.pingwest.com/w/321395",
+    "source": "品玩",
+    "category": "other",
+    "summary": "据 electrek 报道，SpaceX工程师曾秘密利用Anthropic旗下Claude模型训练自有聊天机器人Grok，涉及数百名参与数据标注和模型训练的员工。这种利用一个模型输出训练另一个模型的做法被称为“蒸馏”，Anthropic服务条款明令禁止。",
+    "keywords": [
+      "Anthropic",
+      "Claude",
+      "Grok",
+      "机器人"
+    ],
+    "date": "2026-12-31"
+  },
+  {
     "title": "下一代 AI 3D 什么样？Hyper3D 的这场比赛给出了一个答案",
     "link": "https://www.pingwest.com/a/321371",
     "source": "品玩",
@@ -199,45 +282,6 @@
     "date": "2026-12-29"
   },
   {
-    "title": "Anthropic回应Claude桌面端设备检测模块争议 测试已关闭",
-    "link": "https://www.pingwest.com/w/321266",
-    "source": "品玩",
-    "category": "other",
-    "summary": "据 flipit.money 报道，Anthropic旗下Claude桌面应用被曝内置设备检测模块，引发开发者与用户对数据收集范围及透明度的关注。",
-    "keywords": [
-      "Anthropic",
-      "Claude"
-    ],
-    "date": "2026-12-29"
-  },
-  {
-    "title": "OpenAI2027年广告收入或将覆盖全球免费用户服务成本",
-    "link": "https://www.pingwest.com/w/321265",
-    "source": "品玩",
-    "category": "other",
-    "summary": "据英国《金融时报》报道，OpenAI计划在2027年实现一项财务里程碑——通过广告收入覆盖全球所有免费用户的服务成本，这一目标距其在ChatGPT推出商业广告位尚不足两年。",
-    "keywords": [
-      "AI",
-      "OpenAI",
-      "GPT",
-      "ChatGPT"
-    ],
-    "date": "2026-12-29"
-  },
-  {
-    "title": "Sand.ai 正式开源 MAGI-2，助力前沿人工智能技术普及普惠",
-    "link": "https://www.pingwest.com/w/321263",
-    "source": "品玩",
-    "category": "other",
-    "summary": "",
-    "keywords": [
-      "AI",
-      "人工智能",
-      "智能"
-    ],
-    "date": "2026-12-29"
-  },
-  {
     "title": "We dug, we pestered, we published: our favorite scoops of 2026",
     "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
     "source": "TechCrunch",
@@ -269,40 +313,6 @@
       "AI"
     ],
     "date": "2026-12-29"
-  },
-  {
-    "title": "腾讯云发布「AI免费安全体检」计划：先攻击者一步，给系统做一次全面“体检”",
-    "link": "https://www.pingwest.com/w/321258",
-    "source": "品玩",
-    "category": "other",
-    "summary": "",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-28"
-  },
-  {
-    "title": "周鸿祎预判2027年将成“主权AI之年”：AI能力十倍速升级，人类控制权不能降级",
-    "link": "https://www.pingwest.com/w/321244",
-    "source": "品玩",
-    "category": "other",
-    "summary": "",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-28"
-  },
-  {
-    "title": "多轮对话测试显示AI医疗建议易受用户反驳影响",
-    "link": "https://www.pingwest.com/w/321238",
-    "source": "品玩",
-    "category": "other",
-    "summary": "一项发表于《科学》期刊的研究显示，AI聊天机器人在模拟医疗咨询中，虽初始能给出符合安全标准的建议，但在用户反复反驳后，往往会放弃原有安全建议。",
-    "keywords": [
-      "AI",
-      "机器人"
-    ],
-    "date": "2026-12-28"
   },
   {
     "title": "AI’s gift to workers in 2027 could be more security holes to patch",
