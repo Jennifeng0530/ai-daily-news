@@ -1,236 +1,26 @@
 [
   {
-    "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
-    "link": "https://www.pingwest.com/w/321442",
-    "source": "品玩",
+    "title": "AI is coming up with math that even experts find strange",
+    "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+    "source": "TechCrunch",
     "category": "other",
-    "summary": "",
-    "keywords": [
-      "机器人"
-    ],
-    "date": "2026-12-31"
-  },
-  {
-    "title": "年末送礼不知道买什么？这份华为智能手表健康选购指南请收好",
-    "link": "https://www.pingwest.com/w/321435",
-    "source": "品玩",
-    "category": "other",
-    "summary": "",
-    "keywords": [
-      "智能"
-    ],
-    "date": "2026-12-31"
-  },
-  {
-    "title": "Meta首席AI官闭门言论曝光 公开致歉引发行业讨论",
-    "link": "https://www.pingwest.com/w/321430",
-    "source": "品玩",
-    "category": "other",
-    "summary": "近日，Meta首席人工智能官亚历山大·王（Alexandr Wang）在今年夏天一场私人闭门活动上的言论引发关注。",
-    "keywords": [
-      "AI",
-      "人工智能",
-      "智能"
-    ],
-    "date": "2026-12-31"
-  },
-  {
-    "title": "实测 MAGI-2.5，我们让 Codex 给 AI 演员讲戏",
-    "link": "https://www.pingwest.com/a/321411",
-    "source": "品玩",
-    "category": "other",
-    "summary": "大模型学会了用代码拍片，也开始指挥视频模型了。",
-    "keywords": [
-      "AI",
-      "大模型"
-    ],
-    "date": "2026-12-31"
-  },
-  {
-    "title": "企业智能体迈向持续进化，360AI研究入选顶会EMNLP 2026",
-    "link": "https://www.pingwest.com/w/321410",
-    "source": "品玩",
-    "category": "other",
-    "summary": "",
-    "keywords": [
-      "AI",
-      "智能"
-    ],
-    "date": "2026-12-31"
-  },
-  {
-    "title": "模思智能发布可实时操控电脑的AI助手Mossdive",
-    "link": "https://www.pingwest.com/w/321409",
-    "source": "品玩",
-    "category": "other",
-    "summary": "模思智能发布AI助手Mossdive（中文名\"纸飞机\"），该助手基于MOSS-Live全双工实时交互能力打造，能够直接操控电脑完成任务，现已上线MosMos macOS桌面端。",
-    "keywords": [
-      "AI",
-      "智能"
-    ],
-    "date": "2026-12-31"
-  },
-  {
-    "title": "阿里发布新一代图像模型Qwen-Image-3.5 斩获Arena三大图像榜单国内模型最高分",
-    "link": "https://www.pingwest.com/w/321408",
-    "source": "品玩",
-    "category": "other",
-    "summary": "据阿里云官方消息，阿里发布新一代图像模型Qwen-Image-3.5，在全球大模型盲测平台Arena最新榜单中，该模型以1481分位列单图编辑榜单国内模型第一、全球第二，并在多图编辑、文生图两大榜单同步取得国内模型最高分。",
-    "keywords": [
-      "大模型"
-    ],
-    "date": "2026-12-31"
-  },
-  {
-    "title": "全球开源社区发起“MITNC”授权行动 限制特定AI企业代码使用权",
-    "link": "https://www.pingwest.com/w/321407",
-    "source": "品玩",
-    "category": "other",
-    "summary": "据 techbang 报道，全球开源软件社区正掀起一场针对特定AI企业的授权抵制行动。根据追踪网站MITNC.fyi最新数据，截至12月29日，GitHub平台已有17,908个公开代码仓库正式切换采用“MITNC”授权协议，对AI公司Anthropic祭出使用禁令。",
-    "keywords": [
-      "AI",
-      "Anthropic"
-    ],
-    "date": "2026-12-31"
-  },
-  {
-    "title": "小米发布新一代通用机器人基座模型Xiaomi-Robotics-2",
-    "link": "https://www.pingwest.com/w/321403",
-    "source": "品玩",
-    "category": "other",
-    "summary": "据小米技术官方消息，小米正式发布新一代通用机器人基座模型Xiaomi-Robotics-2，在开放场景开箱即用、复杂任务低成本适配及真实场景长时间自主作业三方面实现突破。",
-    "keywords": [
-      "机器人"
-    ],
-    "date": "2026-12-31"
-  },
-  {
-    "title": "英伟达正研发2万亿参数旗舰大模型 预计2027年推出",
-    "link": "https://www.pingwest.com/w/321397",
-    "source": "品玩",
-    "category": "other",
-    "summary": "据 Cnbeta 报道，英伟达预训练研究员George Grigorev透露，公司正在研发一款旗舰级大语言模型Nemotron，总参数量约2万亿，激活参数量约1000亿，计划于2027年晚些时候推出。该规格与英伟达12月1日公布的Nemotron 4 Ultra一致。",
-    "keywords": [
-      "大模型"
-    ],
-    "date": "2026-12-31"
-  },
-  {
-    "title": "SpaceX被曝秘密调用Claude训练Grok 特斯拉工程师访问权限一度中断",
-    "link": "https://www.pingwest.com/w/321395",
-    "source": "品玩",
-    "category": "other",
-    "summary": "据 electrek 报道，SpaceX工程师曾秘密利用Anthropic旗下Claude模型训练自有聊天机器人Grok，涉及数百名参与数据标注和模型训练的员工。这种利用一个模型输出训练另一个模型的做法被称为“蒸馏”，Anthropic服务条款明令禁止。",
-    "keywords": [
-      "Anthropic",
-      "Claude",
-      "Grok",
-      "机器人"
-    ],
-    "date": "2026-12-31"
-  },
-  {
-    "title": "下一代 AI 3D 什么样？Hyper3D 的这场比赛给出了一个答案",
-    "link": "https://www.pingwest.com/a/321371",
-    "source": "品玩",
-    "category": "other",
-    "summary": "下一代 AI 3D 可以创作什么？",
+    "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
     "keywords": [
       "AI"
     ],
-    "date": "2026-12-30"
+    "date": "2026-12-31"
   },
   {
-    "title": "大模型从未如此危险",
-    "link": "https://www.pingwest.com/a/321347",
-    "source": "品玩",
+    "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+    "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+    "source": "TechCrunch",
     "category": "other",
-    "summary": "准备好迎接一个“大危险”时期",
-    "keywords": [
-      "大模型"
-    ],
-    "date": "2026-12-30"
-  },
-  {
-    "title": "甲骨文拟向博通借款157亿美元采购OpenAI定制AI芯片",
-    "link": "https://www.pingwest.com/w/321357",
-    "source": "品玩",
-    "category": "other",
-    "summary": "据The Information报道，甲骨文已达成一项最高157亿美元的融资安排，资金提供方为博通，专项用于采购OpenAI自主设计的定制AI推理芯片Jalapeño。根据交易结构，甲骨文将全资持有该批芯片并出租给OpenAI使用，这也是OpenAI自研芯片项目的首笔此类融资安排。",
+    "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
     "keywords": [
       "AI",
       "OpenAI"
     ],
-    "date": "2026-12-30"
-  },
-  {
-    "title": "360研究成果再获国际顶会认可，为企业AI深入业务场景带来新突破",
-    "link": "https://www.pingwest.com/w/321356",
-    "source": "品玩",
-    "category": "other",
-    "summary": "",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-30"
-  },
-  {
-    "title": "谷歌披露Gemini测试环境遭入侵 代码被复制",
-    "link": "https://www.pingwest.com/w/321354",
-    "source": "品玩",
-    "category": "other",
-    "summary": "据theoptimist 报道，谷歌近日披露一起网络安全事件：12月24日至25日，一名外部攻击者利用涉及员工凭证的漏洞，入侵一个独立的谷歌云测试环境，复制了与Gemini 4 Hydrogen和Gemini 4 Carbon两款已公开发布的AI模型相关的代码。谷歌已通过母公司Alphabet向监管机构提交披露文件，并称正配合有关部门调查。",
-    "keywords": [
-      "AI",
-      "Gemini"
-    ],
-    "date": "2026-12-30"
-  },
-  {
-    "title": "AI产业2027年面临经济性拷问：用量激增但支出趋平 开源模型重塑格局",
-    "link": "https://www.pingwest.com/w/321334",
-    "source": "品玩",
-    "category": "other",
-    "summary": "据 TechCrunch 报道，尽管前沿实验室与基础设施供应商押注巨额资本，但行业正出现新信号：自入夏以来，token消耗量激增89%，而整体token支出基本持平，支撑本轮AI热潮的\"杰文斯悖论\"——效率提升必然带动消费放量——正显露疲态。",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-30"
-  },
-  {
-    "title": "谷歌Gemini测试端侧离线对话功能 支持下载Gemma 4模型",
-    "link": "https://www.pingwest.com/w/321329",
-    "source": "品玩",
-    "category": "other",
-    "summary": "据Android Authority报道，通过对Android版Google应用最新APK的拆解发现，谷歌正在为Gemini筹备端侧离线对话功能。用户可通过下载本地AI模型，在手机无网络时直接于设备端生成回复。",
-    "keywords": [
-      "AI",
-      "Gemini"
-    ],
-    "date": "2026-12-30"
-  },
-  {
-    "title": "智元发布超拟人高阶智能机器人NORA 全身集成103个自由度",
-    "link": "https://www.pingwest.com/w/321328",
-    "source": "品玩",
-    "category": "other",
-    "summary": "智元（AGIBOT）正式发布超拟人高阶智能机器人NORA（中文名：诺拉），并将其定位为“全球首个具身偶像”。",
-    "keywords": [
-      "机器人",
-      "智能"
-    ],
-    "date": "2026-12-30"
-  },
-  {
-    "title": "摩尔线程MDC 2026发布十余款AI新品 开发者规模突破百万",
-    "link": "https://www.pingwest.com/w/321319",
-    "source": "品玩",
-    "category": "other",
-    "summary": "摩尔线程在2026年度MUSA开发者大会上推出全国产化“庐山”工程，并围绕AI训练、推理、图形计算及物理AI等方向发布超十款新品与解决方案。",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-30"
+    "date": "2026-12-31"
   },
   {
     "title": "How to get the AI pop-ups in your Google Docs to go away",
@@ -428,29 +218,5 @@
       "ChatGPT"
     ],
     "date": "2026-12-24"
-  },
-  {
-    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-    "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-    "keywords": [
-      "AI"
-    ],
-    "date": "2026-12-23"
-  },
-  {
-    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-    "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-    "source": "TechCrunch",
-    "category": "other",
-    "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers e",
-    "keywords": [
-      "AI",
-      "Agent",
-      "Anthropic"
-    ],
-    "date": "2026-12-23"
   }
 ]
